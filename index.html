@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Data Directory 1993</title>
+<meta name="description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 269 databases, read straight from this repository's data files.">
+<link rel="stylesheet" href="site/win31.css">
+</head>
+<body>
+<div id="desktop" class="desktop">
+
+  <!-- Directory Manager: the program-group window with icons -->
+  <section class="win" id="w-manager" data-title="Directory Manager" style="left:24px;top:20px;width:430px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h1 class="title">Directory Manager</h1><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
+    <nav class="menubar" aria-label="Directory Manager menu">
+      <button data-open="w-find"><u>F</u>ind</button>
+      <button data-open="w-agencies"><u>A</u>gencies</button>
+      <button data-open="w-text">Full <u>T</u>ext</button>
+      <button data-open="w-about"><u>H</u>elp</button>
+    </nav>
+    <div class="client group">
+      <button class="icon" data-open="w-find"><span class="glyph g-find" aria-hidden="true"></span>Find a Database</button>
+      <button class="icon" data-open="w-agencies"><span class="glyph g-card" aria-hidden="true"></span>Agency Cardfile</button>
+      <button class="icon" data-open="w-text"><span class="glyph g-note" aria-hidden="true"></span>Full Text</button>
+      <button class="icon" data-open="w-about"><span class="glyph g-help" aria-hidden="true"></span>About 1993</button>
+      <a class="icon" href="source/1993-NYC-Public-Data-Directory.pdf" target="_blank" rel="noopener"><span class="glyph g-scan" aria-hidden="true"></span>Original Scan</a>
+      <a class="icon" href="https://github.com/BetaNYC/nyc-public-data-directory-1993" target="_blank" rel="noopener"><span class="glyph g-disk" aria-hidden="true"></span>Data Files</a>
+    </div>
+  </section>
+
+  <!-- Find: the search tool. Criteria are the directory's own record fields. -->
+  <section class="win" id="w-find" data-title="Find a Database" style="left:470px;top:20px;width:720px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Find a Database</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
+    <div class="client">
+      <form id="find-form" class="dialog" autocomplete="off">
+        <div class="row">
+          <label for="q" class="lbl"><u>W</u>ords:</label>
+          <input id="q" name="q" type="search" accesskey="w" placeholder="e.g. tax, parking, census tract">
+        </div>
+        <div class="row">
+          <label for="field" class="lbl">Look <u>i</u>n:</label>
+          <select id="field" name="field" accesskey="i">
+            <option value="all">All fields</option>
+            <option value="application_name">Application Name</option>
+            <option value="application_description">Application Description</option>
+            <option value="database_contents">Database Contents</option>
+            <option value="user_bureau">User Bureau</option>
+            <option value="status">Status</option>
+            <option value="confidentiality">Confidentiality</option>
+            <option value="method_of_access">Method of Access</option>
+          </select>
+        </div>
+        <div class="row">
+          <label for="agency" class="lbl"><u>A</u>gency:</label>
+          <select id="agency" name="agency" accesskey="a"><option value="">(All 37 agencies)</option></select>
+        </div>
+        <div class="row">
+          <span class="lbl" id="yr-lbl">Year <u>A</u>ctivated:</span>
+          <span class="yr" role="group" aria-labelledby="yr-lbl">
+            <label class="sr" for="y1">From year</label><input id="y1" name="y1" type="number" min="1950" max="1993" placeholder="1950">
+            <span aria-hidden="true">to</span>
+            <label class="sr" for="y2">To year</label><input id="y2" name="y2" type="number" min="1950" max="1993" placeholder="1993">
+          </span>
+        </div>
+        <fieldset class="row group-box">
+          <legend>Options</legend>
+          <label><input type="checkbox" id="whole"> <span>Match <u>w</u>hole word only</span></label>
+          <label><input type="checkbox" id="has-access"> <span>Lists a method of access</span></label>
+          <label><input type="checkbox" id="has-conf"> <span>Lists a confidentiality note</span></label>
+        </fieldset>
+        <fieldset class="row group-box">
+          <legend>Text Edition</legend>
+          <label><input type="radio" name="ed" value="clean" checked> <span>Clean (OCR repaired)</span></label>
+          <label><input type="radio" name="ed" value="verbatim"> <span>Verbatim (as scanned)</span></label>
+        </fieldset>
+        <div class="btns">
+          <button type="submit" class="btn default">Find</button>
+          <button type="button" class="btn" id="clear">Clear</button>
+          <button type="button" class="btn" id="export">Save .CSV</button>
+        </div>
+      </form>
+      <div class="listhead" aria-hidden="true"><span>Application</span><span>Agency</span><span>Year</span><span>Page</span></div>
+      <ul id="results" class="listbox" role="listbox" aria-label="Matching databases" tabindex="0"></ul>
+    </div>
+    <footer class="statusbar"><span id="status">Loading the directory…</span><span id="src"></span></footer>
+  </section>
+
+  <!-- Record viewer -->
+  <section class="win hidden" id="w-record" data-title="Record" style="left:40px;top:260px;width:600px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title" id="record-title">Record</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <div class="client card" id="record"></div>
+  </section>
+
+  <!-- Agency cardfile -->
+  <section class="win hidden" id="w-agencies" data-title="Agency Cardfile" style="left:120px;top:90px;width:640px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Agency Cardfile</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <div class="client split">
+      <ul id="agency-list" class="listbox narrow" role="listbox" aria-label="Agencies" tabindex="0"></ul>
+      <div id="agency-card" class="card"></div>
+    </div>
+  </section>
+
+  <!-- Full text (Notepad-style grep over the OCR text) -->
+  <section class="win hidden" id="w-text" data-title="Full Text" style="left:100px;top:140px;width:680px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Full Text - EXTRACTED.TXT</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <div class="client">
+      <form id="text-form" class="dialog inline" autocomplete="off">
+        <label for="tq" class="lbl">Fi<u>n</u>d what:</label>
+        <input id="tq" type="search" accesskey="n" placeholder="any word or phrase in the scan's text">
+        <button class="btn default" type="submit">Find Next</button>
+      </form>
+      <p class="hint">Searches the raw OCR text of all 169 pages, including the introduction, users notes and sample FOIL letters. Spelling is as scanned, so try short words.</p>
+      <div id="text-results" class="notepad" tabindex="0" aria-live="polite"></div>
+    </div>
+    <footer class="statusbar"><span id="text-status">Ready</span></footer>
+  </section>
+
+  <!-- About -->
+  <section class="win hidden" id="w-about" data-title="About" style="left:200px;top:60px;width:520px;">
+    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">About Public Data Directory</h2><button class="tb-btn close" aria-label="Close"></button></header>
+    <div class="client card prose">
+      <p><b>Public Data Directory, First Edition</b><br>April 1993. Published by the NYC Commission on Public Information and Communication (COPIC) under NYC Charter § 1062.</p>
+      <p>It was the City's first list of the computer databases its agencies kept: what each one held, which bureau ran it, and who to call. Most records were only available by a Freedom of Information Law (FOIL) request.</p>
+      <p>This page reads the directory's data straight from the <a href="https://github.com/BetaNYC/nyc-public-data-directory-1993" target="_blank" rel="noopener">BetaNYC/nyc-public-data-directory-1993</a> repository: the JSON records for <b>Find</b> and the <b>Agency Cardfile</b>, and the scan's OCR text for <b>Full Text</b>. Nothing is rewritten on the way.</p>
+      <p>The text came from a 1993 typescript scan, so it has errors. The <i>Clean</i> edition repairs known OCR mistakes; the <i>Verbatim</i> edition does not. Check anything you plan to cite against the scan page shown on each record.</p>
+      <p>Three agencies (Police, HPD and HRA) listed no databases and promised them "in future editions." That is the original document, not a gap.</p>
+      <p class="small">Data: CC0. Site by <a href="https://beta.nyc" target="_blank" rel="noopener">BetaNYC</a>. The visual style is a tribute to early-1990s desktop software.</p>
+      <div class="btns"><button class="btn default" data-close>OK</button></div>
+    </div>
+  </section>
+
+  <!-- Minimized windows park here as icons -->
+  <div id="tray" class="tray" aria-label="Minimized windows"></div>
+</div>
+<script src="site/app.js"></script>
+</body>
+</html>

@@ -6,6 +6,16 @@ Nearly two decades before the City's open data law (Local Law 11 of 2012) and th
 
 This repository makes that document machine readable for the first time: **37 agencies and 269 database ("application") records**, parsed from the original scan into JSON and CSV.
 
+## Search it in your browser
+
+`index.html` is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
+
+- **Find a Database** searches the 269 records by the directory's own fields (application name, description, database contents, user bureau, status, confidentiality, method of access), by agency, and by year activated. Switch between the clean and verbatim editions, save the results as CSV, and share a search by its URL.
+- **Agency Cardfile** shows each of the 37 agency profiles: address, public liaison, phones, mission and its databases.
+- **Full Text** searches the scan's raw OCR text (`source/extracted-text.txt`), including the introduction, users notes and sample FOIL letters.
+
+Every record links to its page in the original scan. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000. It is plain HTML, CSS and JavaScript (`site/`), with no build step and no outside libraries.
+
 ## What's here
 
 | Path | Contents |
@@ -16,6 +26,7 @@ This repository makes that document machine readable for the first time: **37 ag
 | `data/public-data-directory-1993-applications-clean.csv` | Spell-normalized edition of the applications table |
 | `data/agencies-1993.csv` | One row per agency: durable slug, normalized name, verbatim name, address, public liaison, phones, application count |
 | `data/agency-name-registry.csv` | Longitudinal agency-name registry, seeded with the 37 names observed in 1993 (see "Agency name registry" below) |
+| `index.html`, `site/` | The browser search site (see above) |
 | `source/1993-NYC-Public-Data-Directory.pdf` | The original scan (169 pages) |
 | `source/extracted-text.txt` | Raw OCR text layer, page by page, for full-text search |
 | `scripts/parse_directory.py` | The parser that produced the verbatim data files from the PDF |

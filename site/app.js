@@ -1,0 +1,484 @@
+/* Public Data Directory 1993 search.
+ * Reads the repository's own files at runtime: the JSON records and the OCR
+ * text. Served from GitHub Pages they load from this site; opened anywhere
+ * else they load from the repository on GitHub. Nothing is rewritten. */
+(function () {
+  "use strict";
+
+  var RAW = "https://raw.githubusercontent.com/BetaNYC/nyc-public-data-directory-1993/main/";
+  var FILES = {
+    clean: "data/public-data-directory-1993-clean.json",
+    verbatim: "data/public-data-directory-1993.json",
+    text: "source/extracted-text.txt"
+  };
+  var PDF_PATH = "source/1993-NYC-Public-Data-Directory.pdf";
+  // Page anchors only work when the PDF is served next to this page.
+  function pdf(page) {
+    return sourceLabel === "this site" ? PDF_PATH + "#page=" + page
+      : "https://github.com/BetaNYC/nyc-public-data-directory-1993/blob/main/" + PDF_PATH;
+  }
+  var FIELDS = [
+    ["user_bureau", "User Bureau"],
+    ["application_name", "Application Name"],
+    ["year_activated", "Year Activated"],
+    ["application_description", "Application Description"],
+    ["database_contents", "Database Contents"],
+    ["status", "Status"],
+    ["confidentiality", "Confidentiality"],
+    ["method_of_access", "Method of Access"]
+  ];
+  var SEARCHABLE = FIELDS.map(function (f) { return f[0]; });
+
+  var editions = {};      // clean / verbatim -> { doc, records }
+  var edition = "clean";
+  var results = [];
+  var selected = -1;
+  var current = null;     // record shown in the viewer
+  var sourceLabel = "";
+  var fullText = null;
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- loading ---------- */
+  function fetchFile(path, asText) {
+    var local = location.protocol === "file:" ? Promise.reject() : fetch(path).then(ok);
+    return local.then(function (r) { sourceLabel = "this site"; return r; }, function () {
+      return fetch(RAW + path).then(ok).then(function (r) { sourceLabel = "github.com/BetaNYC"; return r; });
+    }).then(function (r) { return asText ? r.text() : r.json(); });
+    function ok(r) { if (!r.ok) throw new Error(r.status); return r; }
+  }
+
+  function yearNumber(v) {
+    if (!v) return null;
+    var m = /\b(19[0-9]{2})\b/.exec(v);
+    if (m) return +m[1];
+    m = /\b[0-9]{1,2}\/([0-9]{2})\b/.exec(v);
+    return m ? 1900 + +m[1] : null;
+  }
+
+  function flatten(doc) {
+    var out = [];
+    doc.agencies.forEach(function (a, ai) {
+      a.applications.forEach(function (ap) {
+        var r = { id: out.length, ai: ai, agency: a.agency_name, pdf_page: ap.pdf_page, year: yearNumber(ap.year_activated) };
+        SEARCHABLE.forEach(function (k) { r[k] = ap[k] || ""; });
+        out.push(r);
+      });
+    });
+    return out;
+  }
+
+  function load(ed) {
+    if (editions[ed]) return Promise.resolve(editions[ed]);
+    return fetchFile(FILES[ed]).then(function (doc) {
+      editions[ed] = { doc: doc, records: flatten(doc) };
+      return editions[ed];
+    });
+  }
+
+  /* ---------- search ---------- */
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  // Words and "quoted phrases"; every term must match.
+  function terms(q) {
+    var out = [], re = /"([^"]+)"|(\S+)/g, m;
+    while ((m = re.exec(q))) out.push((m[1] || m[2]).toLowerCase());
+    return out;
+  }
+  function termRe(t, whole, flags) {
+    var body = escapeRe(t);
+    return new RegExp(whole ? "(^|[^a-z0-9])(" + body + ")(?![a-z0-9])" : "()(" + body + ")", flags || "i");
+  }
+
+  function criteria() {
+    return {
+      q: $("q").value.trim(),
+      field: $("field").value,
+      agency: $("agency").value,
+      y1: parseInt($("y1").value, 10) || null,
+      y2: parseInt($("y2").value, 10) || null,
+      whole: $("whole").checked,
+      access: $("has-access").checked,
+      conf: $("has-conf").checked
+    };
+  }
+
+  function search() {
+    var c = criteria();
+    var ts = terms(c.q);
+    var res = ts.map(function (t) { return termRe(t, c.whole); });
+    var keys = c.field === "all" ? SEARCHABLE.concat(["agency"]) : [c.field];
+    var recs = editions[edition].records;
+    results = [];
+    recs.forEach(function (r) {
+      if (c.agency !== "" && String(r.ai) !== c.agency) return;
+      if (c.access && !r.method_of_access) return;
+      if (c.conf && !r.confidentiality) return;
+      if ((c.y1 || c.y2) && (r.year === null || (c.y1 && r.year < c.y1) || (c.y2 && r.year > c.y2))) return;
+      var score = 0;
+      for (var i = 0; i < res.length; i++) {
+        var hit = false;
+        for (var k = 0; k < keys.length; k++) {
+          if (res[i].test(r[keys[k]])) { hit = true; score += keys[k] === "application_name" ? 5 : 1; }
+        }
+        if (!hit) return;
+      }
+      results.push({ r: r, score: score });
+    });
+    if (ts.length) results.sort(function (a, b) { return b.score - a.score || a.r.id - b.r.id; });
+    results = results.map(function (x) { return x.r; });
+    renderResults(ts, c.whole);
+    writeHash();
+  }
+
+  function highlight(text, ts, whole) {
+    var h = escapeHtml(text);
+    ts.forEach(function (t) {
+      h = h.replace(termRe(escapeHtml(t), whole, "gi"), "$1<mark>$2</mark>");
+    });
+    return h;
+  }
+
+  function renderResults(ts, whole) {
+    var ul = $("results");
+    ul.innerHTML = "";
+    selected = -1;
+    if (!results.length) {
+      ul.innerHTML = '<li class="empty" role="option" aria-disabled="true">No databases match. Try fewer words, or "All fields".</li>';
+    }
+    var frag = document.createDocumentFragment();
+    results.forEach(function (r, i) {
+      var li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", "false");
+      li.id = "res-" + i;
+      li.innerHTML =
+        "<span>" + highlight(r.application_name || "(no name)", ts, whole) + "</span>" +
+        "<span>" + highlight(r.agency, ts, whole) + "</span>" +
+        "<span>" + escapeHtml(r.year || "") + "</span>" +
+        "<span>" + escapeHtml(r.pdf_page) + "</span>";
+      li.addEventListener("click", function () { select(i); });
+      li.addEventListener("dblclick", function () { openRecord(results[i]); });
+      frag.appendChild(li);
+    });
+    ul.appendChild(frag);
+    var total = editions[edition].records.length;
+    $("status").textContent = results.length + " of " + total + " database(s) found";
+    $("src").textContent = (edition === "clean" ? "Clean" : "Verbatim") + " edition · from " + sourceLabel;
+  }
+
+  function select(i, scroll) {
+    var ul = $("results");
+    if (selected >= 0 && ul.children[selected]) ul.children[selected].setAttribute("aria-selected", "false");
+    selected = i;
+    var li = ul.children[i];
+    if (!li || li.classList.contains("empty")) return;
+    li.setAttribute("aria-selected", "true");
+    ul.setAttribute("aria-activedescendant", li.id);
+    if (scroll) li.scrollIntoView({ block: "nearest" });
+    openRecord(results[i], true);
+  }
+
+  /* ---------- record viewer ---------- */
+  function openRecord(r, keepFocus) {
+    current = r;
+    var c = criteria(), ts = terms(c.q);
+    var a = editions[edition].doc.agencies[r.ai];
+    var rows = FIELDS.filter(function (f) { return r[f[0]]; }).map(function (f) {
+      return "<dt>" + f[1] + ":</dt><dd>" + highlight(r[f[0]], ts, c.whole) + "</dd>";
+    }).join("");
+    $("record-title").textContent = "Record - " + (r.application_name || "(no name)");
+    $("record").innerHTML =
+      "<h3>" + escapeHtml(r.application_name || "(no name)") + "</h3>" +
+      "<dl>" +
+      "<dt>Agency:</dt><dd><a data-agency=\"" + r.ai + "\" href=\"#agency=" + r.ai + "\">" + escapeHtml(a.agency_name) + "</a></dd>" +
+      rows +
+      "<dt>Public Liaison:</dt><dd>" + escapeHtml([a.public_liaison, a.liaison_title].filter(Boolean).join(", ") || "(none listed)") +
+        (a.phone_numbers && a.phone_numbers.length ? "\n" + escapeHtml(a.phone_numbers.join(" · ")) : "") + "</dd>" +
+      "<dt>Scan Page:</dt><dd><a href=\"" + pdf(r.pdf_page) + "\" target=\"_blank\" rel=\"noopener\">Open page " + r.pdf_page + " of the 1993 scan</a></dd>" +
+      "</dl>" +
+      "<div class=\"btns\">" +
+        "<button class=\"btn\" data-step=\"-1\">&lt; Previous</button>" +
+        "<button class=\"btn\" data-step=\"1\">Next &gt;</button>" +
+        "<button class=\"btn\" data-copy>Copy Citation</button>" +
+      "</div>";
+    showWin("w-record", !keepFocus);
+    writeHash();
+  }
+
+  function citation(r) {
+    return '"' + r.application_name + '," ' + r.agency + ", in NYC Commission on Public Information and Communication, " +
+      "Public Data Directory, First Edition (April 1993), p. " + r.pdf_page + " of the scan. " +
+      "Machine-readable edition: BetaNYC, https://github.com/BetaNYC/nyc-public-data-directory-1993";
+  }
+
+  $("record").addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.dataset.step) {
+      var i = results.indexOf(current) + +t.dataset.step;
+      if (i >= 0 && i < results.length) select(i, true);
+    } else if (t.hasAttribute("data-copy")) {
+      var txt = citation(current);
+      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () {
+        t.textContent = "Copied";
+      }, function () { window.prompt("Copy this citation:", txt); });
+    } else if (t.dataset.agency) {
+      e.preventDefault();
+      showAgency(+t.dataset.agency);
+    }
+  });
+
+  /* ---------- agency cardfile ---------- */
+  function renderAgencies() {
+    var doc = editions[edition].doc;
+    var ul = $("agency-list"), sel = $("agency");
+    var keep = sel.value;
+    ul.innerHTML = "";
+    sel.length = 1;
+    doc.agencies.forEach(function (a, i) {
+      var li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", "false");
+      li.textContent = a.agency_name + " (" + a.applications.length + ")";
+      li.addEventListener("click", function () { showAgency(i); });
+      ul.appendChild(li);
+      sel.add(new Option(a.agency_name + " (" + a.applications.length + ")", String(i)));
+    });
+    sel.value = keep;
+  }
+
+  function showAgency(i) {
+    var a = editions[edition].doc.agencies[i];
+    var ul = $("agency-list");
+    Array.prototype.forEach.call(ul.children, function (li, j) { li.setAttribute("aria-selected", String(j === i)); });
+    if (ul.children[i]) ul.children[i].scrollIntoView({ block: "nearest" });
+    var recs = editions[edition].records.filter(function (r) { return r.ai === i; });
+    $("agency-card").innerHTML =
+      "<h3>" + escapeHtml(a.agency_name) + "</h3><dl>" +
+      (a.address ? "<dt>Address:</dt><dd>" + escapeHtml(a.address) + "</dd>" : "") +
+      "<dt>Public Liaison:</dt><dd>" + escapeHtml([a.public_liaison, a.liaison_title].filter(Boolean).join(", ") || "(none listed)") + "</dd>" +
+      (a.phone_numbers && a.phone_numbers.length ? "<dt>Phone:</dt><dd>" + escapeHtml(a.phone_numbers.join("\n")) + "</dd>" : "") +
+      (a.mission_statement ? "<dt>Mission:</dt><dd>" + escapeHtml(a.mission_statement) + "</dd>" : "") +
+      "<dt>Scan Page:</dt><dd><a href=\"" + pdf(a.pdf_page) + "\" target=\"_blank\" rel=\"noopener\">Open page " + a.pdf_page + "</a></dd>" +
+      "</dl>" +
+      "<p><b>Databases (" + recs.length + "):</b></p>" +
+      (recs.length
+        ? "<ol class=\"apps\">" + recs.map(function (r) {
+            return "<li><a href=\"#rec=" + r.id + "\" data-rec=\"" + r.id + "\">" + escapeHtml(r.application_name || "(no name)") + "</a></li>";
+          }).join("") + "</ol>"
+        : "<p>No databases listed. The agency promised entries \"in future editions.\"</p>") +
+      "<div class=\"btns\"><button class=\"btn\" data-find-agency=\"" + i + "\">Find in this agency…</button></div>";
+    showWin("w-agencies", true);
+  }
+
+  $("agency-card").addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.dataset.rec) {
+      e.preventDefault();
+      openRecordById(+t.dataset.rec);
+    } else if (t.dataset.findAgency) {
+      $("agency").value = t.dataset.findAgency;
+      search();
+      showWin("w-find", true);
+      $("q").focus();
+    }
+  });
+
+  function openRecordById(id) {
+    var r = editions[edition].records[id];
+    if (!r) return;
+    if (results.indexOf(r) < 0) { $("q").value = ""; $("agency").value = String(r.ai); search(); }
+    var i = results.indexOf(r);
+    if (i >= 0) select(i, true); else openRecord(r);
+    showWin("w-record", true);
+  }
+
+  /* ---------- full text ---------- */
+  function textSearch(q) {
+    var out = $("text-results");
+    if (!q) { out.innerHTML = ""; $("text-status").textContent = "Ready"; return; }
+    $("text-status").textContent = "Searching…";
+    (fullText ? Promise.resolve(fullText) : fetchFile(FILES.text, true).then(function (t) { return (fullText = t.split(/\r?\n/)); }))
+      .then(function (lines) {
+        var re = new RegExp(escapeRe(q), "i"), hits = [], LIMIT = 200;
+        for (var i = 0; i < lines.length && hits.length < LIMIT; i++) if (re.test(lines[i])) hits.push(i);
+        var total = hits.length;
+        if (total === LIMIT) for (var j = hits[LIMIT - 1] + 1; j < lines.length; j++) if (re.test(lines[j])) total++;
+        out.innerHTML = hits.map(function (n) {
+          var from = Math.max(0, n - 2), to = Math.min(lines.length - 1, n + 2), body = "";
+          for (var k = from; k <= to; k++) {
+            var line = escapeHtml(lines[k]);
+            if (k === n) line = line.replace(new RegExp(escapeRe(escapeHtml(q)), "gi"), "<mark>$&</mark>");
+            body += "<span class=\"ln\">" + String(k + 1).padStart(5, " ") + " </span>" + line + "\n";
+          }
+          return "<div class=\"hit\">" + body + "</div>";
+        }).join("") || "<p>Cannot find \"" + escapeHtml(q) + "\".</p>";
+        $("text-status").textContent = total + " line(s) match" + (total > LIMIT ? ", showing the first " + LIMIT : "") + " · " + lines.length + " lines from " + sourceLabel;
+        out.scrollTop = 0;
+      }, function () { $("text-status").textContent = "Could not load the text file."; });
+  }
+  $("text-form").addEventListener("submit", function (e) { e.preventDefault(); textSearch($("tq").value.trim()); });
+
+  /* ---------- CSV export of current results ---------- */
+  $("export").addEventListener("click", function () {
+    var cols = ["agency"].concat(SEARCHABLE).concat(["pdf_page"]);
+    var q = function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var csv = cols.join(",") + "\n" + results.map(function (r) { return cols.map(function (c) { return q(r[c]); }).join(","); }).join("\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = "pdd-1993-search-" + edition + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  /* ---------- form wiring ---------- */
+  $("find-form").addEventListener("submit", function (e) { e.preventDefault(); search(); });
+  ["field", "agency", "whole", "has-access", "has-conf"].forEach(function (id) { $(id).addEventListener("change", search); });
+  $("clear").addEventListener("click", function () { $("find-form").reset(); edition = "clean"; search(); $("q").focus(); });
+  Array.prototype.forEach.call(document.querySelectorAll("input[name=ed]"), function (el) {
+    el.addEventListener("change", function () {
+      var want = el.value, keepId = current ? current.id : null;
+      $("status").textContent = "Loading the " + want + " edition…";
+      load(want).then(function () {
+        edition = want; renderAgencies(); search();
+        if (keepId !== null && !$("w-record").classList.contains("hidden")) openRecord(editions[edition].records[keepId], true);
+      });
+    });
+  });
+  $("results").addEventListener("keydown", function (e) {
+    if (!results.length) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); select(Math.min(results.length - 1, selected + 1), true); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); select(Math.max(0, selected - 1), true); }
+    else if (e.key === "Home") { e.preventDefault(); select(0, true); }
+    else if (e.key === "End") { e.preventDefault(); select(results.length - 1, true); }
+    else if (e.key === "Enter" && selected >= 0) { openRecord(results[selected]); }
+  });
+
+  /* ---------- URL hash: shareable searches and records ---------- */
+  var writing = false;
+  function writeHash() {
+    var c = criteria(), p = new URLSearchParams();
+    if (c.q) p.set("q", c.q);
+    if (c.field !== "all") p.set("in", c.field);
+    if (c.agency) p.set("agency", c.agency);
+    if (c.y1) p.set("from", c.y1);
+    if (c.y2) p.set("to", c.y2);
+    if (c.whole) p.set("whole", "1");
+    if (c.access) p.set("access", "1");
+    if (c.conf) p.set("conf", "1");
+    if (edition !== "clean") p.set("ed", edition);
+    if (current && !$("w-record").classList.contains("hidden")) p.set("rec", current.id);
+    var h = p.toString();
+    writing = true;
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+    writing = false;
+  }
+  function readHash() {
+    var p = new URLSearchParams(location.hash.slice(1));
+    $("q").value = p.get("q") || "";
+    $("field").value = p.get("in") || "all";
+    $("agency").value = p.get("agency") || "";
+    $("y1").value = p.get("from") || "";
+    $("y2").value = p.get("to") || "";
+    $("whole").checked = p.get("whole") === "1";
+    $("has-access").checked = p.get("access") === "1";
+    $("has-conf").checked = p.get("conf") === "1";
+    return p;
+  }
+  window.addEventListener("hashchange", function () { if (!writing) boot(); });
+
+  /* ---------- window manager ---------- */
+  var z = 10;
+  function activate(win) {
+    document.querySelectorAll(".win.active").forEach(function (w) { w.classList.remove("active"); });
+    win.classList.add("active");
+    win.style.zIndex = ++z;
+  }
+  function showWin(id, focus) {
+    var w = $(id);
+    w.classList.remove("hidden", "minimized");
+    var t = $("tray-" + id); if (t) t.remove();
+    activate(w);
+    if (focus) { var f = w.querySelector("input, select, .listbox, button.btn"); if (f && window.innerWidth > 760) f.focus({ preventScroll: true }); }
+    if (window.innerWidth <= 760) w.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function hideWin(w) {
+    w.classList.add("hidden");
+    if (w.id === "w-record") writeHash();
+  }
+  function minimize(w) {
+    w.classList.add("minimized");
+    var b = document.createElement("button");
+    b.id = "tray-" + w.id;
+    b.innerHTML = '<span class="glyph" aria-hidden="true"></span><span class="cap">' + escapeHtml(w.dataset.title) + "</span>";
+    b.addEventListener("click", function () { showWin(w.id, true); });
+    $("tray").appendChild(b);
+  }
+
+  document.querySelectorAll(".win").forEach(function (w) {
+    w.addEventListener("pointerdown", function () { activate(w); });
+    var bar = w.querySelector(".titlebar");
+    bar.addEventListener("dblclick", function (e) { if (!e.target.closest("button") && w.querySelector(".max")) w.classList.toggle("maxed"); });
+    bar.addEventListener("pointerdown", function (e) {
+      if (e.target.closest("button") || w.classList.contains("maxed") || window.innerWidth <= 760) return;
+      var sx = e.clientX - w.offsetLeft, sy = e.clientY - w.offsetTop;
+      bar.setPointerCapture(e.pointerId);
+      function move(ev) {
+        w.style.left = Math.max(-w.offsetWidth + 60, Math.min(window.innerWidth - 60, ev.clientX - sx)) + "px";
+        w.style.top = Math.max(0, Math.min(window.innerHeight - 24, ev.clientY - sy)) + "px";
+      }
+      function up() { bar.removeEventListener("pointermove", move); bar.removeEventListener("pointerup", up); }
+      bar.addEventListener("pointermove", move);
+      bar.addEventListener("pointerup", up);
+    });
+    w.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      if (b.classList.contains("close") || b.hasAttribute("data-close")) hideWin(w);
+      else if (b.classList.contains("min")) minimize(w);
+      else if (b.classList.contains("max")) w.classList.toggle("maxed");
+    });
+  });
+  document.querySelectorAll("[data-open]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var id = b.dataset.open;
+      showWin(id, true);
+      if (id === "w-agencies" && !$("agency-card").innerHTML) showAgency(0);
+      if (id === "w-text") $("tq").focus();
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var top = null;
+    document.querySelectorAll(".win:not(.hidden):not(.minimized)").forEach(function (w) {
+      if (w.querySelector(".close") && (!top || +w.style.zIndex > +top.style.zIndex)) top = w;
+    });
+    if (top) hideWin(top);
+  });
+
+  /* ---------- start ---------- */
+  function boot() {
+    var p = readHash();
+    var want = p.get("ed") === "verbatim" ? "verbatim" : "clean";
+    document.querySelector("input[name=ed][value=" + want + "]").checked = true;
+    return load(want).then(function () {
+      edition = want;
+      renderAgencies();
+      $("agency").value = p.get("agency") || "";
+      search();
+      var rec = p.get("rec");
+      var r0 = rec !== null && editions[edition].records[+rec];
+      if (r0) { var i0 = results.indexOf(r0); if (i0 >= 0) select(i0, true); else openRecord(r0, true); }
+      var ag = /(?:^|&)agency=(\d+)/.exec(location.hash.slice(1));
+      if (!p.get("q") && ag && p.toString() === "agency=" + ag[1]) showAgency(+ag[1]);
+    }, function () {
+      $("status").textContent = "Could not load the directory data. Check your connection and reload.";
+    });
+  }
+  activate($("w-find"));
+  boot().then(function () { if (window.innerWidth > 760) $("q").focus(); });
+})();
