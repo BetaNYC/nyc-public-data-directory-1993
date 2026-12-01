@@ -45,6 +45,7 @@ a:visited { color: #551a8b; }
   padding: 4px;
 }
 .win.hidden, .win.minimized { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .win.maxed { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; max-width: none; max-height: none; }
 .titlebar {
   display: flex; align-items: stretch; height: 20px; flex: none;
@@ -102,42 +103,13 @@ a:visited { color: #551a8b; }
 .icon:focus-visible .glyph + *, .icon:focus-visible { background: transparent; }
 .icon:focus-visible { box-shadow: 0 0 0 1px var(--dark) inset; }
 .glyph { width: 32px; height: 32px; display: block; image-rendering: pixelated; }
-/* icons drawn with gradients: blocky on purpose */
-.g-find { background:
-  radial-gradient(circle at 12px 12px, #9cf 0 6px, var(--dark) 6px 8px, transparent 8px),
-  linear-gradient(45deg, transparent 0 9px, transparent 9px) ;
-  position: relative; }
-.g-find::after { content: ""; position: absolute; width: 12px; height: 4px; background: #800000; transform: rotate(45deg); left: 17px; top: 22px; margin: 0; }
-.icon .g-find { position: relative; }
-.g-card { background:
-  linear-gradient(var(--dark), var(--dark)) 6px 4px / 24px 1px no-repeat,
-  linear-gradient(#ffffa0, #ffffa0) 4px 6px / 24px 18px no-repeat,
-  linear-gradient(var(--dark), var(--dark)) 2px 9px / 26px 20px no-repeat,
-  linear-gradient(#fff, #fff) 3px 10px / 24px 18px no-repeat;
-  background-color: transparent;
-  box-shadow: none; }
-.g-card { background:
-  linear-gradient(#fff, #fff) 3px 10px / 24px 18px no-repeat,
-  linear-gradient(var(--dark), var(--dark)) 2px 9px / 26px 20px no-repeat,
-  linear-gradient(#ffffa0, #ffffa0) 7px 4px / 22px 16px no-repeat,
-  linear-gradient(var(--dark), var(--dark)) 6px 3px / 24px 18px no-repeat; }
-.g-note { background:
-  repeating-linear-gradient(transparent 0 3px, #808080 3px 4px) 8px 9px / 16px 18px no-repeat,
-  linear-gradient(#fff, #fff) 6px 4px / 20px 25px no-repeat,
-  linear-gradient(var(--dark), var(--dark)) 5px 3px / 22px 27px no-repeat; }
-.g-help { background: radial-gradient(circle, #ff0 0 10px, var(--dark) 10px 12px, transparent 12px); position: relative; }
-.g-help::after { content: "?"; position: absolute; inset: 0; font: bold 16px/32px var(--ui); color: var(--dark); text-align: center; }
-.icon .g-help { position: relative; }
-.g-scan { background:
-  linear-gradient(#ccc, #ccc) 9px 7px / 14px 2px no-repeat,
-  linear-gradient(#ccc, #ccc) 9px 12px / 14px 2px no-repeat,
-  linear-gradient(#ccc, #ccc) 9px 17px / 10px 2px no-repeat,
-  linear-gradient(#f4ecd0, #f4ecd0) 6px 3px / 20px 26px no-repeat,
-  linear-gradient(var(--dark), var(--dark)) 5px 2px / 22px 28px no-repeat; }
-.g-disk { background:
-  linear-gradient(#c0c0c0, #c0c0c0) 10px 5px / 12px 8px no-repeat,
-  linear-gradient(#fff, #fff) 9px 18px / 14px 10px no-repeat,
-  linear-gradient(#202020, #202020) 4px 4px / 24px 24px no-repeat; }
+/* icons: small inline SVGs (CSS-gradient icons drew black in iOS Safari) */
+.g-find { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='12' r='7.5' fill='%239cf' stroke='%23000' stroke-width='2'/%3E%3Cpath d='M17.5 17.5 L27 27' stroke='%23800000' stroke-width='4.5' stroke-linecap='square'/%3E%3Ccircle cx='10' cy='10' r='2' fill='%23fff'/%3E%3C/svg%3E") center / 32px 32px no-repeat; }
+.g-card { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Crect x='7.5' y='3.5' width='21' height='15' fill='%23ffffa0' stroke='%23000'/%3E%3Crect x='3.5' y='10.5' width='23' height='17' fill='%23fff' stroke='%23000'/%3E%3Cpath d='M3.5 14.5h23' stroke='%23c00'/%3E%3C/svg%3E") center / 32px 32px no-repeat; }
+.g-note { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Crect x='6.5' y='2.5' width='19' height='27' fill='%23fff' stroke='%23000'/%3E%3Cpath d='M9 8h14M9 12h14M9 16h14M9 20h14M9 24h10' stroke='%23808080'/%3E%3C/svg%3E") center / 32px 32px no-repeat; }
+.g-help { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23ff0' stroke='%23000' stroke-width='2'/%3E%3Ctext x='16' y='22' font-family='Arial,Helvetica,sans-serif' font-weight='bold' font-size='17' text-anchor='middle' fill='%23000'%3E%3F%3C/text%3E%3C/svg%3E") center / 32px 32px no-repeat; }
+.g-scan { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Crect x='5.5' y='2.5' width='21' height='27' fill='%23f4ecd0' stroke='%23000'/%3E%3Cpath d='M9 7h14M9 11h14M9 15h10M9 19h14M9 23h8' stroke='%23aaa' stroke-width='1.5'/%3E%3C/svg%3E") center / 32px 32px no-repeat; }
+.g-disk { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Crect x='4' y='4' width='24' height='24' fill='%23202020'/%3E%3Crect x='10' y='5' width='12' height='9' fill='%23c0c0c0'/%3E%3Crect x='18' y='6' width='2.5' height='6' fill='%23202020'/%3E%3Crect x='8' y='18' width='16' height='10' fill='%23fff'/%3E%3C/svg%3E") center / 32px 32px no-repeat; }
 
 /* dialogs and controls */
 .dialog { display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); }
@@ -252,28 +224,53 @@ a.btn:visited { color: var(--text); }
   display: flex; flex-direction: column; align-items: center; gap: 3px; width: 84px;
   font: normal 11px var(--ui); color: var(--hi); background: none; border: 0; cursor: pointer; text-align: center;
 }
-.tray .glyph { background: var(--face); border: 1px solid var(--dark); box-shadow: inset 1px 1px 0 var(--hi), inset -1px -1px 0 var(--shadow); }
+.tray .glyph { background-color: var(--face); border: 1px solid var(--dark); box-shadow: inset 1px 1px 0 var(--hi), inset -1px -1px 0 var(--shadow); }
 .tray button { color: var(--dark); }
 .tray span.cap { background: transparent; padding: 0 3px; }
 
 /* phones: windows become a stack of full-width panels */
-@media (max-width: 760px) {
-  body { overflow: auto; }
-  .desktop { height: auto; min-height: 100%; padding: 8px 8px 96px; display: flex; flex-direction: column; gap: 10px; }
-  .win { position: relative; left: auto !important; top: auto !important; width: 100% !important; max-width: none; max-height: none; }
-  .win.maxed { height: auto !important; }
-  .tb-btn.max { display: none; }
-  .lbl { width: 100%; }
-  .listhead, .listbox li { grid-template-columns: minmax(0, 1fr) 46px 34px; }
-  .listhead span:nth-child(2), .listbox li > span:nth-child(2) { display: none; }
-  .split { grid-template-columns: 1fr; }
-  .split .listbox { min-height: 0; height: 180px; }
-  #w-agencies .split { height: auto; }
-  .card dl { grid-template-columns: 1fr; gap: 2px; }
-  .card dd { margin-bottom: 6px; }
-  .tray { position: fixed; }
-  #w-about { order: -1; }
-  .listbox.files li { grid-template-columns: 18px minmax(0, 1fr) 64px; }
-  .listbox.files .desc { display: none; }
-  .client.scan iframe { min-height: 420px; }
-}
+/* Stacked layout: phones, and the accessible view on any screen. JS sets body.stack. */
+body.stack { overflow: auto; }
+body.stack .desktop { height: auto; min-height: 100%; padding: 8px 8px 96px; display: flex; flex-direction: column; gap: 10px; }
+body.stack .win { position: relative; left: auto !important; top: auto !important; width: 100% !important; max-width: none; max-height: none; }
+body.stack .win.maxed { height: auto !important; }
+body.stack .tb-btn.max { display: none; }
+body.stack .lbl { width: 100%; }
+body.stack .listhead, body.stack .listbox li { grid-template-columns: minmax(0, 1fr) 46px 34px; }
+body.stack .listhead span:nth-child(2), body.stack .listbox li > span:nth-child(2) { display: none; }
+body.stack .split { grid-template-columns: 1fr; }
+body.stack .split .listbox { min-height: 0; height: 180px; }
+body.stack #w-agencies .split { height: auto; }
+body.stack .card dl { grid-template-columns: 1fr; gap: 2px; }
+body.stack .card dd { margin-bottom: 6px; }
+body.stack .tray { position: fixed; }
+body.stack .listbox.files li { grid-template-columns: 18px minmax(0, 1fr) 64px; }
+body.stack .listbox.files .desc { display: none; }
+body.stack .client.scan iframe { min-height: 420px; }
+body.stack .win.hidden, body.stack .win.minimized { display: none; }
+
+/* Larger reading text in the About windows */
+.prose { font-size: 15px; line-height: 1.45; }
+body.stack .prose { font-size: 17px; }
+.donate-line { flex-wrap: nowrap; }
+.donate-line img { flex: none; }
+.donate-line span { min-width: 0; }
+
+/* Accessible view: bigger plain text, no overlapping, no pop-up */
+body.plain { -webkit-font-smoothing: auto; }
+body.plain .win, body.plain .win * { font-size: 17px !important; line-height: 1.5; }
+body.plain .win .title { font-size: 18px !important; }
+body.plain .titlebar { height: auto; min-height: 30px; }
+body.plain .tb-btn, body.plain .sysmenu { width: 30px; }
+body.plain .listhead, body.plain .listbox li { grid-template-columns: minmax(0, 1fr) 64px 52px; padding: 4px 6px; }
+body.plain .listbox { height: 340px; }
+body.plain input[type=search], body.plain input[type=number], body.plain select { min-height: 36px; }
+body.plain .btn { min-height: 40px; padding: 4px 14px; }
+body.plain :focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+body.plain mark { outline: 1px solid #000; }
+
+/* Skip links: hidden until focused */
+.skip { position: absolute; left: 8px; top: -60px; z-index: 100000; display: flex; gap: 8px; }
+.skip:focus-within { top: 8px; }
+.skip a, .skip button { font: bold 14px var(--ui); background: var(--hi); color: var(--dark); border: 2px solid var(--dark); padding: 6px 10px; cursor: pointer; }
+.menubar .view-toggle { margin-left: auto; }

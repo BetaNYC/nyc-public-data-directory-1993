@@ -5,34 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Public Data Directory 1993</title>
 <meta name="description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 269 databases, read straight from this repository's data files.">
-<link rel="stylesheet" href="site/win31.css?v=4">
+<link rel="stylesheet" href="site/win31.css?v=6">
 </head>
 <body>
-<div id="desktop" class="desktop">
+<div class="skip" aria-label="Skip links">
+  <button type="button" id="skip-search">Skip to search</button>
+  <button type="button" class="view-switch">Switch to accessible view</button>
+</div>
+<main id="desktop" class="desktop">
+<h1 class="sr-only">Public Data Directory, 1993: search NYC's first list of City databases</h1>
 
   <!-- Directory Manager: the program-group window with icons -->
   <section class="win" id="w-manager" data-title="Directory Manager" style="left:16px;top:16px;width:430px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h1 class="title">Directory Manager</h1><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Directory Manager</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
     <nav class="menubar" aria-label="Directory Manager menu">
       <button data-open="w-find"><u>F</u>ind</button>
       <button data-open="w-agencies"><u>A</u>gencies</button>
       <button data-open="w-text">Full <u>T</u>ext</button>
       <button data-open="w-about"><u>H</u>elp</button>
+      <button class="view-toggle view-switch" type="button">Accessible view</button>
     </nav>
     <div class="client group">
-      <button class="icon" data-open="w-find"><span class="glyph g-find" aria-hidden="true"></span>Find a Database</button>
-      <button class="icon" data-open="w-agencies"><span class="glyph g-card" aria-hidden="true"></span>Agency Cardfile</button>
-      <button class="icon" data-open="w-text"><span class="glyph g-note" aria-hidden="true"></span>Full Text</button>
-      <button class="icon" data-open="w-about"><span class="glyph g-help" aria-hidden="true"></span>About 1993</button>
-      <button class="icon" data-open="w-scan"><span class="glyph g-scan" aria-hidden="true"></span>Original Scan</button>
-      <button class="icon" data-open="w-files"><span class="glyph g-disk" aria-hidden="true"></span>Data Files</button>
-      <button class="icon" data-open="w-betanyc"><img class="glyph logo" src="site/betanyc-b.svg" alt="" width="32" height="32">About BetaNYC, NYC civic hackers</button>
+      <a class="icon" href="#find" data-open="w-find"><span class="glyph g-find" aria-hidden="true"></span>Find a Database</a>
+      <a class="icon" href="#agencies" data-open="w-agencies"><span class="glyph g-card" aria-hidden="true"></span>Agency Cardfile</a>
+      <a class="icon" href="#text" data-open="w-text"><span class="glyph g-note" aria-hidden="true"></span>Full Text</a>
+      <a class="icon" href="#about" data-open="w-about"><span class="glyph g-help" aria-hidden="true"></span>About 1993</a>
+      <a class="icon" href="#scan" data-open="w-scan"><span class="glyph g-scan" aria-hidden="true"></span>Original Scan</a>
+      <a class="icon" href="#files" data-open="w-files"><span class="glyph g-disk" aria-hidden="true"></span>Data Files</a>
+      <a class="icon" href="#betanyc" data-open="w-betanyc"><img class="glyph logo" src="site/betanyc-b.svg" alt="" width="32" height="32">About BetaNYC, NYC civic hackers</a>
     </div>
   </section>
 
   <!-- Find: the search tool. Criteria are the directory's own record fields. -->
   <section class="win" id="w-find" data-title="Find a Database" style="left:460px;top:16px;width:720px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Find a Database</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Find a Database</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button></header>
     <div class="client">
       <form id="find-form" class="dialog" autocomplete="off">
         <div class="row">
@@ -84,18 +90,18 @@
       <div class="listhead" aria-hidden="true"><span>Application</span><span>Agency</span><span>Year</span><span>Page</span></div>
       <ul id="results" class="listbox" role="listbox" aria-label="Matching databases" tabindex="0"></ul>
     </div>
-    <footer class="statusbar"><span id="status">Loading the directory…</span><span id="src"></span></footer>
+    <footer class="statusbar"><span id="status" role="status">Loading the directory…</span><span id="src"></span></footer>
   </section>
 
   <!-- Record viewer -->
   <section class="win hidden" id="w-record" data-title="Record" style="left:40px;top:260px;width:600px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title" id="record-title">Record</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title" id="record-title">Record</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client card" id="record"></div>
   </section>
 
   <!-- Agency cardfile -->
   <section class="win" id="w-agencies" data-title="Agency Cardfile" style="left:40px;top:290px;width:640px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Agency Cardfile</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Agency Cardfile</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client split">
       <ul id="agency-list" class="listbox narrow" role="listbox" aria-label="Agencies" tabindex="0"></ul>
       <div id="agency-card" class="card"></div>
@@ -104,7 +110,7 @@
 
   <!-- Full text (Notepad-style grep over the OCR text) -->
   <section class="win" id="w-text" data-title="Full Text" style="left:600px;top:420px;width:620px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Full Text - EXTRACTED.TXT</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Full Text - EXTRACTED.TXT</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client">
       <form id="text-form" class="dialog inline" autocomplete="off">
         <label for="tq" class="lbl">Fi<u>n</u>d what:</label>
@@ -114,12 +120,12 @@
       <p class="hint">Searches the raw OCR text of all 169 pages, including the introduction, users notes and sample FOIL letters. Spelling is as scanned, so try short words.</p>
       <div id="text-results" class="notepad" tabindex="0" aria-live="polite"></div>
     </div>
-    <footer class="statusbar"><span id="text-status">Ready</span></footer>
+    <footer class="statusbar"><span id="text-status" role="status">Ready</span></footer>
   </section>
 
   <!-- About -->
   <section class="win" id="w-about" data-title="About" style="left:330px;top:90px;width:520px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">About Public Data Directory</h2><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">About Public Data Directory</h2><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client card prose">
       <p><b>Public Data Directory, First Edition</b><br>April 1993. Published by the NYC Commission on Public Information and Communication (COPIC) under NYC Charter § 1062.</p>
       <p>It was the City's first list of the computer databases its agencies kept: what each one held, which bureau ran it, and who to call. Most records were only available by a Freedom of Information Law (FOIL) request.</p>
@@ -135,7 +141,7 @@
 
   <!-- Original scan -->
   <section class="win" id="w-scan" data-title="Original Scan" style="left:900px;top:150px;width:520px;height:600px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Original Scan - 1993-NYC-PUBLIC-DATA-DIRECTORY.PDF</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Original Scan - 1993-NYC-PUBLIC-DATA-DIRECTORY.PDF</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client scan">
       <iframe id="scan-frame" title="The 1993 Public Data Directory, scanned (169 pages)" loading="lazy"></iframe>
     </div>
@@ -144,7 +150,7 @@
 
   <!-- Data files (File Manager style) -->
   <section class="win" id="w-files" data-title="Data Files" style="left:16px;top:560px;width:560px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">Data Files - C:\PDD1993\*.*</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Data Files - C:\PDD1993\*.*</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client">
       <ul class="listbox files" id="file-list" aria-label="Data files"></ul>
       <p class="hint">Data is CC0 (public domain). Every file is also on <a href="https://github.com/BetaNYC/nyc-public-data-directory-1993" target="_blank" rel="noopener">GitHub</a>.</p>
@@ -154,7 +160,7 @@
 
   <!-- About BetaNYC -->
   <section class="win hidden" id="w-betanyc" data-title="About BetaNYC" style="left:240px;top:120px;width:500px;">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title">About BetaNYC</h2><button class="tb-btn close" aria-label="Close"></button></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">About BetaNYC</h2><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client card prose">
       <div class="brandhead"><img src="site/betanyc-b.svg" alt="" width="40" height="40"><h3>BetaNYC, NYC civic hackers</h3></div>
       <p>BetaNYC is a civic organization dedicated to improving lives in New York through civic design, technology, and data. Since 2008 we have brought together the city's civic hackers and taught New Yorkers to use open data. Turning this 1993 directory into searchable data is the kind of work we do.</p>
@@ -167,7 +173,7 @@
 
   <!-- Donation reminder, every 5 minutes -->
   <dialog id="nag" class="msgbox" aria-labelledby="nag-title" aria-describedby="nag-text">
-    <header class="titlebar"><button class="sysmenu" aria-label="Window menu" tabindex="-1"></button><h2 class="title" id="nag-title">BetaNYC</h2></header>
+    <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title" id="nag-title">BetaNYC</h2></header>
     <div class="client">
       <div class="msg"><img src="site/betanyc-b.svg" alt="" width="40" height="40"><p id="nag-text">Donate to beta.nyc and ensure our data never looks like this again.</p></div>
       <form method="dialog" class="btns center">
@@ -179,7 +185,7 @@
 
   <!-- Minimized windows park here as icons -->
   <div id="tray" class="tray" aria-label="Minimized windows"></div>
-</div>
-<script src="site/app.js?v=4"></script>
+</main>
+<script src="site/app.js?v=6"></script>
 </body>
 </html>

@@ -18,7 +18,23 @@ The site at **https://betanyc.github.io/nyc-public-data-directory-1993/** (`inde
 - **Original Scan** shows the 1993 PDF, and **Data Files** lists every file in this repository to open or download.
 - **About 1993** explains the document and how we used AI to build this. **About BetaNYC** introduces BetaNYC, with links to become a BetaBuilder and to subscribe to the newsletter.
 
-Every window opens when the page loads. Every five minutes a small window asks visitors to donate to BetaNYC.
+On a computer, every window opens when the page loads. On a phone, the page starts with the Directory Manager and Find a Database, and each icon opens its window just below the manager. Every five minutes a small window asks visitors to donate to BetaNYC.
+
+**Direct links.** Each window has its own link, which opens that window on top:
+
+| Window | Link |
+|---|---|
+| Find a Database | [`#find`](https://betanyc.github.io/nyc-public-data-directory-1993/#find) |
+| Agency Cardfile | [`#agencies`](https://betanyc.github.io/nyc-public-data-directory-1993/#agencies) |
+| Full Text | [`#text`](https://betanyc.github.io/nyc-public-data-directory-1993/#text) |
+| About 1993 | [`#about`](https://betanyc.github.io/nyc-public-data-directory-1993/#about) |
+| Original Scan | [`#scan`](https://betanyc.github.io/nyc-public-data-directory-1993/#scan) |
+| Data Files | [`#files`](https://betanyc.github.io/nyc-public-data-directory-1993/#files) |
+| About BetaNYC | [`#betanyc`](https://betanyc.github.io/nyc-public-data-directory-1993/#betanyc) |
+
+A search is a link too, for example [`#app=find&q=parking`](https://betanyc.github.io/nyc-public-data-directory-1993/#app=find&q=parking).
+
+**Accessible view.** The *Accessible view* button (top right of the Directory Manager, and the first thing a keyboard or screen-reader user reaches) stacks the windows in one column, uses larger text and bigger buttons, and turns off the donation pop-up. The page remembers the choice. Link straight to it with [`#accessible`](https://betanyc.github.io/nyc-public-data-directory-1993/#accessible). In both views the controls are real buttons, links and form fields with labels, result counts are announced, and the result and agency lists work with the arrow keys.
 
 Every record links to its page in the original scan. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000. It is plain HTML, CSS and JavaScript (`site/`), with no build step and no outside libraries.
 
