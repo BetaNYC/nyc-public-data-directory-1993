@@ -206,16 +206,17 @@
       "<div class=\"btns\">" +
         "<button class=\"btn\" data-step=\"-1\">&lt; Previous</button>" +
         "<button class=\"btn\" data-step=\"1\">Next &gt;</button>" +
-        "<button class=\"btn\" data-copy>Copy Citation</button>" +
+        "<button class=\"btn\" data-copy=\"rec=" + r.id + "\">Copy URL</button>" +
       "</div>";
     showWin("w-record", !keepFocus);
     writeHash();
   }
 
-  function citation(r) {
-    return '"' + r.application_name + '," ' + r.agency + ", in NYC Commission on Public Information and Communication, " +
-      "Public Data Directory, First Edition (April 1993), p. " + r.pdf_page + " of the scan. " +
-      "Machine-readable edition: BetaNYC, https://github.com/BetaNYC/nyc-public-data-directory-1993";
+  function copyUrl(btn) {
+    var url = location.origin + location.pathname + "#" + btn.dataset.copy;
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () {
+      btn.textContent = "Copied";
+    }, function () { window.prompt("Copy this URL:", url); });
   }
 
   $("record").addEventListener("click", function (e) {
@@ -223,11 +224,8 @@
     if (t.dataset.step) {
       var i = results.indexOf(current) + +t.dataset.step;
       if (i >= 0 && i < results.length) select(i, true);
-    } else if (t.hasAttribute("data-copy")) {
-      var txt = citation(current);
-      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () {
-        t.textContent = "Copied";
-      }, function () { window.prompt("Copy this citation:", txt); });
+    } else if (t.dataset.copy) {
+      copyUrl(t);
     } else if (t.dataset.agency) {
       e.preventDefault();
       showAgency(+t.dataset.agency);
@@ -287,13 +285,16 @@
             return "<li><a href=\"#rec=" + r.id + "\" data-rec=\"" + r.id + "\">" + escapeHtml(r.application_name || "(no name)") + "</a></li>";
           }).join("") + "</ol>"
         : "<p>No databases listed. The agency promised entries \"in future editions.\"</p>") +
-      "<div class=\"btns\"><button class=\"btn\" data-find-agency=\"" + i + "\">Find in this agency…</button></div>";
+      "<div class=\"btns\"><button class=\"btn\" data-find-agency=\"" + i + "\">Find in this agency…</button>" +
+      "<button class=\"btn\" data-copy=\"agency=" + i + "\">Copy URL</button></div>";
     if (!quiet) { showWin("w-agencies", true); if (!booting) setUrl("agency=" + i); }
   }
 
   $("agency-card").addEventListener("click", function (e) {
     var t = e.target;
-    if (t.dataset.rec) {
+    if (t.dataset.copy) {
+      copyUrl(t);
+    } else if (t.dataset.rec) {
       e.preventDefault();
       openRecordById(+t.dataset.rec);
     } else if (t.dataset.findAgency) {
