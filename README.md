@@ -10,7 +10,7 @@ This repository makes that document machine readable for the first time: **37 ag
 
 ## Search it in your browser
 
-The site at **https://betanyc.github.io/nyc-public-data-directory-1993/** (`index.html`, published with GitHub Pages from `main`) is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
+The site at **https://betanyc.github.io/nyc-public-data-directory-1993/** (`index.html`, published with GitHub Pages by a workflow on every push to `main`) is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
 
 - **Find a Database** searches the 269 records by the directory's own fields (application name, description, database contents, user bureau, status, confidentiality, method of access), by agency, and by year activated. Switch between the clean and verbatim editions, save the results as CSV, and share a search by its URL.
 - **Agency Cardfile** shows each of the 37 agency profiles: address, public liaison, phones, mission and its databases.
@@ -36,7 +36,9 @@ A search is a link too, for example [`#app=find&q=parking`](https://betanyc.gith
 
 **Accessible view.** The *Accessible view* button (top right of the Directory Manager, and the first thing a keyboard or screen-reader user reaches) stacks the windows in one column, uses larger text and bigger buttons, and turns off the donation pop-up. The page remembers the choice. Link straight to it with [`#accessible`](https://betanyc.github.io/nyc-public-data-directory-1993/#accessible). In both views the controls are real buttons, links and form fields with labels, result counts are announced, and the result and agency lists work with the arrow keys.
 
-Every record links to its page in the original scan. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000. It is plain HTML, CSS and JavaScript (`site/`), with no build step and no outside libraries.
+Every record links to its page in the original scan. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000. It is plain HTML, CSS and JavaScript (`site/`), with no outside libraries.
+
+Every record and agency has its own link, like `…/rec/256/` or `…/agency/3/`; the **Copy URL** button in each window copies it. Those links point to small share pages that give each record its own preview on social media, then open the record in the search site. The pages are made by `scripts/build_share_pages.py`, which the GitHub Actions workflow (`.github/workflows/pages.yml`) runs every time it publishes the site. They are not kept in git. The older `#rec=256` and `#agency=3` links still work.
 
 ## What's here
 
@@ -54,6 +56,7 @@ Every record links to its page in the original scan. To run it locally: `python3
 | `scripts/parse_directory.py` | The parser that produced the verbatim data files from the PDF |
 | `scripts/normalize_text.py` | Produces the clean edition from the verbatim JSON |
 | `scripts/build_agency_tables.py` | Produces the agency table and the name registry |
+| `scripts/build_share_pages.py` | Writes the share pages (`rec/`, `agency/`) at publish time |
 
 ## Two editions: verbatim and clean
 

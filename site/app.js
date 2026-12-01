@@ -213,7 +213,8 @@
   }
 
   function copyUrl(btn) {
-    var url = location.origin + location.pathname + "#" + btn.dataset.copy;
+    // rec=256 -> rec/256/: a share page with its own social preview (scripts/build_share_pages.py)
+    var url = new URL(btn.dataset.copy.replace("=", "/") + "/", location.href.split("#")[0]).href;
     (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () {
       btn.textContent = "Copied";
     }, function () { window.prompt("Copy this URL:", url); });
