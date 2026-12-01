@@ -157,6 +157,7 @@
       li.setAttribute("role", "option");
       li.setAttribute("aria-selected", "false");
       li.id = "res-" + i;
+      li.setAttribute("aria-label", (r.application_name || "No name") + ", " + r.agency + (r.year ? ", activated " + r.year : "") + ", scan page " + r.pdf_page);
       li.innerHTML =
         "<span>" + highlight(r.application_name || "(no name)", ts, whole) + "</span>" +
         "<span>" + highlight(r.agency, ts, whole) + "</span>" +
@@ -244,6 +245,7 @@
       var li = document.createElement("li");
       li.setAttribute("role", "option");
       li.setAttribute("aria-selected", "false");
+      li.id = "ag-" + i;
       li.textContent = a.agency_name + " (" + a.applications.length + ")";
       li.addEventListener("click", function () { showAgency(i); });
       ul.appendChild(li);
@@ -252,10 +254,23 @@
     sel.value = keep;
   }
 
+  var agencySel = 0;
+  $("agency-list").addEventListener("keydown", function (e) {
+    var n = editions[edition].doc.agencies.length, i = agencySel;
+    if (e.key === "ArrowDown") i = Math.min(n - 1, i + 1);
+    else if (e.key === "ArrowUp") i = Math.max(0, i - 1);
+    else if (e.key === "Home") i = 0;
+    else if (e.key === "End") i = n - 1;
+    else return;
+    e.preventDefault();
+    showAgency(i, true);
+  });
   function showAgency(i, quiet) {
     var a = editions[edition].doc.agencies[i];
     var ul = $("agency-list");
     Array.prototype.forEach.call(ul.children, function (li, j) { li.setAttribute("aria-selected", String(j === i)); });
+    agencySel = i;
+    ul.setAttribute("aria-activedescendant", "ag-" + i);
     if (ul.children[i]) ul.children[i].scrollIntoView({ block: "nearest" });
     var recs = editions[edition].records.filter(function (r) { return r.ai === i; });
     $("agency-card").innerHTML =
@@ -360,7 +375,9 @@
 
   /* ---------- URL hash: shareable searches and records ---------- */
   var writing = false;
+  var booting = false;
   function writeHash() {
+    if (booting) return;
     var c = criteria(), p = new URLSearchParams();
     if (c.q) p.set("q", c.q);
     if (c.field !== "all") p.set("in", c.field);
@@ -389,10 +406,67 @@
     $("has-conf").checked = p.get("conf") === "1";
     return p;
   }
-  window.addEventListener("hashchange", function () { if (!writing) boot(); });
+  window.addEventListener("hashchange", function () {
+    if (writing) return;
+    var app = linkedApp();
+    if (new URLSearchParams(location.hash.slice(1)).has("accessible")) setPlain(true);
+    booting = true;
+    boot().then(function () {
+      booting = false;
+      if (app) showWin(app, true);
+    });
+  });
+
+  /* ---------- layout modes ---------- */
+  // Direct links: #find, #agencies, #text, #about, #scan, #files, #betanyc
+  // (or #app=find alongside search terms). #accessible turns on the accessible view.
+  var APPS = { find: "w-find", agencies: "w-agencies", text: "w-text", about: "w-about",
+    scan: "w-scan", files: "w-files", betanyc: "w-betanyc", manager: "w-manager" };
+  var phoneQuery = window.matchMedia("(max-width: 760px)");
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function plain() { return document.body.classList.contains("plain"); }
+  function stacked() { return plain() || phoneQuery.matches; }
+  function applyLayout() { document.body.classList.toggle("stack", stacked()); }
+  function setPlain(on) {
+    document.body.classList.toggle("plain", on);
+    store("pdd-view", on ? "accessible" : "classic");
+    document.querySelectorAll(".view-switch").forEach(function (b) {
+      b.textContent = on ? (b.classList.contains("view-toggle") ? "Classic view" : "Switch to classic view")
+                         : (b.classList.contains("view-toggle") ? "Accessible view" : "Switch to accessible view");
+      b.setAttribute("aria-pressed", String(on));
+    });
+    applyLayout();
+  }
+  phoneQuery.addEventListener ? phoneQuery.addEventListener("change", applyLayout) : phoneQuery.addListener(applyLayout);
+  document.querySelectorAll(".view-switch").forEach(function (b) {
+    b.addEventListener("click", function () {
+      setPlain(!plain());
+      startLayout(null);
+      $("w-manager").querySelector(".title").focus();
+    });
+  });
+  $("skip-search").addEventListener("click", function () { showWin("w-find"); $("q").focus(); });
+
+  // In the stacked layout a newly opened window goes right under the
+  // Directory Manager; a record goes right under Find a Database.
+  var stackTop = 0;
+  function placeInStack(w) {
+    if (w.id === "w-manager") { w.style.order = -100000; return; }
+    if (w.id === "w-record") { w.style.order = (+$("w-find").style.order || 0) + 1; return; }
+    stackTop -= 10;
+    w.style.order = -1000 + stackTop;
+  }
+  var scanLoaded = false;
+  function loadScan() {
+    if (scanLoaded || !sourceLabel) return;
+    scanLoaded = true;
+    $("scan-frame").src = pdf(1);
+    $("scan-open").href = pdf(1);
+  }
 
   /* ---------- window manager ---------- */
   var z = 10;
+  document.querySelectorAll(".win .title").forEach(function (t) { t.setAttribute("tabindex", "-1"); });
   function activate(win) {
     document.querySelectorAll(".win.active").forEach(function (w) { w.classList.remove("active"); });
     win.classList.add("active");
@@ -403,8 +477,18 @@
     w.classList.remove("hidden", "minimized");
     var t = $("tray-" + id); if (t) t.remove();
     activate(w);
-    if (focus) { var f = w.querySelector("input, select, .listbox, button.btn"); if (f && window.innerWidth > 760) f.focus({ preventScroll: true }); }
-    if (window.innerWidth <= 760) w.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (id === "w-scan") loadScan();
+    if (stacked()) {
+      if (w.style.order === "" || focus) placeInStack(w);
+      if (focus) {
+        // announce the window by its title; does not pop up a phone keyboard
+        w.querySelector(".title").focus({ preventScroll: true });
+        w.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    } else if (focus) {
+      var f = w.querySelector("input, select, .listbox, button.btn");
+      if (f) f.focus({ preventScroll: true });
+    }
   }
   function hideWin(w) {
     w.classList.add("hidden");
@@ -424,7 +508,7 @@
     var bar = w.querySelector(".titlebar");
     bar.addEventListener("dblclick", function (e) { if (!e.target.closest("button") && w.querySelector(".max")) w.classList.toggle("maxed"); });
     bar.addEventListener("pointerdown", function (e) {
-      if (e.target.closest("button") || w.classList.contains("maxed") || window.innerWidth <= 760) return;
+      if (e.target.closest("button") || w.classList.contains("maxed") || stacked()) return;
       var sx = e.clientX - w.offsetLeft, sy = e.clientY - w.offsetTop;
       bar.setPointerCapture(e.pointerId);
       function move(ev) {
@@ -444,11 +528,12 @@
     });
   });
   document.querySelectorAll("[data-open]").forEach(function (b) {
-    b.addEventListener("click", function () {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();  // icons are links (#scan etc.) so they can be copied and shared
       var id = b.dataset.open;
       showWin(id, true);
-      if (id === "w-agencies" && !$("agency-card").innerHTML) showAgency(0);
-      if (id === "w-text") $("tq").focus();
+      if (id === "w-agencies" && editions[edition] && !$("agency-card").innerHTML) showAgency(0, true);
+      if (id === "w-text" && !stacked()) $("tq").focus();
     });
   });
   document.addEventListener("keydown", function (e) {
@@ -482,7 +567,7 @@
   /* ---------- donation reminder: every 5 minutes, never stacked ---------- */
   var NAG_MS = 5 * 60 * 1000, nag = $("nag"), nagDue = false;
   function showNag() {
-    if (nag.open) return;
+    if (nag.open || plain()) return;
     if (document.hidden) { nagDue = true; return; }  // wait until the tab is back
     nagDue = false;
     if (nag.showModal) nag.showModal(); else nag.setAttribute("open", "");
@@ -521,24 +606,69 @@
         "</a><span class=\"sz\">" + size(f[1]) + "</span><span class=\"desc\">" + escapeHtml(f[2]) + "</span></li>";
     }).join("");
     $("files-status").textContent = DATA_FILES.length + " file(s) · " + size(total);
-    $("scan-frame").src = pdf(1);
-    $("scan-open").href = pdf(1);
+    if (!$("w-scan").classList.contains("hidden")) loadScan();
   }
 
-  /* ---------- start: every window open, About 1993 on top ---------- */
+  /* ---------- start ----------
+   * Desktop: every window open, About 1993 on top (or the linked window).
+   * Phone or accessible view: Directory Manager, then the linked window if
+   * any, then Find a Database; the rest open from the icons. */
   function fitOnScreen(w) {
     if (window.innerWidth <= 760) return;
     var maxL = window.innerWidth - w.offsetWidth - 8, maxT = window.innerHeight - w.offsetHeight - 8;
     if (w.offsetLeft > maxL) w.style.left = Math.max(0, maxL) + "px";
     if (w.offsetTop > maxT) w.style.top = Math.max(0, maxT) + "px";
   }
-  ["w-files", "w-text", "w-agencies", "w-scan", "w-find", "w-manager", "w-about"].forEach(function (id) {
-    fitOnScreen($(id));
-    activate($(id));
-  });
+  var DESKTOP_START = ["w-files", "w-text", "w-agencies", "w-scan", "w-find", "w-manager", "w-about"];
+  function linkedApp() {
+    var p = new URLSearchParams(location.hash.slice(1)), a = p.get("app");
+    if (a && APPS[a]) return APPS[a];
+    for (var k in APPS) if (p.has(k) && !p.get(k)) return APPS[k];
+    return null;
+  }
+  function startLayout(app) {
+    var recOpen = !$("w-record").classList.contains("hidden");
+    document.querySelectorAll("section.win").forEach(function (w) {
+      if (w.id !== "w-record") w.classList.add("hidden");
+      w.style.order = "";
+    });
+    stackTop = 0;
+    if (stacked()) {
+      ["w-find", app, "w-manager"].forEach(function (id) {
+        if (!id) return;
+        $(id).classList.remove("hidden");
+        placeInStack($(id));
+        activate($(id));
+      });
+      if (recOpen) placeInStack($("w-record"));
+    } else {
+      DESKTOP_START.forEach(function (id) {
+        $(id).classList.remove("hidden");
+        fitOnScreen($(id));
+        activate($(id));
+      });
+      if (app) { $(app).classList.remove("hidden"); fitOnScreen($(app)); activate($(app)); }
+      if (recOpen) activate($("w-record"));
+    }
+    if (!$("w-scan").classList.contains("hidden")) loadScan();
+    if (app === "w-agencies" && editions[edition] && !$("agency-card").innerHTML) showAgency(0, true);
+  }
+
+  var hashView = new URLSearchParams(location.hash.slice(1));
+  setPlain(hashView.has("accessible") || store("pdd-view") === "accessible");
+  var firstApp = linkedApp();
+  startLayout(firstApp);
+  booting = true;
   boot().then(function () {
+    booting = false;
     renderFiles();
     if (!$("agency-card").innerHTML) showAgency(0, true);
-    if (window.innerWidth > 760 && $("w-record").classList.contains("hidden")) $("w-about").querySelector("[data-close]").focus();
-  });
+    var rec = !$("w-record").classList.contains("hidden");
+    if (firstApp && !rec) {
+      if (stacked()) { $(firstApp).scrollIntoView({ block: "start" }); $(firstApp).querySelector(".title").focus({ preventScroll: true }); }
+      else { var f = $(firstApp).querySelector("input, select, .listbox, button.btn"); if (f) f.focus({ preventScroll: true }); }
+    } else if (!stacked() && !rec) {
+      $("w-about").querySelector("[data-close]").focus();
+    }
+  }, function () { booting = false; });
 })();
