@@ -288,7 +288,7 @@
           }).join("") + "</ol>"
         : "<p>No databases listed. The agency promised entries \"in future editions.\"</p>") +
       "<div class=\"btns\"><button class=\"btn\" data-find-agency=\"" + i + "\">Find in this agency…</button></div>";
-    if (!quiet) showWin("w-agencies", true);
+    if (!quiet) { showWin("w-agencies", true); if (!booting) setUrl("agency=" + i); }
   }
 
   $("agency-card").addEventListener("click", function (e) {
@@ -388,8 +388,14 @@
     if (c.access) p.set("access", "1");
     if (c.conf) p.set("conf", "1");
     if (edition !== "clean") p.set("ed", edition);
-    if (current && !$("w-record").classList.contains("hidden")) p.set("rec", current.id);
-    var h = p.toString();
+    // ponytail: ids are positions in the frozen 1993 JSON; reordering the data would move them.
+    if (current && !$("w-record").classList.contains("hidden")) {
+      p = new URLSearchParams({ rec: current.id });  // one record, one URL: no search state
+      if (edition !== "clean") p.set("ed", edition);
+    }
+    setUrl(p.toString());
+  }
+  function setUrl(h) {
     writing = true;
     history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
     writing = false;

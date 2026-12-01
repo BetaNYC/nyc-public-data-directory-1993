@@ -196,6 +196,7 @@ mark { background: var(--mark); color: var(--dark); }
 .msgbox::backdrop { background: transparent; }
 .msgbox[open] { display: flex; }
 .msgbox .titlebar { background: var(--title); color: var(--title-text); }
+.msgbox .client { background: var(--hi); }
 .msgbox .msg { display: flex; align-items: center; gap: 14px; padding: 8px 4px 12px; font-size: 13px; }
 .msgbox .msg p { margin: 0; }
 .btns.center { justify-content: center; }
