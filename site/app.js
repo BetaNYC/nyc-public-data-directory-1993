@@ -252,7 +252,7 @@
     sel.value = keep;
   }
 
-  function showAgency(i) {
+  function showAgency(i, quiet) {
     var a = editions[edition].doc.agencies[i];
     var ul = $("agency-list");
     Array.prototype.forEach.call(ul.children, function (li, j) { li.setAttribute("aria-selected", String(j === i)); });
@@ -273,7 +273,7 @@
           }).join("") + "</ol>"
         : "<p>No databases listed. The agency promised entries \"in future editions.\"</p>") +
       "<div class=\"btns\"><button class=\"btn\" data-find-agency=\"" + i + "\">Find in this agency…</button></div>";
-    showWin("w-agencies", true);
+    if (!quiet) showWin("w-agencies", true);
   }
 
   $("agency-card").addEventListener("click", function (e) {
@@ -452,7 +452,7 @@
     });
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key !== "Escape") return;
+    if (e.key !== "Escape" || nag.open) return;
     var top = null;
     document.querySelectorAll(".win:not(.hidden):not(.minimized)").forEach(function (w) {
       if (w.querySelector(".close") && (!top || +w.style.zIndex > +top.style.zIndex)) top = w;
@@ -479,6 +479,66 @@
       $("status").textContent = "Could not load the directory data. Check your connection and reload.";
     });
   }
-  activate($("w-find"));
-  boot().then(function () { if (window.innerWidth > 760) $("q").focus(); });
+  /* ---------- donation reminder: every 5 minutes, never stacked ---------- */
+  var NAG_MS = 5 * 60 * 1000, nag = $("nag"), nagDue = false;
+  function showNag() {
+    if (nag.open) return;
+    if (document.hidden) { nagDue = true; return; }  // wait until the tab is back
+    nagDue = false;
+    if (nag.showModal) nag.showModal(); else nag.setAttribute("open", "");
+  }
+  setInterval(showNag, NAG_MS);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden && nagDue) showNag(); });
+  $("nag-donate").addEventListener("click", function () { if (nag.close) nag.close(); else nag.removeAttribute("open"); });
+
+  /* ---------- data files window ---------- */
+  var DATA_FILES = [
+    ["data/public-data-directory-1993-clean.json", 223645, "All records, OCR repaired (JSON)"],
+    ["data/public-data-directory-1993.json", 223554, "All records, verbatim as scanned (JSON)"],
+    ["data/public-data-directory-1993-applications-clean.csv", 109396, "269 databases, one per row, repaired (CSV)"],
+    ["data/public-data-directory-1993-applications.csv", 109390, "269 databases, one per row, verbatim (CSV)"],
+    ["data/agencies-1993.csv", 7967, "37 agencies, one per row (CSV)"],
+    ["data/agency-name-registry.csv", 4257, "Agency names over time (CSV)"],
+    ["source/extracted-text.txt", 194323, "Raw OCR text of all 169 pages"],
+    ["source/1993-NYC-Public-Data-Directory.pdf", 9026315, "The original scan (PDF)"],
+    ["scripts/parse_directory.py", 10184, "PDF to verbatim JSON and CSV"],
+    ["scripts/normalize_text.py", 7514, "Builds the repaired edition"],
+    ["scripts/build_agency_tables.py", 5731, "Builds the agency tables"],
+    ["DATA-LICENSE.md", 1766, "Data license (CC0)"],
+    ["LICENSE", 1064, "Code license"]
+  ];
+  function fileUrl(path) {
+    if (sourceLabel === "this site") return path;
+    return /\.(pdf|py|md)$|LICENSE$/.test(path) ? "https://github.com/BetaNYC/nyc-public-data-directory-1993/blob/main/" + path : RAW + path;
+  }
+  function size(n) { return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
+  function renderFiles() {
+    var total = 0;
+    $("file-list").innerHTML = DATA_FILES.map(function (f) {
+      total += f[1];
+      var name = f[0].split("/").pop();
+      return "<li><span class=\"fi\" aria-hidden=\"true\"></span><a href=\"" + fileUrl(f[0]) + "\" target=\"_blank\" rel=\"noopener\" title=\"" + escapeHtml(f[0]) + "\">" + escapeHtml(name) +
+        "</a><span class=\"sz\">" + size(f[1]) + "</span><span class=\"desc\">" + escapeHtml(f[2]) + "</span></li>";
+    }).join("");
+    $("files-status").textContent = DATA_FILES.length + " file(s) · " + size(total);
+    $("scan-frame").src = pdf(1);
+    $("scan-open").href = pdf(1);
+  }
+
+  /* ---------- start: every window open, About 1993 on top ---------- */
+  function fitOnScreen(w) {
+    if (window.innerWidth <= 760) return;
+    var maxL = window.innerWidth - w.offsetWidth - 8, maxT = window.innerHeight - w.offsetHeight - 8;
+    if (w.offsetLeft > maxL) w.style.left = Math.max(0, maxL) + "px";
+    if (w.offsetTop > maxT) w.style.top = Math.max(0, maxT) + "px";
+  }
+  ["w-files", "w-text", "w-agencies", "w-scan", "w-find", "w-manager", "w-about"].forEach(function (id) {
+    fitOnScreen($(id));
+    activate($(id));
+  });
+  boot().then(function () {
+    renderFiles();
+    if (!$("agency-card").innerHTML) showAgency(0, true);
+    if (window.innerWidth > 760 && $("w-record").classList.contains("hidden")) $("w-about").querySelector("[data-close]").focus();
+  });
 })();

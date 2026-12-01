@@ -198,7 +198,9 @@ mark { background: var(--mark); color: var(--dark); }
 .prose p { margin: 0 0 8px; }
 .small { font-size: 11px; color: #333; }
 .split { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px; }
-.split .listbox { height: 100%; min-height: 300px; }
+.split .listbox { height: 100%; min-height: 0; }
+#w-agencies .split { height: 380px; flex: none; }
+#w-text .notepad { height: 220px; }
 .split .card { border: 1px solid var(--dark); padding: 8px; overflow: auto; min-height: 300px; }
 
 /* notepad */
@@ -211,6 +213,38 @@ mark { background: var(--mark); color: var(--dark); }
 .notepad .where { font-family: var(--ui); font-size: 11px; color: #444; }
 .notepad .where button { font: inherit; background: none; border: 0; padding: 0; color: #0000ee; text-decoration: underline; cursor: pointer; }
 .hint { margin: 6px 0; font-weight: normal; }
+
+/* BetaNYC logo and donation */
+.glyph.logo { background: var(--hi); border: 1px solid var(--dark); padding: 0; transform: none; }
+.glyph.logo, .msgbox .msg img { object-fit: cover; object-position: 50% 50%; }
+.donate-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 6px; border: 1px solid var(--shadow); background: var(--hi); }
+.msgbox { position: fixed; inset: 0; margin: auto; width: min(380px, calc(100vw - 32px)); height: fit-content; color: var(--text); flex-direction: column;
+  background: var(--face); border: 1px solid var(--dark); padding: 4px;
+  box-shadow: inset 0 0 0 3px var(--face), inset 0 0 0 4px var(--dark); }
+.msgbox::backdrop { background: transparent; }
+.msgbox[open] { display: flex; }
+.msgbox .titlebar { background: var(--title); color: var(--title-text); }
+.msgbox .msg { display: flex; align-items: center; gap: 14px; padding: 8px 4px 12px; font-size: 13px; }
+.msgbox .msg p { margin: 0; }
+.btns.center { justify-content: center; }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: var(--text); }
+a.btn:visited { color: var(--text); }
+
+/* scan viewer and file list */
+.client.scan { padding: 0; display: flex; }
+.client.scan iframe { flex: 1; width: 100%; min-height: 360px; border: 0; background: var(--shadow); }
+.statusbar a { font-weight: normal; }
+.listbox.files { height: auto; max-height: 300px; }
+.listbox.files li { display: grid; grid-template-columns: 18px minmax(0, 1.4fr) 70px minmax(0, 2fr); gap: 8px; align-items: center; cursor: default; }
+.listbox.files li a { color: inherit; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.listbox.files li a:hover, .listbox.files li a:focus-visible { background: var(--sel); color: var(--sel-text); outline: none; }
+.listbox.files .sz { text-align: right; font-variant-numeric: tabular-nums; }
+.listbox.files .desc { color: #333; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fi { width: 14px; height: 16px; border: 1px solid var(--dark); background: var(--hi); position: relative; }
+.fi::after { content: ""; position: absolute; left: 2px; right: 2px; top: 4px; height: 6px; background: repeating-linear-gradient(var(--shadow) 0 1px, transparent 1px 3px); }
+.brandhead { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.brandhead h3 { margin: 0; border: 0; padding: 0; }
+.prose .gap { margin-top: 14px; }
 
 /* minimized-window icons */
 .tray { position: absolute; left: 8px; bottom: 8px; display: flex; gap: 12px; flex-wrap: wrap; }
@@ -234,7 +268,12 @@ mark { background: var(--mark); color: var(--dark); }
   .listhead span:nth-child(2), .listbox li > span:nth-child(2) { display: none; }
   .split { grid-template-columns: 1fr; }
   .split .listbox { min-height: 0; height: 180px; }
+  #w-agencies .split { height: auto; }
   .card dl { grid-template-columns: 1fr; gap: 2px; }
   .card dd { margin-bottom: 6px; }
   .tray { position: fixed; }
+  #w-about { order: -1; }
+  .listbox.files li { grid-template-columns: 18px minmax(0, 1fr) 64px; }
+  .listbox.files .desc { display: none; }
+  .client.scan iframe { min-height: 420px; }
 }

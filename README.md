@@ -6,13 +6,19 @@ Nearly two decades before the City's open data law (Local Law 11 of 2012) and th
 
 This repository makes that document machine readable for the first time: **37 agencies and 269 database ("application") records**, parsed from the original scan into JSON and CSV.
 
+**Search it online: [betanyc.github.io/nyc-public-data-directory-1993](https://betanyc.github.io/nyc-public-data-directory-1993/)**
+
 ## Search it in your browser
 
-`index.html` is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
+The site at **https://betanyc.github.io/nyc-public-data-directory-1993/** (`index.html`, published with GitHub Pages from `main`) is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
 
 - **Find a Database** searches the 269 records by the directory's own fields (application name, description, database contents, user bureau, status, confidentiality, method of access), by agency, and by year activated. Switch between the clean and verbatim editions, save the results as CSV, and share a search by its URL.
 - **Agency Cardfile** shows each of the 37 agency profiles: address, public liaison, phones, mission and its databases.
 - **Full Text** searches the scan's raw OCR text (`source/extracted-text.txt`), including the introduction, users notes and sample FOIL letters.
+- **Original Scan** shows the 1993 PDF, and **Data Files** lists every file in this repository to open or download.
+- **About 1993** explains the document and how we used AI to build this. **About BetaNYC** introduces BetaNYC, with links to become a BetaBuilder and to subscribe to the newsletter.
+
+Every window opens when the page loads. Every five minutes a small window asks visitors to donate to BetaNYC.
 
 Every record links to its page in the original scan. To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000. It is plain HTML, CSS and JavaScript (`site/`), with no build step and no outside libraries.
 
