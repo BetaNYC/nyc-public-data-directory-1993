@@ -1,0 +1,889 @@
+{
+  "page": 86,
+  "source_image": "page_0086.png",
+  "elements": [
+    {
+      "bbox": [
+        266,
+        217,
+        745,
+        246
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Fire Department",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1667,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4294,
+        "area_px": 14400,
+        "density": 0.29819,
+        "chars": 23,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        225,
+        341,
+        1500,
+        399
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Fire Prevention Information Management System (FPIMS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": -0.0104,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 13226,
+        "area_px": 75343,
+        "density": 0.17554,
+        "chars": 71,
+        "chars_per_1k_ink": 5.37
+      }
+    },
+    {
+      "bbox": [
+        225,
+        436,
+        683,
+        459
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3799,
+        "area_px": 11016,
+        "density": 0.34486,
+        "chars": 20,
+        "chars_per_1k_ink": 5.26
+      }
+    },
+    {
+      "bbox": [
+        225,
+        498,
+        685,
+        522
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4910,
+        "area_px": 11525,
+        "density": 0.42603,
+        "chars": 23,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        225,
+        561,
+        562,
+        584
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3929,
+        "area_px": 8112,
+        "density": 0.48434,
+        "chars": 17,
+        "chars_per_1k_ink": 4.33
+      }
+    },
+    {
+      "bbox": [
+        264,
+        590,
+        1497,
+        676
+      ],
+      "category": "Text",
+      "text": "Fire licenses/permits, fire code inspections/violations, local law compliance inspections, miscellaneous billings, accounts receivable.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": -0.0048,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 23411,
+        "area_px": 107445,
+        "density": 0.21789,
+        "chars": 135,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        221,
+        806,
+        1209,
+        835
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Manpower Analysis Reports (MAG)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9441,
+        "area_px": 30690,
+        "density": 0.30762,
+        "chars": 49,
+        "chars_per_1k_ink": 5.19
+      }
+    },
+    {
+      "bbox": [
+        223,
+        870,
+        679,
+        893
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3884,
+        "area_px": 10968,
+        "density": 0.35412,
+        "chars": 20,
+        "chars_per_1k_ink": 5.15
+      }
+    },
+    {
+      "bbox": [
+        221,
+        932,
+        681,
+        955
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4899,
+        "area_px": 11064,
+        "density": 0.44279,
+        "chars": 23,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        221,
+        994,
+        559,
+        1017
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3755,
+        "area_px": 8136,
+        "density": 0.46153,
+        "chars": 17,
+        "chars_per_1k_ink": 4.53
+      }
+    },
+    {
+      "bbox": [
+        259,
+        1023,
+        1208,
+        1053
+      ],
+      "category": "Text",
+      "text": "Manpower schedules, manpower reports/statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8851,
+        "area_px": 29481,
+        "density": 0.30023,
+        "chars": 48,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1178,
+        1153,
+        1208
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Daily & Monthly Fire Reports",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8586,
+        "area_px": 29047,
+        "density": 0.29559,
+        "chars": 46,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1241,
+        676,
+        1264
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1980",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3852,
+        "area_px": 11016,
+        "density": 0.34967,
+        "chars": 20,
+        "chars_per_1k_ink": 5.19
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1303,
+        678,
+        1326
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4804,
+        "area_px": 11064,
+        "density": 0.4342,
+        "chars": 23,
+        "chars_per_1k_ink": 4.79
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1367,
+        556,
+        1390
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3860,
+        "area_px": 8475,
+        "density": 0.45546,
+        "chars": 17,
+        "chars_per_1k_ink": 4.4
+      }
+    },
+    {
+      "bbox": [
+        256,
+        1396,
+        708,
+        1426
+      ],
+      "category": "Text",
+      "text": "Fire alarms/dispatches.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4347,
+        "area_px": 14043,
+        "density": 0.30955,
+        "chars": 23,
+        "chars_per_1k_ink": 5.29
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1551,
+        1433,
+        1608
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: National Fire Information Reporting System (NFIRS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12653,
+        "area_px": 70760,
+        "density": 0.17882,
+        "chars": 68,
+        "chars_per_1k_ink": 5.37
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1645,
+        674,
+        1668
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1978",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3767,
+        "area_px": 11500,
+        "density": 0.32757,
+        "chars": 20,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1707,
+        676,
+        1730
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4683,
+        "area_px": 11088,
+        "density": 0.42235,
+        "chars": 23,
+        "chars_per_1k_ink": 4.91
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1771,
+        556,
+        1794
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3759,
+        "area_px": 8208,
+        "density": 0.45797,
+        "chars": 17,
+        "chars_per_1k_ink": 4.52
+      }
+    },
+    {
+      "bbox": [
+        256,
+        1800,
+        708,
+        1830
+      ],
+      "category": "Text",
+      "text": "Fire alarms/dispatches.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.0125,
+          "min": -0.0625
+        }
+      },
+      "ink": {
+        "ink_px": 4105,
+        "area_px": 14043,
+        "density": 0.29232,
+        "chars": 23,
+        "chars_per_1k_ink": 5.6
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 907,
+    "content": {
+      "n_tokens": 153,
+      "mean": -0.0029,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 83,
+          "token_id": 320,
+          "logprob": -0.125,
+          "text": " ("
+        },
+        {
+          "index": 166,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 250,
+          "token_id": 5457,
+          "logprob": -0.125,
+          "text": "/v"
+        },
+        {
+          "index": 903,
+          "token_id": 96878,
+          "logprob": -0.0625,
+          "text": "patches"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 437,
+      "mean": -0.0466,
+      "min": -0.875,
+      "p05": -0.4,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 61,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 108,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 842,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 47,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 143,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 504,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 809,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 907,
+      "mean": -0.0236,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.87,
+    "std": 59.17,
+    "dark_fraction": 0.06094
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 152319,
+    "rule_px": 0,
+    "covered_px": 138815,
+    "covered_fraction": 0.91134,
+    "uncovered_px": 13504,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          238,
+          192,
+          1517,
+          280
+        ],
+        "ink_px": 12366
+      }
+    ],
+    "cell_px": 24
+  }
+}

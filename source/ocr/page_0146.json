@@ -1,0 +1,450 @@
+{
+  "page": 146,
+  "source_image": "page_0146.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        219,
+        1365,
+        248
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Records and Information Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9535,
+        "area_px": 33030,
+        "density": 0.28868,
+        "chars": 54,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        217,
+        374,
+        1424,
+        495
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Records and Information Management System (RIMS)\n\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1316,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": -0.0208,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 16723,
+        "area_px": 146400,
+        "density": 0.11423,
+        "chars": 88,
+        "chars_per_1k_ink": 5.26
+      }
+    },
+    {
+      "bbox": [
+        217,
+        532,
+        680,
+        556
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 5101,
+        "area_px": 11525,
+        "density": 0.4426,
+        "chars": 23,
+        "chars_per_1k_ink": 4.51
+      }
+    },
+    {
+      "bbox": [
+        256,
+        562,
+        1485,
+        682
+      ],
+      "category": "Text",
+      "text": "RIMS is an automated system to manage records for the City of New York including the records scheduling process, records disposals and statistics, and accessioning and retrieval from the records center.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 35039,
+        "area_px": 147862,
+        "density": 0.23697,
+        "chars": 202,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        215,
+        720,
+        556,
+        743
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3848,
+        "area_px": 8160,
+        "density": 0.47157,
+        "chars": 17,
+        "chars_per_1k_ink": 4.42
+      }
+    },
+    {
+      "bbox": [
+        254,
+        749,
+        1483,
+        873
+      ],
+      "category": "Text",
+      "text": "Agency certification, retention schedule development, records accessioning, box expansion and box relocation, records requisition and refile, records destruction, statistics generation and reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 35465,
+        "area_px": 152750,
+        "density": 0.23218,
+        "chars": 199,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        213,
+        906,
+        534,
+        929
+      ],
+      "category": "Section-header",
+      "text": "METHOD OF ACCESS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3258,
+        "area_px": 7680,
+        "density": 0.42422,
+        "chars": 16,
+        "chars_per_1k_ink": 4.91
+      }
+    },
+    {
+      "bbox": [
+        252,
+        935,
+        1440,
+        1023
+      ],
+      "category": "Text",
+      "text": "Agency records center holdings in RIMS are available to the public, with permission from the agency having jurisdiction over the records.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23453,
+        "area_px": 105109,
+        "density": 0.22313,
+        "chars": 137,
+        "chars_per_1k_ink": 5.84
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 418,
+    "content": {
+      "n_tokens": 134,
+      "mean": -0.0056,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 93,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        },
+        {
+          "index": 139,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 88,
+          "token_id": 320,
+          "logprob": -0.125,
+          "text": " ("
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 162,
+      "mean": -0.0694,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 11,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 57,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 68,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 121,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 159,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 335,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 23,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 63,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.375,
+          "text": "Page"
+        },
+        {
+          "index": 52,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 418,
+      "mean": -0.0293,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.7,
+    "std": 57.83,
+    "dark_fraction": 0.05805
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 145723,
+    "rule_px": 0,
+    "covered_px": 132422,
+    "covered_fraction": 0.90872,
+    "uncovered_px": 13301,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          228,
+          192,
+          1508,
+          312
+        ],
+        "ink_px": 12618
+      },
+      {
+        "bbox": [
+          831,
+          1969,
+          885,
+          1989
+        ],
+        "ink_px": 556
+      }
+    ],
+    "cell_px": 24
+  }
+}

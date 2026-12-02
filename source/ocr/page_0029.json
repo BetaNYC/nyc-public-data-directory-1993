@@ -1,0 +1,713 @@
+{
+  "page": 29,
+  "source_image": "page_0029.png",
+  "elements": [
+    {
+      "bbox": [
+        262,
+        216,
+        900,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5496,
+        "area_px": 19260,
+        "density": 0.28536,
+        "chars": 31,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        222,
+        341,
+        898,
+        429
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Law 10/80\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.0057,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 9657,
+        "area_px": 61200,
+        "density": 0.15779,
+        "chars": 54,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        220,
+        468,
+        682,
+        491
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 4738,
+        "area_px": 11160,
+        "density": 0.42455,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        260,
+        497,
+        1475,
+        620
+      ],
+      "category": "Text",
+      "text": "Compliance tracking of all buildings over 6 stories, whose owners are required to arrange for a facade inspection by a registered architect or professional engineer every 5 years. A report of the inspection must be filed with the Department.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 45,
+          "mean": -0.0028,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 39750,
+        "area_px": 152625,
+        "density": 0.26044,
+        "chars": 241,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        220,
+        652,
+        559,
+        676
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3723,
+        "area_px": 8525,
+        "density": 0.43672,
+        "chars": 17,
+        "chars_per_1k_ink": 4.57
+      }
+    },
+    {
+      "bbox": [
+        260,
+        682,
+        1376,
+        774
+      ],
+      "category": "Text",
+      "text": "Inspection reports, public safety inspections, local law compliance inspections, safety non-compliance summons, structural non-compliance summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24672,
+        "area_px": 104253,
+        "density": 0.23666,
+        "chars": 146,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        216,
+        930,
+        953,
+        1019
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Law 41 of 78\nYEAR ACTIVATED: 3/83",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9304,
+        "area_px": 67431,
+        "density": 0.13798,
+        "chars": 57,
+        "chars_per_1k_ink": 6.13
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1054,
+        676,
+        1077
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4565,
+        "area_px": 11160,
+        "density": 0.40905,
+        "chars": 23,
+        "chars_per_1k_ink": 5.04
+      }
+    },
+    {
+      "bbox": [
+        254,
+        1084,
+        1504,
+        1144
+      ],
+      "category": "Text",
+      "text": "Tracking of all F4C (CABARETS) in the City of New York to monitor compliance with requirements set forth in Local Law 41.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18971,
+        "area_px": 76616,
+        "density": 0.24761,
+        "chars": 121,
+        "chars_per_1k_ink": 6.38
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1177,
+        554,
+        1201
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3613,
+        "area_px": 8550,
+        "density": 0.42257,
+        "chars": 17,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        254,
+        1208,
+        1475,
+        1269
+      ],
+      "category": "Text",
+      "text": "City managed properties, public safety inspections, local law compliance inspections, inspection reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17713,
+        "area_px": 76074,
+        "density": 0.23284,
+        "chars": 105,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1427,
+        949,
+        1516
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Law 16 of 84\nYEAR ACTIVATED: 8/87",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9434,
+        "area_px": 66870,
+        "density": 0.14108,
+        "chars": 57,
+        "chars_per_1k_ink": 6.04
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1551,
+        672,
+        1575
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4512,
+        "area_px": 11625,
+        "density": 0.38813,
+        "chars": 23,
+        "chars_per_1k_ink": 5.1
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1581,
+        1331,
+        1642
+      ],
+      "category": "Text",
+      "text": "This module of the BIS system tracks the compliance of properties subject to Local Law 16/84 - Fire Safety.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16384,
+        "area_px": 68418,
+        "density": 0.23947,
+        "chars": 107,
+        "chars_per_1k_ink": 6.53
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1675,
+        549,
+        1698
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3594,
+        "area_px": 8184,
+        "density": 0.43915,
+        "chars": 17,
+        "chars_per_1k_ink": 4.73
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1705,
+        1349,
+        1762
+      ],
+      "category": "Text",
+      "text": "Local law compliance inspections, safety non-compliance summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10693,
+        "area_px": 64032,
+        "density": 0.16699,
+        "chars": 64,
+        "chars_per_1k_ink": 5.99
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 822,
+    "content": {
+      "n_tokens": 244,
+      "mean": -0.0036,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 132,
+          "token_id": 72092,
+          "logprob": -0.625,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 181,
+          "token_id": 7824,
+          "logprob": -0.125,
+          "text": " owners"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 336,
+      "mean": -0.0446,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 226,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 53,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 270,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 275,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 394,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 491,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 584,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 654,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 785,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 822,
+      "mean": -0.0198,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.77,
+    "std": 68.35,
+    "dark_fraction": 0.08121
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 199832,
+    "rule_px": 0,
+    "covered_px": 186819,
+    "covered_fraction": 0.93488,
+    "uncovered_px": 13013,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          235,
+          192,
+          1520,
+          280
+        ],
+        "ink_px": 12508
+      }
+    ],
+    "cell_px": 24
+  }
+}

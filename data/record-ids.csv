@@ -1,0 +1,274 @@
+record_id,pdf_page,application_name
+0,19,Client Information
+1,19,Grants Management
+2,20,HEAP VI
+3,20,Performance Based System (PBS)
+4,22,Billing and Aging Report
+5,22,BIS-Accounting Module
+6,22,BIS-Application Processing Module
+7,23,BIS-Complaint Tracking Module
+8,23,BIS-Pre-Filing/Fee Estimation
+9,23,BIS-Landmarks Module
+10,24,BIS-Permit Issuance Module
+11,24,BIS-Plan Examinations Module
+12,24,BIS-Property Profile Tracking Module
+13,25,Boiler and Elevator Periodic Reinspection
+14,25,Boiler Inspection Billing System
+15,25,Boiler Inspection Routing and Query System
+16,25,Construction Site Safety System
+17,26,Electrical Control Inspection System
+18,26,Elevator Inspection Billing System
+19,26,Loft System
+20,27,Environmental Control Board
+21,27,Management Report
+22,27,Illuminated Sign Permit and Fee Billing System
+23,28,On-line Elevator Billing System
+24,28,Local Law 5 - Low Rise Buildings
+25,28,Local Law 5 of 73 - High Rise Buildings
+26,29,Local Law 10/80
+27,29,Local Law 41 of 78
+28,29,Local Law 16 of 84
+29,30,On-Line Mandatory Elevator Inspection Tracking System
+30,30,Plumbing Licensing System
+31,30,Public Assembly Permit Billing System
+32,31,Saturday Variance
+33,33,Company Tracking System
+34,33,Procurement Outreach Program
+35,33,Bonding Technical Assistance
+36,34,Energy Cost Savings Program
+37,34,Economic Development Zones
+38,34,Local Development Corporations
+39,34,Contractor Workforce Analysis
+40,35,Division of Economic & Financial Opportunity (DEFO) Certified Companies
+41,35,DEFO Contract Compliance
+42,35,Integrated Work Permits/Inspection System
+43,36,Parking Violations
+44,36,Criminal Violations
+45,36,Wharfage
+46,36,Film Site Permits
+47,38,"Campaign Finance Information System (""CFIS"")"
+48,40,GEOSUPPORT INFORMATION SYSTEM (GIS) & RELATED CARTOGRAPHIC FILES
+49,41,LAND USE MANAGEMENT INFORMATION SYSTEM (LUMIS)
+50,42,MISLAND
+51,43,HOUSING DATABASE
+52,43,SELECTED PUBLIC FACILITIES FILE
+269,44,FBI INDEX CRIMES-UNIFORM CRIME REPORTS (UCR)
+53,44,FIRE INCIDENTS AND MALICIOUS FALSE ALARM REPORTS
+54,44,IMMIGRATION DATA
+55,45,COMMUNITY DISTRICT PROFILES OF POPULATION AND HOUSING CENSUS DATA
+56,45,POPULATION AND HOUSING CENSUS DATA FOR SELECTED SERVICE DISTRICTS
+57,46,SOCIOECONOMIC DATA FROM THE 1990 CENSUS
+58,46,DEMOGRAPHIC AND SOCIOECONOMIC DATA FROM THE 1980 CENSUS
+59,47,SCHOOL ENROLLMENT PROJECTIONS FILE
+60,47,RESIDENTIAL FACILITIES IN NEW YORK CITY
+61,48,POST CENSAL DEMOGRAPHIC ESTIMATES
+62,48,FISCAL & GRANTS MANAGEMENT
+63,50,Claims Information Management Systems
+64,50,Cash Flow
+65,50,Citizen Action Complaint System
+66,51,Bond Refund System
+67,51,Bank Account Master Record
+68,51,Automated Investment Management System
+69,52,Short Term Investment Reporting System (STIRS)
+70,52,Miscellaneous Payroll
+71,52,Funded Debt
+72,53,Lease Expense/Income
+73,53,Historic System
+74,53,Garnishee
+75,54,Fixed Assets
+76,54,Contract Administration and Tracking System
+77,54,Deferred Wages Repayment
+78,55,Prevailing Wage Rates
+79,55,Directive 6 Reimbursement Account
+80,55,Pension Related Applications
+81,56,Workers' Compensation
+82,56,Security Deposit
+83,58,Consumer Affairs Management Information System
+84,60,Vendor Information Exchange System (VENDEX)
+85,62,Cashier/Commissary System
+86,62,Inmate Information System
+87,62,Inmate Infractions
+88,63,Inmate Intake Monitoring System
+89,63,Inmate Overload Tracking System
+90,63,State Ready tracking System
+91,65,Job Training and Partnership Act (JTPA) Participants
+92,65,JTPA Payroll
+93,67,Material Safety Data System (MSDS)
+94,67,Hazardous Materials Response (SRR)
+95,67,Sewer Submission Tracking System (SSTS)
+96,68,Bureau of Air Resources Management Information System (BARAMIS)
+97,68,Automated Violations Processing System (AVPS)
+98,69,Central Computer Assisted Drafting and Design (CADD)
+99,69,Automated Complaint System (DEPACS)
+100,69,Bureau of Water and Energy Conservation (BWEC) Meters (METERS)
+101,70,BWEC Frontage (FRONTAGE)
+102,70,BWEC Universal Metering System (UMS)
+103,70,BWEC Jamaica Water System (JWS)
+104,72,FAIRTAX Taxpayer Identification
+105,73,Match Warrant and Vendor
+106,73,Landlord Information Returns
+107,73,FAIRTAX - Returns Processing
+108,74,Commercial Rent Tax
+109,74,Real Property Transfer Tax (RPTT)
+110,74,Real Property Income & Expense
+111,75,FAIRTAX - Charge Processing
+112,75,Commercial Motor Vehicle
+113,75,Annual Vault Charge
+114,76,Coin Operated Amusement Device (COAD) Charge
+115,76,Open Balance System
+116,76,Liquor Tax Charge
+117,77,Rent Stabilization Charge
+118,77,FAIRTAX - Accounts Receivable
+119,77,No Good Check Processing
+120,78,FAIRTAX - Records
+121,78,Mortgage Deed System
+122,78,Uniform Commercial Code/Federal Lien
+123,79,FAIRTAX - Case Tracking
+124,79,Audit System
+125,79,Tax Commission Tracking
+126,80,Lease Registration
+127,80,In-Rem
+128,80,Installment Agreement
+129,81,FAIRTAX - Collections
+130,81,Property System
+131,83,Integrated Financial Management System
+132,83,Payroll Management System
+133,85,BICS 80/Daily-MTD-YTD Fire Statistical System (BIS 80)
+134,85,Computerized Alarm Assignment System (CAAS)
+135,85,Critical Information Dispatch System (CIDS)
+136,85,Mapper Systems (Mapper)
+137,86,Fire Prevention Information Management System (FPIMS)
+138,86,Manpower Analysis Reports (MAG)
+139,86,Daily & Monthly Fire Reports
+140,86,National Fire Information Reporting System (NFIRS)
+141,87,Starfire (Starfire)
+142,87,Weighted Response Index (WRI)
+143,89,Capital Funds Monitoring System (CFMS)
+144,89,Commodity Line Item Purchasing System (CLIPS)
+145,89,Storehouse Inventory
+146,90,Fleet Administration Maintenance Information System (FAMIS)
+147,90,Fuel Utilization Monitoring Equipment System (FUMES)
+148,90,Tenant Accounting System
+149,91,Mortgage Accounting / Sales Receivable System
+150,91,Integrated Property Information System (IPIS)
+151,93,PC Network To Link Field Sites
+152,93,BPC Code Enforcement - On-Line MF
+153,93,Daycare Master File
+154,94,Daily Time Sheet - Data Entry Wang
+155,94,Day Camp Inspection Reports Data Center VS-65
+156,94,Inspection Report Forms - Data Entry
+157,95,Retrovirology & Immunobiology Lab System
+158,95,Lead Poisoning Control System - On-Line
+159,95,Case Tracking System - ME
+160,96,Radioactive Materials License Data Base
+161,96,Tuberculosis Control System - Central
+162,97,AIDS Reporting System
+163,97,Births On-Line Record Retrieval
+164,97,Induced Termination
+165,98,Lab Improvements STD
+166,98,Handicapped Children
+167,98,Hepatitis
+168,99,Diagnostic Immunology Proficiency Testing
+270,99,Patient Information and Billing System/Data Line
+169,100,Permit On-Line System
+170,100,Vital Records & Statistics
+171,101,Preventable Disease
+172,101,Sexually Transmitted Disease On-Line System
+173,102,Venereal Disease
+174,102,Prevention of Perinatal Aids Transmission
+175,103,Vital Statistics Special Request On-Line MF
+176,109,Custody Control System
+177,109,Food Services Inventory
+178,109,Non-Secure Detention Inventory Tracking System
+179,110,Plant Management Inventory
+180,110,Property Management/Fiscal Business Inventory
+181,110,Sneaker Inventory
+182,111,Visitor System
+183,111,DJJ Fund Inc.
+184,111,Property Management Expenditures Tracking System
+185,112,Volunteers Database
+186,114,PREMIUM ACCOUNTING/CENTRAL ENROLLMENT SYSTEM RETIREE (PACES)
+187,114,PREMIUM ACCOUNTING/CONTROL ENROLLMENT SYSTEM/ACTIVE (PACES II)
+188,116,Permit Application Tracking System (PATS)
+189,118,Citylaw
+190,118,"City of New York, Workers' Compensation System"
+191,120,Loft Data
+192,122,ASSET INVENTORY MANAGEMENT SYSTEMS
+193,123,CAPIS
+194,124,COMMUNITY BOARD REPORTS
+195,125,QUARTERLY ALLOCATION SYSTEM
+196,127,Expenditure by Contract
+197,127,Mental Hygiene Service Directory
+198,127,Levels of Service by Contract
+199,127,Budget by Contract
+200,128,Priority Agency Review Council
+201,130,ABCD Site Rating System
+202,130,Capital Projects Tracking System
+203,130,Computer Aided Drafting and Design
+204,131,Concession Billing System
+205,131,Forestry Contractual Tracking System
+206,132,Inventory Control System
+207,132,Parklands Property List
+208,132,Staffing Census Analysis
+209,133,Work Order Tracking System (WOTS)
+210,135,Application Production and Processing System
+211,135,"Certification Evaluation, Reporting/Tracking System"
+212,135,Managerial Analysis and Tracking System
+213,136,Monitor Processing System
+214,136,Personnel Investigation Control and Tracking System
+215,136,Personnel Reporting and Information System for Employees
+216,137,Unemployment Insurance
+271,137,Citywide Equal Employment Database System
+217,141,Differential Supervision Program
+218,141,Central Placement Unit
+219,143,Arrest to Arraignment Computer Simulation Model
+220,143,Corporation Counsel Case Tracking System
+221,144,Dept. of Probation Family Court Services System
+222,144,Corporation Counsel System for the Handicapped
+223,146,Records and Information Management System (RIMS)
+224,148,Private Carter System
+225,148,Sanitation Control and Analysis Network (SCAN)/Manpower Allocation and Reporting
+226,150,Sheriff's Case Tracking System (Case Tracking)
+227,150,Sheriff's Business Tracking system (Business Tracking)
+228,150,Scufflock Tow Program (Scofftow)
+229,152,Centralized Safety and Inspection
+230,152,Complaint Tracking System
+231,152,Driver on-line System and Reports
+232,153,Vehicle On-line Inquiry
+233,155,Cable Television Construction Status
+234,155,Cable Television Consumer Complaint Summary
+235,157,Management Oriented Street Attributes Information Control System (MOSAICS - Geosupport)
+236,157,Pothole Identification
+237,157,Street Assessment
+272,158,Car Inventory System (CIS)
+238,158,Traffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)
+239,158,Traffic Control Roster System
+240,159,Motorist Information Computerize Exchange
+241,159,Accident Records Library
+242,159,Transportation Agency Permits System (TAPS)
+243,160,Parking Information Management (PIMS)
+244,160,Vehicle Traffic Control System (VTCS)
+245,160,Preventative Signal Maintenance (PSM)
+246,160,Special Vehicle Identification (SVI)
+247,161,Street Lighting (SL)
+248,161,Daily Signal Maintenance (SGM)
+249,161,"Sign, Traffic, Accidents Terminal User System (STATUS)"
+250,162,Vehicular Travel Time Reporting System (VTTRS)
+251,162,Tow Pound Information System (TOPIS)
+252,162,Air Quality Modeling
+253,163,Safe Team (S.A.F.E.)
+254,163,Tractor Trailer Accident Library (TRUCACC)
+255,163,Traffic Count Process & Analysis System (TCPAS)
+256,164,City Environmental Quality Review (CEQR)
+257,164,Computer Oriented Research Project to Study the Expired (CORPSE)
+258,164,Bid Letting System
+259,165,Consultant Contracts
+260,165,DOT BIN Inventory
+261,165,Flagged Bridge Tracking - On-Line Version (FBT)
+262,166,Flagged Bridge Tracking - Batch (MVS) Version
+263,166,Microfilm Index
+264,166,Project Status Monitoring
+265,167,State BIN Inventory
+266,167,Annual Bridge Report
+267,167,Summons Tracking Accounts Receivable System (STARS)
+268,169,Youth Services Integrated Database (YBID)

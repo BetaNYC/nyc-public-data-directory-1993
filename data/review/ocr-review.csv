@@ -1,0 +1,96 @@
+category,word,count,pages,fields,example
+symbol,1099r,1,55,database_contents,"…ing W4P, Welfare Benefits, Medicare, W2P and 1099R System, Pension On-Line Inquiry."
+symbol,214a3,1,124,application_description,… fulfill the requirements of Charter Section 214a3.
+symbol,50h,1,50,database_contents,"…ounts, court and file folder location codes, 50H hearing dates, litigation dates."
+symbol,7am,1,162,application_description,…orts with comparisons (2 day 12 hour sample (7AM to 7PM) per study).
+symbol,7pm,1,162,application_description,…th comparisons (2 day 12 hour sample (7AM to 7PM) per study).
+symbol,f4c,1,29,application_description,Tracking of all F4C (CABARETS) in the City of New York to monito…
+symbol,w2p,1,55,database_contents,"…s including W4P, Welfare Benefits, Medicare, W2P and 1099R System, Pension On-Line Inquiry."
+symbol,w4p,1,55,database_contents,"…roll database-related applications including W4P, Welfare Benefits, Medicare, W2P and 1099R S…"
+word,mainframe,15,40 41 43 44 45 46 47 48,application_description database_contents,…y other City computer applications on an IBM mainframe. The data files in GIS are specially structu…
+word,mapinfo,4,40,database_contents,…e. LION Single Line Street Base Map Files in MapInfo (R) format for use with DOS operating system…
+word,ssn's,3,51 65,database_contents,SSN's surnames and initials; and installment amoun…
+word,ssns,3,55 56,database_contents,"Names, SSNs and other data and statistics extracted from…"
+word,acct,2,51 158,application_name database_contents,"Names and addresses of agencies and banks; acct. no, status, purpose (investment, expense, t…"
+word,bytes,2,40,database_contents,…bers. 3. Cartographic Files on Floppy Disks--Bytes of the Big Apple (TM)* Tax Block Files in DX…
+word,cashflow,2,125,application_description,"…us fiscal monitoring exercises which include cashflow, variance reporting and surplus/needs exerci…"
+word,citylaw,2,118,application_name database_contents,Citylaw
+word,starfire,2,87,application_name,Starfire (Starfire)
+word,censal,1,48,application_description,"Post-censal population estimates, birth and death projec…"
+word,computerize,1,159,application_name,Motorist Information Computerize Exchange
+word,cpus,1,111,application_description,"…lowing hardware, modems, monitors, printers, CPUs, keyboards, telecommunication lines, and the…"
+word,dataline,1,98,database_contents,"Health inspections, dataline reporting system, registrations, financial r…"
+word,downtime,1,90,database_contents,"… work orders, maintenance history; labor and downtime data."
+word,edzs,1,34,application_description,…ing of businesses in the 4 currently defined EDZs that are eligible for services administered …
+word,enf,1,158,application_name,Traffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)
+word,interfund,1,130,application_description,"…projects. The system comprises five modules: InterFund Agreement, Management Services, Design Statu…"
+word,macintosh,1,40,database_contents,… Illustrator 88 (TM) format for use on Apple Macintosh (R) computers. These files have tax block ou…
+word,microcomputer,1,40,application_description,"…ories, computer generated printed maps and a microcomputer-usable format on floppy disks that are for s…"
+word,microcomputers,1,40,database_contents,"… Block Files in DXF (TM) format for use with microcomputers running DOS. These have tax block outlines, …"
+word,rept,1,158,application_name,Traffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)
+word,scofftow,1,150,application_name,Scufflock Tow Program (Scofftow)
+word,scufflock,1,150,application_name,Scufflock Tow Program (Scofftow)
+word,sys,1,158,application_name,Traffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)
+word,taxblock,1,43,method_of_access,"…sts all buildings in the Housing Database by taxblock and lot, and includes the building address, …"
+word,underemployed,1,64,agency.mission_statement,"…d educational programs to the unemployed and underemployed, including dislocated workers, and economica…"
+word,watermain,1,69,database_contents,"…t drawings, treatment plant design drawings, watermain mapping."
+acronym,capis,16,123 124,application_description application_name database_contents,CAPIS
+acronym,cdcsa,9,44 45 46 48 53,application_description database_contents,…each crime type. The database resides on the CDCSA mainframe.
+acronym,fairtax,7,72 73 75 77 78 79 81,application_name,FAIRTAX Taxpayer Identification
+acronym,bwec,4,69 70,application_name,Bureau of Water and Energy Conservation (BWEC) Meters (METERS)
+acronym,gis,4,40,application_description application_name,GEOSUPPORT INFORMATION SYSTEM (GIS) & RELATED CARTOGRAPHIC FILES
+acronym,jtpa,4,65,application_description application_name database_contents,Job Training and Partnership Act (JTPA) Participants
+acronym,misland,4,42,application_description application_name method_of_access,MISLAND
+acronym,cadd,3,69 130,application_description application_name,…ntral Computer Assisted Drafting and Design (CADD)
+acronym,cfis,3,38,application_description application_name,"Campaign Finance Information System (""CFIS"")"
+acronym,fsc,3,123,application_description,…an approval status or Financial Status Code (FSC). A project has approved status if OMB chang…
+acronym,pms,3,53 83,application_description,…yroll for those small agencies not served by PMS.
+acronym,qas,3,125,application_description,… an agency. The Quarterly Allocation System (QAS) is used to plan and monitor monthly spendin…
+acronym,avps,2,68,application_description application_name,Automated Violations Processing System (AVPS)
+acronym,baramis,2,27 68,application_description application_name,This module is an interface between DEP's BARAMIS system and BIS. All ECB construction violati…
+acronym,cics,2,96 123,application_description,"CICS System that allows user to add, update, disp…"
+acronym,dgs,2,73 89,application_description,…es Department of Finance Warrant file to NYC DGS-Municipal Supplies file.
+acronym,dxf,2,40,database_contents,…es of the Big Apple (TM)* Tax Block Files in DXF (TM) format for use with microcomputers runn…
+acronym,famis,2,90,application_description application_name,…ministration Maintenance Information System (FAMIS)
+acronym,ibm,2,40 166,application_description,…ly by other City computer applications on an IBM mainframe. The data files in GIS are special…
+acronym,ifms,2,83,application_description,IFMS monitors the budget and performs all account…
+acronym,ipis,2,90 91,application_description application_name,… sent. Includes collections. Interfaces with IPIS for enforcement data.
+acronym,lumis,2,41,application_description application_name,LAND USE MANAGEMENT INFORMATION SYSTEM (LUMIS)
+acronym,nsd,2,108,agency.mission_statement,…fford Juvenile Center. Non-secure detention (NSD) is provided through a network of 10 group h…
+acronym,nycta,2,67,database_contents,"…NYC/DOT inspections, private sewer, NYS/DOT, NYCTA, PDC/EDC); submission-site connection propos…"
+acronym,rptt,2,74,application_description application_name,Real Property Transfer Tax (RPTT)
+acronym,ssn,2,72 81,database_contents,"Names, Addresses, SSN/EIN, Tax Account. (Note: All old Department …"
+acronym,bec,1,26,application_description,…ks the flow of Bureau of Electrical Control (BEC) Applications for electrical work from initi…
+acronym,bla,1,55,user_bureau,Claims and Adjudications/Labor Law Div./BLA
+acronym,bpc,1,93,application_name,BPC Code Enforcement - On-Line MF
+acronym,camis,1,58,application_description,CAMIS is the agency's informational centerpiece. I…
+acronym,cbs,1,131,application_description,"CBS tracks contract information, leasing, gross …"
+acronym,censal,1,48,application_name,POST CENSAL DEMOGRAPHIC ESTIMATES
+acronym,cjis,1,142,agency.liaison_title,Executive Assistant - CJIS
+acronym,coad,1,76,application_name,Coin Operated Amusement Device (COAD) Charge
+acronym,cobol,1,123,application_description,"…cation programs are written in command level COBOL, and many call modules or routines are assem…"
+acronym,cpts,1,130,application_description,The Capital Projects Tracking System (CPTS) is a project management tool for all capita…
+acronym,depacs,1,69,application_name,Automated Complaint System (DEPACS)
+acronym,efta,1,52,application_description,"EFTA, Financial Investments and Management Report…"
+acronym,fbt,1,165,application_name,Flagged Bridge Tracking - On-Line Version (FBT)
+acronym,fpims,1,86,application_name,…re Prevention Information Management System (FPIMS)
+acronym,hazmat,1,67,database_contents,Hazardous incidents responded to by DEP/HAZMAT.
+acronym,jws,1,70,application_name,BWEC Jamaica Water System (JWS)
+acronym,mtd,1,85,application_name,BICS 80/Daily-MTD-YTD Fire Statistical System (BIS 80)
+acronym,mvs,1,166,application_name,Flagged Bridge Tracking - Batch (MVS) Version
+acronym,nfirs,1,86,application_name,National Fire Information Reporting System (NFIRS)
+acronym,npr,1,130,application_description,"…rgoing ABCD, Neighborhood Parks Restoration (NPR), Audit, and Jointly Operated Playground ins…"
+acronym,nyfd,1,68,application_description,"…ct types: Violation data in relation to BAR, NYFD, and DOB; and Application and permit data fo…"
+acronym,nymtc,1,48,database_contents,…YC's OMB-adopted expense/revenue budgets and NYMTC-approved project budgets/work programs for v…
+acronym,srr,1,67,application_name,Hazardous Materials Response (SRR)
+acronym,svi,1,160,application_name,Special Vehicle Identification (SVI)
+acronym,tcpas,1,163,application_name,Traffic Count Process & Analysis System (TCPAS)
+acronym,tiras,1,158,application_name,…ffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)
+acronym,trucacc,1,163,application_name,Tractor Trailer Accident Library (TRUCACC)
+acronym,ucr,1,44,application_name,FBI INDEX CRIMES-UNIFORM CRIME REPORTS (UCR)
+acronym,ums,1,70,application_name,BWEC Universal Metering System (UMS)
+acronym,vtcs,1,160,application_name,Vehicle Traffic Control System (VTCS)
+acronym,vttrs,1,162,application_name,Vehicular Travel Time Reporting System (VTTRS)
+acronym,wri,1,87,application_name,Weighted Response Index (WRI)
+acronym,ybid,1,169,application_name,Youth Services Integrated Database (YBID)
+acronym,ytd,1,85,application_name,BICS 80/Daily-MTD-YTD Fire Statistical System (BIS 80)

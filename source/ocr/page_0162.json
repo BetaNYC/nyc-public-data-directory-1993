@@ -1,0 +1,812 @@
+{
+  "page": 162,
+  "source_image": "page_0162.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        204,
+        983,
+        233
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1389,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6610,
+        "area_px": 22140,
+        "density": 0.29855,
+        "chars": 36,
+        "chars_per_1k_ink": 5.45
+      }
+    },
+    {
+      "bbox": [
+        208,
+        328,
+        1496,
+        358
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Vehicular Travel Time Reporting System (VTTRS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11645,
+        "area_px": 40052,
+        "density": 0.29075,
+        "chars": 64,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        208,
+        392,
+        502,
+        416
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.625,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3198,
+        "area_px": 7400,
+        "density": 0.43216,
+        "chars": 15,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        206,
+        455,
+        665,
+        479
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4981,
+        "area_px": 11525,
+        "density": 0.43219,
+        "chars": 23,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        246,
+        485,
+        1402,
+        578
+      ],
+      "category": "Text",
+      "text": "Sampled travel times by 16 cross streets and 12 avenues in Manhattan. Semi-annual reports with comparisons (2 day 12 hour sample (7AM to 7PM) per study).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 26291,
+        "area_px": 107880,
+        "density": 0.24371,
+        "chars": 153,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        206,
+        613,
+        543,
+        636
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3871,
+        "area_px": 8136,
+        "density": 0.47579,
+        "chars": 17,
+        "chars_per_1k_ink": 4.39
+      }
+    },
+    {
+      "bbox": [
+        244,
+        642,
+        1437,
+        735
+      ],
+      "category": "Text",
+      "text": "Air emissions complaints, management reporting, air quality, program reports, research/planning, grants/specific funded programs, transportation.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 26280,
+        "area_px": 112518,
+        "density": 0.23356,
+        "chars": 145,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        203,
+        861,
+        1292,
+        890
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Tow Pound Information System (TOPIS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9901,
+        "area_px": 32730,
+        "density": 0.30251,
+        "chars": 54,
+        "chars_per_1k_ink": 5.45
+      }
+    },
+    {
+      "bbox": [
+        203,
+        924,
+        497,
+        948
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3084,
+        "area_px": 7350,
+        "density": 0.41959,
+        "chars": 15,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        201,
+        986,
+        661,
+        1010
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4907,
+        "area_px": 11450,
+        "density": 0.42856,
+        "chars": 23,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1016,
+        1496,
+        1138
+      ],
+      "category": "Text",
+      "text": "Inventory of towed vehicles, dates they were in and out, plate number, state, make and color of the vehicle. Also location of the pound. For abandoned vehicles they maintain additional data for resale, owner name and vehicle identification number.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 48,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 41419,
+        "area_px": 153476,
+        "density": 0.26987,
+        "chars": 247,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1175,
+        539,
+        1199
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3924,
+        "area_px": 8400,
+        "density": 0.46714,
+        "chars": 17,
+        "chars_per_1k_ink": 4.33
+      }
+    },
+    {
+      "bbox": [
+        240,
+        1205,
+        1088,
+        1235
+      ],
+      "category": "Text",
+      "text": "Administrative reports, abandoned vehicles.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7680,
+        "area_px": 26381,
+        "density": 0.29112,
+        "chars": 43,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1361,
+        973,
+        1391
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Air Quality Modeling",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7336,
+        "area_px": 23901,
+        "density": 0.30693,
+        "chars": 38,
+        "chars_per_1k_ink": 5.18
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1426,
+        493,
+        1449
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3071,
+        "area_px": 6960,
+        "density": 0.44124,
+        "chars": 15,
+        "chars_per_1k_ink": 4.88
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1488,
+        657,
+        1512
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4741,
+        "area_px": 11350,
+        "density": 0.41771,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        240,
+        1518,
+        1032,
+        1549
+      ],
+      "category": "Text",
+      "text": "Supports air quality monitoring program.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7208,
+        "area_px": 25440,
+        "density": 0.28333,
+        "chars": 40,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1583,
+        553,
+        1607
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3817,
+        "area_px": 8750,
+        "density": 0.43623,
+        "chars": 18,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1613,
+        1413,
+        1673
+      ],
+      "category": "Text",
+      "text": "Transportation, program reports, research/planning, capital construction contractors, capital projects, air quality.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19610,
+        "area_px": 70740,
+        "density": 0.27721,
+        "chars": 116,
+        "chars_per_1k_ink": 5.92
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 900,
+    "content": {
+      "n_tokens": 218,
+      "mean": -0.0006,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 164,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 395,
+      "mean": -0.0494,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 641,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 658,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 107,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 118,
+          "token_id": 1178,
+          "logprob": -0.625,
+          "text": "Text"
+        },
+        {
+          "index": 178,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 410,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 444,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 596,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 900,
+      "mean": -0.0225,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.12,
+    "std": 70.84,
+    "dark_fraction": 0.08891
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 213239,
+    "rule_px": 0,
+    "covered_px": 199574,
+    "covered_fraction": 0.93592,
+    "uncovered_px": 13665,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          221,
+          176,
+          1501,
+          264
+        ],
+        "ink_px": 12668
+      },
+      {
+        "bbox": [
+          822,
+          1952,
+          876,
+          1972
+        ],
+        "ink_px": 532
+      }
+    ],
+    "cell_px": 24
+  }
+}

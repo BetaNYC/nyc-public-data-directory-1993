@@ -1,0 +1,707 @@
+{
+  "page": 109,
+  "source_image": "page_0109.png",
+  "elements": [
+    {
+      "bbox": [
+        266,
+        217,
+        1046,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Juvenile Justice",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6655,
+        "area_px": 22678,
+        "density": 0.29346,
+        "chars": 38,
+        "chars_per_1k_ink": 5.71
+      }
+    },
+    {
+      "bbox": [
+        225,
+        342,
+        1044,
+        428
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Custody Control System\nYEAR ACTIVATED: 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 11549,
+        "area_px": 71427,
+        "density": 0.16169,
+        "chars": 61,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        223,
+        467,
+        1124,
+        491
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION and DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": -0.0417,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 9600,
+        "area_px": 22575,
+        "density": 0.42525,
+        "chars": 45,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        264,
+        497,
+        1526,
+        558
+      ],
+      "category": "Text",
+      "text": "Inter-agency billings, child care, inmates, juvenile delinquent reports/statistics, juvenile delinquent, transportation, other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22833,
+        "area_px": 79632,
+        "density": 0.28673,
+        "chars": 127,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        223,
+        592,
+        781,
+        619
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6310,
+        "area_px": 15652,
+        "density": 0.40314,
+        "chars": 28,
+        "chars_per_1k_ink": 4.44
+      }
+    },
+    {
+      "bbox": [
+        262,
+        623,
+        1376,
+        650
+      ],
+      "category": "Text",
+      "text": "New York State Social Services Law, Section 372 (4) (A).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9077,
+        "area_px": 31248,
+        "density": 0.29048,
+        "chars": 56,
+        "chars_per_1k_ink": 6.17
+      }
+    },
+    {
+      "bbox": [
+        221,
+        807,
+        1062,
+        894
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Food Services Inventory\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11771,
+        "area_px": 75027,
+        "density": 0.15689,
+        "chars": 62,
+        "chars_per_1k_ink": 5.27
+      }
+    },
+    {
+      "bbox": [
+        219,
+        932,
+        682,
+        956
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4993,
+        "area_px": 11600,
+        "density": 0.43043,
+        "chars": 23,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        260,
+        962,
+        1517,
+        1054
+      ],
+      "category": "Text",
+      "text": "This application keeps track of past, current inventory levels, amounts received, and amounts issued for all specified food items utilized at the Spofford Juvenile Center.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 29483,
+        "area_px": 117087,
+        "density": 0.2518,
+        "chars": 171,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        219,
+        1088,
+        559,
+        1112
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3834,
+        "area_px": 8866,
+        "density": 0.43244,
+        "chars": 17,
+        "chars_per_1k_ink": 4.43
+      }
+    },
+    {
+      "bbox": [
+        260,
+        1119,
+        454,
+        1147
+      ],
+      "category": "Text",
+      "text": "Inventory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1813,
+        "area_px": 5655,
+        "density": 0.3206,
+        "chars": 10,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1304,
+        1378,
+        1423
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Non-Secure Detention Inventory Tracking System\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16351,
+        "area_px": 140844,
+        "density": 0.11609,
+        "chars": 85,
+        "chars_per_1k_ink": 5.2
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1461,
+        679,
+        1485
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4891,
+        "area_px": 11600,
+        "density": 0.42164,
+        "chars": 23,
+        "chars_per_1k_ink": 4.7
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1491,
+        1517,
+        1616
+      ],
+      "category": "Text",
+      "text": "This application keeps track of past, current inventory levels, amounts received, and amounts issued for all specified items, for example, furniture, food, office supplies, personal hygiene supplies.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33993,
+        "area_px": 159264,
+        "density": 0.21344,
+        "chars": 199,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1649,
+        556,
+        1673
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3882,
+        "area_px": 8918,
+        "density": 0.4353,
+        "chars": 17,
+        "chars_per_1k_ink": 4.38
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1680,
+        451,
+        1708
+      ],
+      "category": "Text",
+      "text": "Inventory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1910,
+        "area_px": 5713,
+        "density": 0.33433,
+        "chars": 10,
+        "chars_per_1k_ink": 5.24
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 782,
+    "content": {
+      "n_tokens": 205,
+      "mean": -0.0024,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 133,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 335,
+      "mean": -0.0608,
+      "min": -0.875,
+      "p05": -0.4125,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 597,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 60,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 62,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 409,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 760,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 56,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 115,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 162,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 250,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 261,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 782,
+      "mean": -0.0275,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.48,
+    "std": 66.1,
+    "dark_fraction": 0.07776
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 191952,
+    "rule_px": 0,
+    "covered_px": 178945,
+    "covered_fraction": 0.93224,
+    "uncovered_px": 13007,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          237,
+          192,
+          1524,
+          281
+        ],
+        "ink_px": 12351
+      }
+    ],
+    "cell_px": 24
+  }
+}

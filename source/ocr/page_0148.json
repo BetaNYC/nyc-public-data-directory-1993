@@ -1,0 +1,586 @@
+{
+  "page": 148,
+  "source_image": "page_0148.png",
+  "elements": [
+    {
+      "bbox": [
+        253,
+        207,
+        911,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Sanitation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1458,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5694,
+        "area_px": 20491,
+        "density": 0.27788,
+        "chars": 32,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        213,
+        334,
+        1032,
+        423
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Private Carter System\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0147,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 11323,
+        "area_px": 73158,
+        "density": 0.15477,
+        "chars": 60,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        211,
+        461,
+        671,
+        485
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4937,
+        "area_px": 11550,
+        "density": 0.42745,
+        "chars": 23,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        251,
+        491,
+        1427,
+        552
+      ],
+      "category": "Text",
+      "text": "Corporate information on private carters; and the amount of refuse collected and dumped in City owned facilities.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 19246,
+        "area_px": 73160,
+        "density": 0.26307,
+        "chars": 113,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        211,
+        585,
+        549,
+        609
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3841,
+        "area_px": 8500,
+        "density": 0.45188,
+        "chars": 17,
+        "chars_per_1k_ink": 4.43
+      }
+    },
+    {
+      "bbox": [
+        251,
+        615,
+        663,
+        646
+      ],
+      "category": "Text",
+      "text": "Financial accounting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3697,
+        "area_px": 13248,
+        "density": 0.27906,
+        "chars": 21,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        209,
+        773,
+        1444,
+        835
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Sanitation Control and Analysis Network (SCAN)/Manpower Allocation and Reporting",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17681,
+        "area_px": 78057,
+        "density": 0.22651,
+        "chars": 98,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        209,
+        868,
+        685,
+        892
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3747,
+        "area_px": 11950,
+        "density": 0.31356,
+        "chars": 20,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        207,
+        929,
+        666,
+        953
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4589,
+        "area_px": 11525,
+        "density": 0.39818,
+        "chars": 23,
+        "chars_per_1k_ink": 5.01
+      }
+    },
+    {
+      "bbox": [
+        248,
+        959,
+        1423,
+        1021
+      ],
+      "category": "Text",
+      "text": "This system retains information regarding the assignment of department personnel to the various duty posts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18075,
+        "area_px": 74277,
+        "density": 0.24335,
+        "chars": 107,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1053,
+        545,
+        1077
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3669,
+        "area_px": 8500,
+        "density": 0.43165,
+        "chars": 17,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1084,
+        857,
+        1115
+      ],
+      "category": "Text",
+      "text": "Employees and assignment posts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5617,
+        "area_px": 18972,
+        "density": 0.29607,
+        "chars": 31,
+        "chars_per_1k_ink": 5.52
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 529,
+    "content": {
+      "n_tokens": 105,
+      "mean": -0.0048,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 84,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 129,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 177,
+          "token_id": 25066,
+          "logprob": -0.125,
+          "text": " refuse"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 242,
+      "mean": -0.0573,
+      "min": -0.875,
+      "p05": -0.4937,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 138,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 22,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 49,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 154,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 374,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 60,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 246,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 273,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 364,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 418,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 529,
+      "mean": -0.0284,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.09,
+    "std": 51.35,
+    "dark_fraction": 0.04435
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 114778,
+    "rule_px": 0,
+    "covered_px": 102116,
+    "covered_fraction": 0.88968,
+    "uncovered_px": 12662,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          179,
+          1505,
+          270
+        ],
+        "ink_px": 12052
+      },
+      {
+        "bbox": [
+          829,
+          1957,
+          882,
+          1978
+        ],
+        "ink_px": 482
+      }
+    ],
+    "cell_px": 24
+  }
+}

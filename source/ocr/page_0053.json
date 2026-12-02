@@ -1,0 +1,719 @@
+{
+  "page": 53,
+  "source_image": "page_0053.png",
+  "elements": [
+    {
+      "bbox": [
+        268,
+        214,
+        1036,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of the NYC Comptroller",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1908,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6128,
+        "area_px": 23808,
+        "density": 0.25739,
+        "chars": 37,
+        "chars_per_1k_ink": 6.04
+      }
+    },
+    {
+      "bbox": [
+        229,
+        341,
+        1012,
+        491
+      ],
+      "category": "Text",
+      "text": "User Bureau: Accountancy\n\nAPPLICATION NAME: Lease Expense/Income\n\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1447,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": -0.0096,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 16250,
+        "area_px": 119016,
+        "density": 0.13654,
+        "chars": 86,
+        "chars_per_1k_ink": 5.29
+      }
+    },
+    {
+      "bbox": [
+        227,
+        528,
+        691,
+        552
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4746,
+        "area_px": 11600,
+        "density": 0.40914,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        269,
+        558,
+        981,
+        588
+      ],
+      "category": "Text",
+      "text": "Leases of City and Private Property.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6078,
+        "area_px": 22072,
+        "density": 0.27537,
+        "chars": 36,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        227,
+        622,
+        568,
+        645
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3707,
+        "area_px": 8208,
+        "density": 0.45163,
+        "chars": 17,
+        "chars_per_1k_ink": 4.59
+      }
+    },
+    {
+      "bbox": [
+        268,
+        651,
+        1328,
+        710
+      ],
+      "category": "Text",
+      "text": "Landlords' and premises' addresses, contract periods, account #'s, block and lot #'s.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.006,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 13661,
+        "area_px": 63540,
+        "density": 0.215,
+        "chars": 85,
+        "chars_per_1k_ink": 6.22
+      }
+    },
+    {
+      "bbox": [
+        227,
+        809,
+        908,
+        956
+      ],
+      "category": "Text",
+      "text": "User Bureau: FISA/OPA\n\nAPPLICATION NAME: Historic System\n\nYEAR ACTIVATED: 1973",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14105,
+        "area_px": 101469,
+        "density": 0.13901,
+        "chars": 78,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        224,
+        994,
+        688,
+        1018
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4765,
+        "area_px": 11600,
+        "density": 0.41078,
+        "chars": 23,
+        "chars_per_1k_ink": 4.83
+      }
+    },
+    {
+      "bbox": [
+        265,
+        1023,
+        1464,
+        1053
+      ],
+      "category": "Text",
+      "text": "Phase II Payroll for those small agencies not served by PMS.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9689,
+        "area_px": 37138,
+        "density": 0.26089,
+        "chars": 60,
+        "chars_per_1k_ink": 6.19
+      }
+    },
+    {
+      "bbox": [
+        224,
+        1087,
+        565,
+        1111
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3772,
+        "area_px": 8550,
+        "density": 0.44117,
+        "chars": 17,
+        "chars_per_1k_ink": 4.51
+      }
+    },
+    {
+      "bbox": [
+        265,
+        1118,
+        522,
+        1147
+      ],
+      "category": "Text",
+      "text": "Payroll data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2235,
+        "area_px": 7740,
+        "density": 0.28876,
+        "chars": 13,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        224,
+        1243,
+        1144,
+        1393
+      ],
+      "category": "Text",
+      "text": "User Bureau: Office of Payroll Administration\n\nAPPLICATION NAME: Garnishee\n\nYEAR ACTIVATED: 1973",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17017,
+        "area_px": 139840,
+        "density": 0.12169,
+        "chars": 96,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        221,
+        1431,
+        686,
+        1455
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4731,
+        "area_px": 11625,
+        "density": 0.40697,
+        "chars": 23,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        263,
+        1461,
+        938,
+        1491
+      ],
+      "category": "Text",
+      "text": "Revisions to employee pay amounts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5838,
+        "area_px": 20925,
+        "density": 0.279,
+        "chars": 34,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        221,
+        1525,
+        563,
+        1548
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3590,
+        "area_px": 8232,
+        "density": 0.4361,
+        "chars": 17,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        261,
+        1554,
+        1403,
+        1617
+      ],
+      "category": "Text",
+      "text": "Tapes from CDCSA contain employees' and creditors' names, judgment numbers and amounts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0069,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 14670,
+        "area_px": 73024,
+        "density": 0.20089,
+        "chars": 87,
+        "chars_per_1k_ink": 5.93
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 754,
+    "content": {
+      "n_tokens": 178,
+      "mean": -0.0028,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 87,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 91,
+          "token_id": 80651,
+          "logprob": -0.125,
+          "text": " Lease"
+        },
+        {
+          "index": 277,
+          "token_id": 42037,
+          "logprob": -0.125,
+          "text": " #'"
+        },
+        {
+          "index": 737,
+          "token_id": 39309,
+          "logprob": -0.125,
+          "text": " CDC"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 334,
+      "mean": -0.0685,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 53,
+          "token_id": 24,
+          "logprob": -0.75,
+          "text": "9"
+        },
+        {
+          "index": 124,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 64,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 69,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 247,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 287,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 302,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 621,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 754,
+      "mean": -0.0312,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.81,
+    "std": 57.46,
+    "dark_fraction": 0.05635
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 143514,
+    "rule_px": 0,
+    "covered_px": 130982,
+    "covered_fraction": 0.91268,
+    "uncovered_px": 12532,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          241,
+          192,
+          1525,
+          277
+        ],
+        "ink_px": 11912
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "page": 59,
+  "source_image": "page_0059.png",
+  "elements": [
+    {
+      "bbox": [
+        229,
+        185,
+        396,
+        218
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2211,
+        "area_px": 5678,
+        "density": 0.3894,
+        "chars": 6,
+        "chars_per_1k_ink": 2.71
+      }
+    },
+    {
+      "bbox": [
+        216,
+        228,
+        1024,
+        630
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>OFFICE OF CONTRACTS</td></tr><tr><td>17 John Street, 7th Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10038</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 64,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20208,
+        "area_px": 324415,
+        "density": 0.06229,
+        "chars": 150,
+        "chars_per_1k_ink": 7.42
+      }
+    },
+    {
+      "bbox": [
+        1083,
+        229,
+        1627,
+        356
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-0010</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1062,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4322,
+        "area_px": 56704,
+        "density": 0.07622,
+        "chars": 69,
+        "chars_per_1k_ink": 15.96
+      }
+    },
+    {
+      "bbox": [
+        1083,
+        390,
+        1627,
+        518
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-788-0049</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3846,
+        "area_px": 57147,
+        "density": 0.0673,
+        "chars": 67,
+        "chars_per_1k_ink": 17.42
+      }
+    },
+    {
+      "bbox": [
+        226,
+        671,
+        541,
+        705
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4189,
+        "area_px": 10990,
+        "density": 0.38116,
+        "chars": 14,
+        "chars_per_1k_ink": 3.34
+      }
+    },
+    {
+      "bbox": [
+        212,
+        751,
+        1019,
+        977
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Elizabeth Butler</td></tr><tr><td>Assistant Director</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9928,
+        "area_px": 182508,
+        "density": 0.0544,
+        "chars": 85,
+        "chars_per_1k_ink": 8.56
+      }
+    },
+    {
+      "bbox": [
+        1079,
+        751,
+        1625,
+        879
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-0010</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4270,
+        "area_px": 57663,
+        "density": 0.07405,
+        "chars": 69,
+        "chars_per_1k_ink": 16.16
+      }
+    },
+    {
+      "bbox": [
+        222,
+        1087,
+        640,
+        1120
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5844,
+        "area_px": 14178,
+        "density": 0.41219,
+        "chars": 17,
+        "chars_per_1k_ink": 2.91
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1149,
+        1519,
+        1878
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Established in 1988 and reconstituted by Executive Order No. 16 of August 31, 1990, this Office oversees the contracting and procurement activity of City agencies and coordinates various oversight offices which have responsibility for procurement, maintains a comprehensive contract management information system (VENDEX), contractor performance records, and contracts with industry and non-profit groups that do business with the City. The Director is the City's Chief Procurement Officer and also serves as Clerk to the Franchise and Concession Review Committee.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 123,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 60086,
+        "area_px": 953380,
+        "density": 0.06302,
+        "chars": 597,
+        "chars_per_1k_ink": 9.94
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 647,
+    "content": {
+      "n_tokens": 331,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0713,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 43,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 394,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 142,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 470,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 54,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 58,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 153,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 326,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 497,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 6,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 647,
+      "mean": -0.0203,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.82,
+    "std": 56.41,
+    "dark_fraction": 0.05368
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 124544,
+    "rule_px": 9166,
+    "covered_px": 114904,
+    "covered_fraction": 0.99589,
+    "uncovered_px": 474,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

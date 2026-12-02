@@ -1,0 +1,225 @@
+{
+  "page": 116,
+  "source_image": "page_0116.png",
+  "elements": [
+    {
+      "bbox": [
+        253,
+        209,
+        1085,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Landmarks Preservation Commission",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1842,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7568,
+        "area_px": 24273,
+        "density": 0.31179,
+        "chars": 41,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        213,
+        335,
+        1443,
+        678
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Permit Application Tracking System (PATS)\n\n**YEAR ACTIVATED:** 1987\n\n**APPLICATION DESCRIPTION**\nThis system tracks all work permit applications received and issued since 1987.\n\n**DATABASE CONTENTS**\nLandmark regulatory actions, work applications filed for designated buildings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 71,
+          "mean": -0.007,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 50791,
+        "area_px": 424291,
+        "density": 0.11971,
+        "chars": 300,
+        "chars_per_1k_ink": 5.91
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 150,
+    "content": {
+      "n_tokens": 78,
+      "mean": -0.0064,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 41,
+      "mean": -0.1463,
+      "min": -1.0,
+      "p05": -0.75,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 61,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 11,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 23,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 50,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        },
+        {
+          "index": 59,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 55,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        },
+        {
+          "index": 66,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.125,
+          "text": "Page"
+        },
+        {
+          "index": 60,
+          "token_id": 19,
+          "logprob": -0.125,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 150,
+      "mean": -0.0442,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 248.74,
+    "std": 37.73,
+    "dark_fraction": 0.02328
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 70857,
+    "rule_px": 0,
+    "covered_px": 58359,
+    "covered_fraction": 0.82362,
+    "uncovered_px": 12498,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          182,
+          1505,
+          272
+        ],
+        "ink_px": 12063
+      }
+    ],
+    "cell_px": 24
+  }
+}

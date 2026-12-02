@@ -1,0 +1,459 @@
+{
+  "page": 39,
+  "source_image": "page_0039.png",
+  "elements": [
+    {
+      "bbox": [
+        216,
+        177,
+        379,
+        210
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2069,
+        "area_px": 5610,
+        "density": 0.36881,
+        "chars": 6,
+        "chars_per_1k_ink": 2.9
+      }
+    },
+    {
+      "bbox": [
+        202,
+        221,
+        1000,
+        623
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF CITY PLANNING</td></tr><tr><td>22 Reade Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007-1216</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 67,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19819,
+        "area_px": 322404,
+        "density": 0.06147,
+        "chars": 153,
+        "chars_per_1k_ink": 7.72
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        221,
+        1598,
+        349
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-720-3667</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4579,
+        "area_px": 57534,
+        "density": 0.07959,
+        "chars": 69,
+        "chars_per_1k_ink": 15.07
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        383,
+        1598,
+        511
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.025,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 2490,
+        "area_px": 57534,
+        "density": 0.04328,
+        "chars": 37,
+        "chars_per_1k_ink": 14.86
+      }
+    },
+    {
+      "bbox": [
+        212,
+        665,
+        524,
+        699
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4126,
+        "area_px": 11025,
+        "density": 0.37424,
+        "chars": 14,
+        "chars_per_1k_ink": 3.39
+      }
+    },
+    {
+      "bbox": [
+        198,
+        745,
+        994,
+        972
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Geneve Davis</td></tr><tr><td>Records Access Officer</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9310,
+        "area_px": 181488,
+        "density": 0.0513,
+        "chars": 85,
+        "chars_per_1k_ink": 9.13
+      }
+    },
+    {
+      "bbox": [
+        1055,
+        745,
+        1596,
+        874
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-720-3208</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4222,
+        "area_px": 58630,
+        "density": 0.07201,
+        "chars": 69,
+        "chars_per_1k_ink": 16.34
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1082,
+        622,
+        1115
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5857,
+        "area_px": 13794,
+        "density": 0.4246,
+        "chars": 17,
+        "chars_per_1k_ink": 2.9
+      }
+    },
+    {
+      "bbox": [
+        192,
+        1144,
+        1492,
+        1876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of City Planning is responsible for the City's physical and socioeconomic planning, including land use and environmental review, preparation of plans and policies, and provision of technical assistance and planning information to government agencies, public officials, and community boards. Land use reviews conducted by the Department include site selections for all city facilities, acquisition of City office space, economic development projects, urban renewal site plans, dispositions for affordable and special need housing programs, disposition of City property, landmark designations, and mapping actions.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 113,
+          "mean": -0.0011,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 65010,
+        "area_px": 948838,
+        "density": 0.06852,
+        "chars": 660,
+        "chars_per_1k_ink": 10.15
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 620,
+    "content": {
+      "n_tokens": 305,
+      "mean": -0.0016,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 255,
+          "token_id": 1472,
+          "logprob": -0.375,
+          "text": "></"
+        },
+        {
+          "index": 616,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.069,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 54,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 221,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 16,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 43,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 313,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 144,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 150,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 161,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 382,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 453,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 620,
+      "mean": -0.0212,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.83,
+    "std": 56.33,
+    "dark_fraction": 0.0543
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 125203,
+    "rule_px": 6772,
+    "covered_px": 117482,
+    "covered_fraction": 0.99199,
+    "uncovered_px": 949,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

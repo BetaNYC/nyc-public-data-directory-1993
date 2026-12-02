@@ -1,0 +1,882 @@
+{
+  "page": 167,
+  "source_image": "page_0167.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        206,
+        986,
+        235
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6812,
+        "area_px": 22230,
+        "density": 0.30643,
+        "chars": 36,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        212,
+        331,
+        966,
+        360
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** State BIN Inventory",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": -0.0714,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 7336,
+        "area_px": 22830,
+        "density": 0.32133,
+        "chars": 41,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        212,
+        395,
+        506,
+        419
+      ],
+      "category": "Text",
+      "text": "**YEAR ACTIVATED:**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3227,
+        "area_px": 7425,
+        "density": 0.43461,
+        "chars": 19,
+        "chars_per_1k_ink": 5.89
+      }
+    },
+    {
+      "bbox": [
+        210,
+        458,
+        669,
+        482
+      ],
+      "category": "Section-header",
+      "text": "**APPLICATION DESCRIPTION**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.0312,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 5117,
+        "area_px": 11600,
+        "density": 0.44112,
+        "chars": 27,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        249,
+        489,
+        1405,
+        581
+      ],
+      "category": "Text",
+      "text": "A data base received from New York State DOT of all state bridges with pertinent data, such as year built, length of bridge, etc.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21991,
+        "area_px": 108438,
+        "density": 0.2028,
+        "chars": 129,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        210,
+        615,
+        564,
+        638
+      ],
+      "category": "Section-header",
+      "text": "**DATABASE CONTENTS:**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4129,
+        "area_px": 8592,
+        "density": 0.48056,
+        "chars": 22,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        248,
+        644,
+        1381,
+        705
+      ],
+      "category": "Text",
+      "text": "Management reporting, miscellaneous statistics, building/structure inspections, bridges.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0192,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 16517,
+        "area_px": 70866,
+        "density": 0.23307,
+        "chars": 88,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        207,
+        832,
+        979,
+        862
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Annual Bridge Report",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7625,
+        "area_px": 24149,
+        "density": 0.31575,
+        "chars": 42,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        207,
+        896,
+        502,
+        919
+      ],
+      "category": "Text",
+      "text": "**YEAR ACTIVATED:**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3134,
+        "area_px": 7152,
+        "density": 0.4382,
+        "chars": 19,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        207,
+        957,
+        665,
+        981
+      ],
+      "category": "Section-header",
+      "text": "**APPLICATION DESCRIPTION**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4963,
+        "area_px": 11575,
+        "density": 0.42877,
+        "chars": 27,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        245,
+        987,
+        1442,
+        1079
+      ],
+      "category": "Text",
+      "text": "A system used to combine information from inspection reports to produce a report annually on actual condition of each of the cities bridges.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23867,
+        "area_px": 112251,
+        "density": 0.21262,
+        "chars": 140,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1113,
+        544,
+        1136
+      ],
+      "category": "Section-header",
+      "text": "**DATABASE CONTENTS**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3769,
+        "area_px": 8184,
+        "density": 0.46053,
+        "chars": 21,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1143,
+        1437,
+        1205
+      ],
+      "category": "Text",
+      "text": "Bridges, Management Reporting, Manpower Reports, Statistics, Projects/Programs, Tunnels.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16328,
+        "area_px": 75726,
+        "density": 0.21562,
+        "chars": 88,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1332,
+        702,
+        1361
+      ],
+      "category": "Section-header",
+      "text": "## Parking Violations Bureau",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.075,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4607,
+        "area_px": 15060,
+        "density": 0.30591,
+        "chars": 28,
+        "chars_per_1k_ink": 6.08
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1394,
+        1440,
+        1452
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Summons Tracking Accounts Receivable System (STARS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13276,
+        "area_px": 73455,
+        "density": 0.18074,
+        "chars": 73,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1489,
+        659,
+        1513
+      ],
+      "category": "Text",
+      "text": "**YEAR ACTIVATED:** 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3962,
+        "area_px": 11475,
+        "density": 0.34527,
+        "chars": 24,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1553,
+        661,
+        1576
+      ],
+      "category": "Section-header",
+      "text": "**APPLICATION DESCRIPTION**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4936,
+        "area_px": 11064,
+        "density": 0.44613,
+        "chars": 27,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1582,
+        1353,
+        1645
+      ],
+      "category": "Text",
+      "text": "Vehicle registration, registered owner, parking summons, payment, disposition, and enforcement information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19133,
+        "area_px": 71744,
+        "density": 0.26668,
+        "chars": 107,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1679,
+        540,
+        1702
+      ],
+      "category": "Section-header",
+      "text": "**DATABASE CONTENTS**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3898,
+        "area_px": 8136,
+        "density": 0.47911,
+        "chars": 21,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1708,
+        1170,
+        1738
+      ],
+      "category": "Text",
+      "text": "Fine collections/accounting, parking scofflaws.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": -0.15,
+          "min": -1.375
+        }
+      },
+      "ink": {
+        "ink_px": 8217,
+        "area_px": 29016,
+        "density": 0.28319,
+        "chars": 47,
+        "chars_per_1k_ink": 5.72
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 908,
+    "content": {
+      "n_tokens": 204,
+      "mean": -0.0135,
+      "min": -1.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 902,
+          "token_id": 24637,
+          "logprob": -1.375,
+          "text": " sco"
+        },
+        {
+          "index": 74,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        },
+        {
+          "index": 303,
+          "token_id": 7837,
+          "logprob": -0.25,
+          "text": "structure"
+        },
+        {
+          "index": 622,
+          "token_id": 565,
+          "logprob": -0.25,
+          "text": "##"
+        },
+        {
+          "index": 154,
+          "token_id": 67961,
+          "logprob": -0.125,
+          "text": " \"**"
+        },
+        {
+          "index": 623,
+          "token_id": 40182,
+          "logprob": -0.125,
+          "text": " Parking"
+        },
+        {
+          "index": 898,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 414,
+      "mean": -0.055,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 164,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 103,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 127,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 238,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 243,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 360,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 539,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 551,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 634,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 695,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 908,
+      "mean": -0.0288,
+      "min": -1.375,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.13,
+    "std": 68.12,
+    "dark_fraction": 0.08102
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 198163,
+    "rule_px": 701,
+    "covered_px": 182844,
+    "covered_fraction": 0.92597,
+    "uncovered_px": 14618,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          178,
+          1511,
+          269
+        ],
+        "ink_px": 13042
+      },
+      {
+        "bbox": [
+          830,
+          1958,
+          885,
+          1979
+        ],
+        "ink_px": 579
+      }
+    ],
+    "cell_px": 24
+  }
+}

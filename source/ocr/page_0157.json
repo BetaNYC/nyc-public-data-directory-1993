@@ -1,0 +1,771 @@
+{
+  "page": 157,
+  "source_image": "page_0157.png",
+  "elements": [
+    {
+      "bbox": [
+        264,
+        214,
+        1006,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6693,
+        "area_px": 23064,
+        "density": 0.29019,
+        "chars": 36,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        224,
+        306,
+        704,
+        333
+      ],
+      "category": "Section-header",
+      "text": "Bureau of Administration",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.0938,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4447,
+        "area_px": 13468,
+        "density": 0.33019,
+        "chars": 24,
+        "chars_per_1k_ink": 5.4
+      }
+    },
+    {
+      "bbox": [
+        222,
+        399,
+        1381,
+        519
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Management Oriented Street Attributes Information Control System (MOSAICS - Geosupport)\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": -0.0039,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 23844,
+        "area_px": 140481,
+        "density": 0.16973,
+        "chars": 126,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        222,
+        556,
+        684,
+        580
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5173,
+        "area_px": 11575,
+        "density": 0.44691,
+        "chars": 23,
+        "chars_per_1k_ink": 4.45
+      }
+    },
+    {
+      "bbox": [
+        261,
+        586,
+        1424,
+        773
+      ],
+      "category": "Text",
+      "text": "Management Oriented Street Attributes Information Control System is an on-line system which uses geosupport to track street related activities such as; street opening permits, sidewalk violations, street capital projects, street maintenance and repairs, and manhole, canopy, vault, and telephone booth permits.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": -0.0023,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 55841,
+        "area_px": 219020,
+        "density": 0.25496,
+        "chars": 310,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        220,
+        805,
+        561,
+        829
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3867,
+        "area_px": 8550,
+        "density": 0.45228,
+        "chars": 17,
+        "chars_per_1k_ink": 4.4
+      }
+    },
+    {
+      "bbox": [
+        261,
+        834,
+        1400,
+        896
+      ],
+      "category": "Text",
+      "text": "Borough, Location, Cross streets, type of permit, capital project, inspection district, maintenance district.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18996,
+        "area_px": 71883,
+        "density": 0.26426,
+        "chars": 109,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        217,
+        989,
+        1039,
+        1077
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Pothole Identification\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11581,
+        "area_px": 73336,
+        "density": 0.15792,
+        "chars": 61,
+        "chars_per_1k_ink": 5.27
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1115,
+        681,
+        1139
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5047,
+        "area_px": 11625,
+        "density": 0.43415,
+        "chars": 23,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        257,
+        1145,
+        1441,
+        1264
+      ],
+      "category": "Text",
+      "text": "Database contains monthly pothole identification and repair information. Information is limited to segment level summaries. A segment represents a geographical area of 1 to 1.5 miles.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 32373,
+        "area_px": 142320,
+        "density": 0.22747,
+        "chars": 183,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1302,
+        558,
+        1325
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3903,
+        "area_px": 8208,
+        "density": 0.47551,
+        "chars": 17,
+        "chars_per_1k_ink": 4.36
+      }
+    },
+    {
+      "bbox": [
+        257,
+        1331,
+        1478,
+        1393
+      ],
+      "category": "Text",
+      "text": "Borough, community board, location, survey date, repair date, repair hours, asphalt used.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15473,
+        "area_px": 78272,
+        "density": 0.19768,
+        "chars": 89,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1488,
+        934,
+        1575
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Street Assessment\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10798,
+        "area_px": 63536,
+        "density": 0.16995,
+        "chars": 56,
+        "chars_per_1k_ink": 5.19
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1615,
+        678,
+        1638
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4883,
+        "area_px": 11160,
+        "density": 0.43754,
+        "chars": 23,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1643,
+        1496,
+        1768
+      ],
+      "category": "Text",
+      "text": "This database contains Street Assessment Survey ratings for 17 to 25% of the blocks in New York City for fiscal years 1987 - 1989. These blocks were randomly selected and stratifies by community boards.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 50,
+          "mean": -0.0025,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 33372,
+        "area_px": 157861,
+        "density": 0.2114,
+        "chars": 202,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1800,
+        556,
+        1824
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3771,
+        "area_px": 8575,
+        "density": 0.43977,
+        "chars": 17,
+        "chars_per_1k_ink": 4.51
+      }
+    },
+    {
+      "bbox": [
+        253,
+        1829,
+        1291,
+        1860
+      ],
+      "category": "Text",
+      "text": "Borough, community board, segment, sequence, rating.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8812,
+        "area_px": 33280,
+        "density": 0.26478,
+        "chars": 52,
+        "chars_per_1k_ink": 5.9
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 900,
+    "content": {
+      "n_tokens": 284,
+      "mean": -0.0026,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 33,
+          "logprob": -0.375,
+          "text": "B"
+        },
+        {
+          "index": 124,
+          "token_id": 8085,
+          "logprob": -0.125,
+          "text": " Information"
+        },
+        {
+          "index": 245,
+          "token_id": 26,
+          "logprob": -0.125,
+          "text": ";"
+        },
+        {
+          "index": 804,
+          "token_id": 9606,
+          "logprob": -0.125,
+          "text": "ifies"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 359,
+      "mean": -0.054,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 856,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 104,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 292,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 436,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 735,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 741,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 49,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 54,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 64,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 70,
+          "token_id": 9620,
+          "logprob": -0.5,
+          "text": "Section"
+        },
+        {
+          "index": 192,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 900,
+      "mean": -0.0231,
+      "min": -0.875,
+      "p05": -0.1312,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 226.2,
+    "std": 76.87,
+    "dark_fraction": 0.10934
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 263259,
+    "rule_px": 679,
+    "covered_px": 248874,
+    "covered_fraction": 0.9478,
+    "uncovered_px": 13706,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          236,
+          187,
+          1521,
+          277
+        ],
+        "ink_px": 12399
+      },
+      {
+        "bbox": [
+          841,
+          1966,
+          895,
+          1986
+        ],
+        "ink_px": 549
+      },
+      {
+        "bbox": [
+          227,
+          338,
+          448,
+          341
+        ],
+        "ink_px": 498
+      }
+    ],
+    "cell_px": 24
+  }
+}

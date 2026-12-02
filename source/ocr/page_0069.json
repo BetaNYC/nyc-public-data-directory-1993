@@ -1,0 +1,731 @@
+{
+  "page": 69,
+  "source_image": "page_0069.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        214,
+        1202,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Environmental Protection",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8232,
+        "area_px": 30144,
+        "density": 0.27309,
+        "chars": 46,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        217,
+        308,
+        1504,
+        427
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Central Computer Assisted Drafting and Design (CADD)\n\n**YEAR ACTIVATED:** 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": -0.0172,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 16181,
+        "area_px": 153840,
+        "density": 0.10518,
+        "chars": 100,
+        "chars_per_1k_ink": 6.18
+      }
+    },
+    {
+      "bbox": [
+        217,
+        465,
+        681,
+        489
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.125,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4888,
+        "area_px": 11575,
+        "density": 0.42229,
+        "chars": 27,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        256,
+        495,
+        1500,
+        614
+      ],
+      "category": "Text",
+      "text": "The CADD system contains engineering drawings of water, sewer, waste water treatment plants and related facilities used for reconstruction, maintenance and extension of the City's infrastructure.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33746,
+        "area_px": 148800,
+        "density": 0.22679,
+        "chars": 195,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        215,
+        652,
+        557,
+        676
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3803,
+        "area_px": 8525,
+        "density": 0.4461,
+        "chars": 21,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        256,
+        682,
+        1500,
+        776
+      ],
+      "category": "Text",
+      "text": "Building constructions, sewage treatment drawings, tunnel alignment drawings, treatment plant design drawings, watermain mapping.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22655,
+        "area_px": 117800,
+        "density": 0.19232,
+        "chars": 129,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        213,
+        869,
+        1293,
+        956
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Automated Complaint System (DEPACS)\n\n**YEAR ACTIVATED:** 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13668,
+        "area_px": 94688,
+        "density": 0.14435,
+        "chars": 83,
+        "chars_per_1k_ink": 6.07
+      }
+    },
+    {
+      "bbox": [
+        211,
+        994,
+        676,
+        1018
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4690,
+        "area_px": 11600,
+        "density": 0.40431,
+        "chars": 27,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1024,
+        1496,
+        1146
+      ],
+      "category": "Text",
+      "text": "Contains information about complaints called in by the public, relating to water and sewer problems and other environmental complaints, including hazardous material incidents and air pollution incidents.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 34388,
+        "area_px": 152643,
+        "density": 0.22528,
+        "chars": 203,
+        "chars_per_1k_ink": 5.9
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1181,
+        553,
+        1205
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3800,
+        "area_px": 8525,
+        "density": 0.44575,
+        "chars": 21,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        249,
+        1211,
+        1516,
+        1429
+      ],
+      "category": "Text",
+      "text": "Air emissions complaints/violations, water related complaints/repairs (mains, street leaks, hydrants), waste water complaints (sewer backups, manholes), industrial waste complaints (spills, fumes, illegal dumping), noise complaints/violations, hazardous materials complaints, water misuse complaints (drought related), complaints reported by or source, complaint response (inspection/repair), repair history.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 81,
+          "mean": -0.0015,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 69831,
+        "area_px": 276597,
+        "density": 0.25246,
+        "chars": 408,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1523,
+        1507,
+        1642
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Bureau of Water and Energy Conservation (BWEC)\nMeters (METERS)\n\n**YEAR ACTIVATED:** 1992",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 34,
+          "mean": -0.0294,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 17472,
+        "area_px": 155280,
+        "density": 0.11252,
+        "chars": 110,
+        "chars_per_1k_ink": 6.3
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1681,
+        671,
+        1705
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4702,
+        "area_px": 11550,
+        "density": 0.4071,
+        "chars": 27,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1711,
+        1514,
+        1798
+      ],
+      "category": "Text",
+      "text": "The meters database contains all billing information, including readings of financial information for many years of metered account bills.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22166,
+        "area_px": 111056,
+        "density": 0.19959,
+        "chars": 138,
+        "chars_per_1k_ink": 6.23
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1838,
+        548,
+        1862
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3495,
+        "area_px": 8475,
+        "density": 0.41239,
+        "chars": 21,
+        "chars_per_1k_ink": 6.01
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1868,
+        1430,
+        1897
+      ],
+      "category": "Text",
+      "text": "Miscellaneous billings, water meters, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9967,
+        "area_px": 35430,
+        "density": 0.28132,
+        "chars": 59,
+        "chars_per_1k_ink": 5.92
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 889,
+    "content": {
+      "n_tokens": 312,
+      "mean": -0.0064,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 678,
+          "token_id": 10699,
+          "logprob": -0.625,
+          "text": ")\\"
+        },
+        {
+          "index": 77,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        },
+        {
+          "index": 141,
+          "token_id": 14374,
+          "logprob": -0.375,
+          "text": "###"
+        },
+        {
+          "index": 680,
+          "token_id": 44,
+          "logprob": -0.25,
+          "text": "M"
+        },
+        {
+          "index": 559,
+          "token_id": 9995,
+          "logprob": -0.125,
+          "text": "rep"
+        },
+        {
+          "index": 683,
+          "token_id": 44,
+          "logprob": -0.125,
+          "text": "M"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 338,
+      "mean": -0.0473,
+      "min": -0.875,
+      "p05": -0.3937,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 23,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 123,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 257,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 268,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 381,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 428,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 636,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 61,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 218,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 889,
+      "mean": -0.0214,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 222.14,
+    "std": 81.09,
+    "dark_fraction": 0.12033
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 287061,
+    "rule_px": 0,
+    "covered_px": 273684,
+    "covered_fraction": 0.9534,
+    "uncovered_px": 13377,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          192,
+          1514,
+          279
+        ],
+        "ink_px": 12615
+      }
+    ],
+    "cell_px": 24
+  }
+}

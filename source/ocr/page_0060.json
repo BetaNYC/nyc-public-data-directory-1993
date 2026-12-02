@@ -1,0 +1,367 @@
+{
+  "page": 60,
+  "source_image": "page_0060.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        206,
+        942,
+        235
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Mayor's Office of Contracts",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1458,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5842,
+        "area_px": 20940,
+        "density": 0.27899,
+        "chars": 35,
+        "chars_per_1k_ink": 5.99
+      }
+    },
+    {
+      "bbox": [
+        208,
+        332,
+        1433,
+        425
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Vendor Information Exchange System (VENDEX)\nYEAR ACTIVATED: April 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0272,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 16171,
+        "area_px": 115808,
+        "density": 0.13964,
+        "chars": 88,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        208,
+        459,
+        664,
+        483
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4946,
+        "area_px": 11500,
+        "density": 0.43009,
+        "chars": 23,
+        "chars_per_1k_ink": 4.65
+      }
+    },
+    {
+      "bbox": [
+        245,
+        489,
+        1495,
+        643
+      ],
+      "category": "Text",
+      "text": "VENDEX records information on vendors that do business with the City. This information includes background, contract, performance and caution data. Agencies review the information on VENDEX prior to contract award to assist them in determining whether a potential vendor is responsible.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 48105,
+        "area_px": 193578,
+        "density": 0.2485,
+        "chars": 286,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        206,
+        677,
+        542,
+        701
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3727,
+        "area_px": 8475,
+        "density": 0.43976,
+        "chars": 17,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        245,
+        707,
+        1495,
+        795
+      ],
+      "category": "Text",
+      "text": "City vendors, capital construction contracts, other contracts, purchase contracts, service contracts, bid information, caution information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0197,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22699,
+        "area_px": 110616,
+        "density": 0.20521,
+        "chars": 139,
+        "chars_per_1k_ink": 6.12
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 319,
+    "content": {
+      "n_tokens": 107,
+      "mean": -0.0082,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 90,
+          "token_id": 87201,
+          "logprob": -0.625,
+          "text": "YEAR"
+        },
+        {
+          "index": 136,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 120,
+      "mean": -0.0646,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 55,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 145,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 108,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 229,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 61,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 161,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 66,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        },
+        {
+          "index": 113,
+          "token_id": 24,
+          "logprob": -0.25,
+          "text": "9"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 319,
+      "mean": -0.0274,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.2,
+    "std": 51.08,
+    "dark_fraction": 0.04381
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 113659,
+    "rule_px": 0,
+    "covered_px": 101490,
+    "covered_fraction": 0.89293,
+    "uncovered_px": 12169,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          222,
+          178,
+          1499,
+          264
+        ],
+        "ink_px": 11733
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "page": 163,
+  "source_image": "page_0163.png",
+  "elements": [
+    {
+      "bbox": [
+        263,
+        207,
+        1011,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6999,
+        "area_px": 22320,
+        "density": 0.31358,
+        "chars": 36,
+        "chars_per_1k_ink": 5.14
+      }
+    },
+    {
+      "bbox": [
+        222,
+        332,
+        1004,
+        419
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Safe Team (S.A.F.E.)\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0163,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 11229,
+        "area_px": 68464,
+        "density": 0.16401,
+        "chars": 59,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        222,
+        458,
+        687,
+        482
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5246,
+        "area_px": 11575,
+        "density": 0.45322,
+        "chars": 23,
+        "chars_per_1k_ink": 4.38
+      }
+    },
+    {
+      "bbox": [
+        263,
+        487,
+        1369,
+        577
+      ],
+      "category": "Text",
+      "text": "Records fatalities, from police reports, physical circumstances, location, conditions, vehicles involved, casual factors, and recommendations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0163,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 26199,
+        "area_px": 100100,
+        "density": 0.26173,
+        "chars": 142,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        222,
+        614,
+        564,
+        637
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4026,
+        "area_px": 8184,
+        "density": 0.49194,
+        "chars": 17,
+        "chars_per_1k_ink": 4.22
+      }
+    },
+    {
+      "bbox": [
+        261,
+        643,
+        1466,
+        673
+      ],
+      "category": "Text",
+      "text": "Fatality information, location, vehicle(s), and description.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10680,
+        "area_px": 37138,
+        "density": 0.28758,
+        "chars": 60,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        219,
+        800,
+        1444,
+        888
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Tractor Trailer Accident Library (TRUCACC)\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15371,
+        "area_px": 108402,
+        "density": 0.1418,
+        "chars": 81,
+        "chars_per_1k_ink": 5.27
+      }
+    },
+    {
+      "bbox": [
+        219,
+        925,
+        685,
+        949
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5060,
+        "area_px": 11600,
+        "density": 0.43621,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        258,
+        955,
+        1503,
+        1108
+      ],
+      "category": "Text",
+      "text": "This is limited to Highways only. It contains data on location, time, number of fatalities, number of injured, whether a summons was issued, surface conditions, type of accident, number of lanes blocked, length of delay in traffic, and contributing factors.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 52,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 44171,
+        "area_px": 189414,
+        "density": 0.2332,
+        "chars": 257,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1143,
+        575,
+        1167
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.0938,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4064,
+        "area_px": 8925,
+        "density": 0.45535,
+        "chars": 18,
+        "chars_per_1k_ink": 4.43
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1173,
+        1462,
+        1203
+      ],
+      "category": "Text",
+      "text": "Fatality information, location, vehicle(s), and description.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10666,
+        "area_px": 37107,
+        "density": 0.28744,
+        "chars": 60,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1330,
+        1386,
+        1388
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Traffic Count Process & Analysis System (TCPAS)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12081,
+        "area_px": 68735,
+        "density": 0.17576,
+        "chars": 65,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1425,
+        515,
+        1448
+      ],
+      "category": "Section-header",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3031,
+        "area_px": 7176,
+        "density": 0.42238,
+        "chars": 15,
+        "chars_per_1k_ink": 4.95
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1488,
+        682,
+        1512
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4984,
+        "area_px": 11625,
+        "density": 0.42873,
+        "chars": 23,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1516,
+        1326,
+        1578
+      ],
+      "category": "Text",
+      "text": "Average volume of vehicles by location, air emissions complaints, air quality.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13356,
+        "area_px": 67095,
+        "density": 0.19906,
+        "chars": 78,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1614,
+        558,
+        1637
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3849,
+        "area_px": 8208,
+        "density": 0.46893,
+        "chars": 17,
+        "chars_per_1k_ink": 4.42
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1642,
+        1462,
+        1736
+      ],
+      "category": "Text",
+      "text": "Transportation, grants/specific funded programs, research/ planning program reports, management reporting, air quality, air emissions complaints.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 26124,
+        "area_px": 114000,
+        "density": 0.22916,
+        "chars": 145,
+        "chars_per_1k_ink": 5.55
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 840,
+    "content": {
+      "n_tokens": 225,
+      "mean": -0.0067,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 90,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 135,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 189,
+          "token_id": 16334,
+          "logprob": -0.375,
+          "text": " casual"
+        },
+        {
+          "index": 504,
+          "token_id": 2974,
+          "logprob": -0.375,
+          "text": ":\""
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 358,
+      "mean": -0.0471,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 18,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 628,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 754,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 789,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 60,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 149,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 154,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 212,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 394,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 670,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 692,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 840,
+      "mean": -0.0228,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.02,
+    "std": 71.0,
+    "dark_fraction": 0.09111
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 221269,
+    "rule_px": 0,
+    "covered_px": 207136,
+    "covered_fraction": 0.93613,
+    "uncovered_px": 14133,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          233,
+          179,
+          1518,
+          269
+        ],
+        "ink_px": 13098
+      },
+      {
+        "bbox": [
+          840,
+          1958,
+          895,
+          1978
+        ],
+        "ink_px": 550
+      }
+    ],
+    "cell_px": 24
+  }
+}

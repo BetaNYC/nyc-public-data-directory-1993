@@ -1,0 +1,419 @@
+{
+  "page": 2,
+  "source_image": "page_0002.png",
+  "elements": [
+    {
+      "bbox": [
+        607,
+        341,
+        1128,
+        373
+      ],
+      "category": "Title",
+      "text": "PUBLIC DATA DIRECTORY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6030,
+        "area_px": 17160,
+        "density": 0.3514,
+        "chars": 21,
+        "chars_per_1k_ink": 3.48
+      }
+    },
+    {
+      "bbox": [
+        772,
+        517,
+        958,
+        545
+      ],
+      "category": "Text",
+      "text": "First Edition",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1984,
+        "area_px": 5423,
+        "density": 0.36585,
+        "chars": 13,
+        "chars_per_1k_ink": 6.55
+      }
+    },
+    {
+      "bbox": [
+        788,
+        595,
+        941,
+        629
+      ],
+      "category": "Text",
+      "text": "April 1993",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1651,
+        "area_px": 5390,
+        "density": 0.30631,
+        "chars": 10,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1095,
+        1036,
+        1169
+      ],
+      "category": "Text",
+      "text": "Published by: New York City Office of the Mayor\nOffice of Operations",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": -0.0089,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 10069,
+        "area_px": 61725,
+        "density": 0.16313,
+        "chars": 68,
+        "chars_per_1k_ink": 6.75
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1329,
+        1481,
+        1362
+      ],
+      "category": "Section-header",
+      "text": "COMMISSION ON PUBLIC INFORMATION AND COMMUNICATION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15415,
+        "area_px": 43146,
+        "density": 0.35728,
+        "chars": 50,
+        "chars_per_1k_ink": 3.24
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1421,
+        348,
+        1444
+      ],
+      "category": "Section-header",
+      "text": "MEMBERS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1741,
+        "area_px": 3360,
+        "density": 0.51815,
+        "chars": 7,
+        "chars_per_1k_ink": 4.02
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1485,
+        1271,
+        1847
+      ],
+      "category": "Text",
+      "text": "Hon. Andrew Stein, Chair, City Council President\nAnne Compoccia, Public Member\nIdilio Gracia-Pena, Commissioner,\nDepartment of Records and Information Services\nHon. Jose Rivera, Member, New York City Council\nHarvey Robins, Director, Mayor's Office of Operations\nGene Russianoff, Public Member\nO. Peter Sherwood, Corporation Counsel\nWilliam Squadron, Commissioner,\nDepartment of Telecommunications and Energy\nPeter M. Williams, Public Member",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 97,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 58402,
+        "area_px": 384417,
+        "density": 0.15192,
+        "chars": 440,
+        "chars_per_1k_ink": 7.53
+      }
+    },
+    {
+      "bbox": [
+        852,
+        1936,
+        867,
+        1961
+      ],
+      "category": "Page-footer",
+      "text": "i",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 113,
+        "area_px": 416,
+        "density": 0.27163,
+        "chars": 1,
+        "chars_per_1k_ink": 8.85
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 425,
+    "content": {
+      "n_tokens": 133,
+      "mean": -0.0009,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 162,
+          "token_id": 23914,
+          "logprob": -0.125,
+          "text": "Office"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 169,
+      "mean": -0.068,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 196,
+          "token_id": 9620,
+          "logprob": -0.75,
+          "text": "Section"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 86,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 127,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 218,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 81,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 184,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 229,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 257,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 269,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 425,
+      "mean": -0.0282,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.05,
+    "std": 50.84,
+    "dark_fraction": 0.04314
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 95440,
+    "rule_px": 0,
+    "covered_px": 95405,
+    "covered_fraction": 0.99963,
+    "uncovered_px": 35,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

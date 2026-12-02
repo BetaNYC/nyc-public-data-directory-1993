@@ -1,0 +1,734 @@
+{
+  "page": 161,
+  "source_image": "page_0161.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        208,
+        1008,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7088,
+        "area_px": 23872,
+        "density": 0.29692,
+        "chars": 36,
+        "chars_per_1k_ink": 5.08
+      }
+    },
+    {
+      "bbox": [
+        217,
+        332,
+        998,
+        422
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Street Lighting (SL)\n\n**YEAR ACTIVATED:** 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.0568,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 11324,
+        "area_px": 70707,
+        "density": 0.16015,
+        "chars": 68,
+        "chars_per_1k_ink": 6.0
+      }
+    },
+    {
+      "bbox": [
+        217,
+        459,
+        684,
+        484
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.125,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5261,
+        "area_px": 12090,
+        "density": 0.43515,
+        "chars": 27,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        258,
+        489,
+        1386,
+        615
+      ],
+      "category": "Text",
+      "text": "Tracks contractors service by time and location, records street light complaints by time and location. Maintains street light inventory identifying types, also tracks traffic light complaints.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 34664,
+        "area_px": 142494,
+        "density": 0.24327,
+        "chars": 192,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        217,
+        648,
+        559,
+        673
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4091,
+        "area_px": 8866,
+        "density": 0.46143,
+        "chars": 21,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        256,
+        678,
+        1406,
+        739
+      ],
+      "category": "Text",
+      "text": "Service contractors, street light inventory, street light complaints, traffic light complaints.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16947,
+        "area_px": 70928,
+        "density": 0.23893,
+        "chars": 95,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        214,
+        832,
+        1194,
+        920
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Daily Signal Maintenance (SGM)\n\n**YEAR ACTIVATED:** 1981",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13349,
+        "area_px": 86775,
+        "density": 0.15383,
+        "chars": 78,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        212,
+        958,
+        679,
+        982
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5153,
+        "area_px": 11625,
+        "density": 0.44327,
+        "chars": 27,
+        "chars_per_1k_ink": 5.24
+      }
+    },
+    {
+      "bbox": [
+        253,
+        988,
+        1423,
+        1050
+      ],
+      "category": "Text",
+      "text": "Tracks Complaints by time and location, tracks contractors service, calculates liquidated damages for lateness.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20170,
+        "area_px": 73269,
+        "density": 0.27529,
+        "chars": 111,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1083,
+        571,
+        1107
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.05,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4055,
+        "area_px": 8592,
+        "density": 0.47195,
+        "chars": 22,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        253,
+        1113,
+        1501,
+        1203
+      ],
+      "category": "Text",
+      "text": "Service contractors (track times, calculate liquidated damages for lateness), vendor payments, other complaints (by time & location).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23179,
+        "area_px": 112931,
+        "density": 0.20525,
+        "chars": 133,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1300,
+        1501,
+        1420
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Sign, Traffic, Accidents Terminal User System (STATUS)\n\n**YEAR ACTIVATED:** 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17654,
+        "area_px": 155485,
+        "density": 0.11354,
+        "chars": 102,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1458,
+        676,
+        1483
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5055,
+        "area_px": 12090,
+        "density": 0.41811,
+        "chars": 27,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1488,
+        1521,
+        1549
+      ],
+      "category": "Text",
+      "text": "Inventory of traffic control/regulation signs and a description of them. There is no accident data kept.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17714,
+        "area_px": 78368,
+        "density": 0.22604,
+        "chars": 104,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1584,
+        553,
+        1609
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3832,
+        "area_px": 8918,
+        "density": 0.42969,
+        "chars": 21,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1613,
+        1497,
+        1705
+      ],
+      "category": "Text",
+      "text": "Infra-structure (other than bridges) inventory, traffic signs, city streets/addresses/zoning/election districts/political subdivisions/community boards.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": -0.0065,
+          "min": -0.1875
+        }
+      },
+      "ink": {
+        "ink_px": 27025,
+        "area_px": 115320,
+        "density": 0.23435,
+        "chars": 152,
+        "chars_per_1k_ink": 5.62
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 817,
+    "content": {
+      "n_tokens": 243,
+      "mean": -0.0085,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.625,
+          "text": " \"**"
+        },
+        {
+          "index": 85,
+          "token_id": 1699,
+          "logprob": -0.625,
+          "text": "\\n"
+        },
+        {
+          "index": 132,
+          "token_id": 14374,
+          "logprob": -0.375,
+          "text": "###"
+        },
+        {
+          "index": 483,
+          "token_id": 2974,
+          "logprob": -0.25,
+          "text": ":\""
+        },
+        {
+          "index": 802,
+          "token_id": 14,
+          "logprob": -0.1875,
+          "text": "/"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 335,
+      "mean": -0.056,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 247,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 658,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 762,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 64,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 146,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 297,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 618,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 49,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 59,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 817,
+      "mean": -0.0265,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 229.93,
+    "std": 72.39,
+    "dark_fraction": 0.09527
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 230446,
+    "rule_px": 0,
+    "covered_px": 216561,
+    "covered_fraction": 0.93975,
+    "uncovered_px": 13885,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          182,
+          1515,
+          271
+        ],
+        "ink_px": 13120
+      },
+      {
+        "bbox": [
+          833,
+          1961,
+          887,
+          1981
+        ],
+        "ink_px": 504
+      }
+    ],
+    "cell_px": 24
+  }
+}

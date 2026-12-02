@@ -1,0 +1,617 @@
+{
+  "page": 48,
+  "source_image": "page_0048.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        208,
+        979,
+        240
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6260,
+        "area_px": 23661,
+        "density": 0.26457,
+        "chars": 35,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        218,
+        336,
+        539,
+        361
+      ],
+      "category": "Section-header",
+      "text": "## METHOD OF ACCESS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.1562,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 3317,
+        "area_px": 8320,
+        "density": 0.39868,
+        "chars": 19,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        258,
+        366,
+        1485,
+        488
+      ],
+      "category": "Text",
+      "text": "All the information plus summary statistical tables are published annually in a report called, Residential Facilities in New York City, which is available at the City Planning Bookstore, 22 Reade Street, New York, 10007.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": -0.0102,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 38436,
+        "area_px": 150060,
+        "density": 0.25614,
+        "chars": 220,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        215,
+        615,
+        1257,
+        703
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: POST CENSAL DEMOGRAPHIC ESTIMATES\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": -0.0052,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 14802,
+        "area_px": 92293,
+        "density": 0.16038,
+        "chars": 72,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        215,
+        742,
+        679,
+        766
+      ],
+      "category": "Section-header",
+      "text": "## APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4929,
+        "area_px": 11550,
+        "density": 0.42675,
+        "chars": 26,
+        "chars_per_1k_ink": 5.27
+      }
+    },
+    {
+      "bbox": [
+        255,
+        771,
+        1482,
+        863
+      ],
+      "category": "Text",
+      "text": "Post-censal population estimates, birth and death projections are developed as needed to provide the necessary inputs for planning studies and analyses.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 26404,
+        "area_px": 113460,
+        "density": 0.23272,
+        "chars": 152,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        215,
+        896,
+        571,
+        919
+      ],
+      "category": "Section-header",
+      "text": "## DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.05,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 3740,
+        "area_px": 8520,
+        "density": 0.43897,
+        "chars": 21,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        253,
+        925,
+        1517,
+        1112
+      ],
+      "category": "Text",
+      "text": "Current estimates and projections of total population by age, race and Hispanic origin according to sub-areas of the city (borough, community district); anticipated levels of births and deaths; and other variables such as housing or labor force are estimated or projected. The bulk of the data is stored in a mainframe computer system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 56356,
+        "area_px": 235059,
+        "density": 0.23975,
+        "chars": 335,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1239,
+        1115,
+        1324
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FISCAL & GRANTS MANAGEMENT\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12897,
+        "area_px": 77314,
+        "density": 0.16681,
+        "chars": 65,
+        "chars_per_1k_ink": 5.04
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1362,
+        674,
+        1386
+      ],
+      "category": "Section-header",
+      "text": "## APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4722,
+        "area_px": 11525,
+        "density": 0.40972,
+        "chars": 26,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1393,
+        1411,
+        1517
+      ],
+      "category": "Text",
+      "text": "Reimbursement vouchers from federal and state grantors; supporting schedules (hourly rates, overhead/OTPS costs analyses); project management reporting; budget estimates; grant applications, etc.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 34492,
+        "area_px": 144250,
+        "density": 0.23911,
+        "chars": 195,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1551,
+        552,
+        1574
+      ],
+      "category": "Section-header",
+      "text": "## DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3811,
+        "area_px": 8160,
+        "density": 0.46703,
+        "chars": 20,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        249,
+        1580,
+        1512,
+        1672
+      ],
+      "category": "Text",
+      "text": "Budget/cost data derived from NYC's OMB-adopted expense/revenue budgets and NYMTC-approved project budgets/work programs for various years. The data reside on CDCSA mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 39,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31162,
+        "area_px": 116808,
+        "density": 0.26678,
+        "chars": 175,
+        "chars_per_1k_ink": 5.62
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 753,
+    "content": {
+      "n_tokens": 285,
+      "mean": -0.0053,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 565,
+          "logprob": -0.625,
+          "text": "##"
+        },
+        {
+          "index": 131,
+          "token_id": 54455,
+          "logprob": -0.5,
+          "text": " Residential"
+        },
+        {
+          "index": 362,
+          "token_id": 2974,
+          "logprob": -0.25,
+          "text": ":\""
+        },
+        {
+          "index": 214,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 271,
+      "mean": -0.0572,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 172,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 538,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 64,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 99,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 236,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 269,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 280,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 526,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 682,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 694,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 753,
+      "mean": -0.0231,
+      "min": -0.75,
+      "p05": -0.175,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 226.79,
+    "std": 76.11,
+    "dark_fraction": 0.10685
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 254191,
+    "rule_px": 0,
+    "covered_px": 241328,
+    "covered_fraction": 0.9494,
+    "uncovered_px": 12863,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          181,
+          1507,
+          271
+        ],
+        "ink_px": 12370
+      }
+    ],
+    "cell_px": 24
+  }
+}

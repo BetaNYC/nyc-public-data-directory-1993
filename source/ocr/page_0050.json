@@ -1,0 +1,781 @@
+{
+  "page": 50,
+  "source_image": "page_0050.png",
+  "elements": [
+    {
+      "bbox": [
+        261,
+        214,
+        1022,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of the NYC Comptroller",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6230,
+        "area_px": 23529,
+        "density": 0.26478,
+        "chars": 37,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        220,
+        339,
+        1340,
+        491
+      ],
+      "category": "Text",
+      "text": "User Bureau: Law and Adjustment\n\nAPPLICATION NAME: Claims Information Management Systems\n\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": -0.0093,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 21515,
+        "area_px": 170748,
+        "density": 0.126,
+        "chars": 110,
+        "chars_per_1k_ink": 5.11
+      }
+    },
+    {
+      "bbox": [
+        218,
+        528,
+        681,
+        552
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4762,
+        "area_px": 11550,
+        "density": 0.41229,
+        "chars": 23,
+        "chars_per_1k_ink": 4.83
+      }
+    },
+    {
+      "bbox": [
+        259,
+        557,
+        1434,
+        588
+      ],
+      "category": "Text",
+      "text": "Claims against New York City and Health and Hospitals Corp.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10174,
+        "area_px": 37504,
+        "density": 0.27128,
+        "chars": 59,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        218,
+        621,
+        558,
+        645
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3751,
+        "area_px": 8475,
+        "density": 0.4426,
+        "chars": 17,
+        "chars_per_1k_ink": 4.53
+      }
+    },
+    {
+      "bbox": [
+        257,
+        650,
+        1418,
+        836
+      ],
+      "category": "Text",
+      "text": "Claimants names and contact information, claim numbers, occurrence date, and site information, claim review dates, agency codes, attorney names and contract information, statutory and contractual limit dates, settlement/judgment amounts, court and file folder location codes, 50H hearing dates, litigation dates.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 51513,
+        "area_px": 216546,
+        "density": 0.23788,
+        "chars": 312,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        214,
+        930,
+        855,
+        961
+      ],
+      "category": "Text",
+      "text": "User Bureau: Financial Analysis",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5214,
+        "area_px": 20448,
+        "density": 0.25499,
+        "chars": 31,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        214,
+        993,
+        774,
+        1078
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Cash Flow\n\nYEAR ACTIVATED: 1979",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8863,
+        "area_px": 47988,
+        "density": 0.18469,
+        "chars": 49,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1116,
+        675,
+        1140
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4737,
+        "area_px": 11550,
+        "density": 0.41013,
+        "chars": 23,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        254,
+        1146,
+        1269,
+        1176
+      ],
+      "category": "Text",
+      "text": "Information on changes to amounts in City accounts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8328,
+        "area_px": 31372,
+        "density": 0.26546,
+        "chars": 51,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1210,
+        554,
+        1234
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3630,
+        "area_px": 8525,
+        "density": 0.42581,
+        "chars": 17,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        254,
+        1240,
+        1084,
+        1269
+      ],
+      "category": "Text",
+      "text": "Cash flows by matrix IDs and flow numbers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6696,
+        "area_px": 24840,
+        "density": 0.26957,
+        "chars": 42,
+        "chars_per_1k_ink": 6.27
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1365,
+        953,
+        1391
+      ],
+      "category": "Text",
+      "text": "User Bureau: Citizens' Action Center",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5936,
+        "area_px": 19953,
+        "density": 0.2975,
+        "chars": 36,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1428,
+        1211,
+        1518
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Citizen Action Complaint System\n\nYEAR ACTIVATED: n/a",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13220,
+        "area_px": 90818,
+        "density": 0.14557,
+        "chars": 70,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1554,
+        673,
+        1578
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4652,
+        "area_px": 11550,
+        "density": 0.40277,
+        "chars": 23,
+        "chars_per_1k_ink": 4.94
+      }
+    },
+    {
+      "bbox": [
+        252,
+        1583,
+        1226,
+        1614
+      ],
+      "category": "Text",
+      "text": "Listing of Complaints Filed With the Comptroller.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7976,
+        "area_px": 31104,
+        "density": 0.25643,
+        "chars": 49,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1647,
+        551,
+        1671
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3627,
+        "area_px": 8500,
+        "density": 0.42671,
+        "chars": 17,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1676,
+        1450,
+        1770
+      ],
+      "category": "Text",
+      "text": "Names and addresses of citizens filing complaints with codes for actions, sources; dates for received, posting, pending and closing.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21442,
+        "area_px": 113715,
+        "density": 0.18856,
+        "chars": 132,
+        "chars_per_1k_ink": 6.16
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 871,
+    "content": {
+      "n_tokens": 220,
+      "mean": -0.0017,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 88,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 92,
+          "token_id": 50098,
+          "logprob": -0.125,
+          "text": " Claims"
+        },
+        {
+          "index": 143,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 379,
+      "mean": -0.0557,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 478,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 130,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 163,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 335,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 421,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 53,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 62,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 64,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 871,
+      "mean": -0.025,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.95,
+    "std": 69.49,
+    "dark_fraction": 0.08426
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 205086,
+    "rule_px": 0,
+    "covered_px": 192266,
+    "covered_fraction": 0.93749,
+    "uncovered_px": 12820,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          192,
+          1509,
+          277
+        ],
+        "ink_px": 12337
+      }
+    ],
+    "cell_px": 24
+  }
+}

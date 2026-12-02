@@ -1,0 +1,537 @@
+{
+  "page": 46,
+  "source_image": "page_0046.png",
+  "elements": [
+    {
+      "bbox": [
+        256,
+        212,
+        968,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6347,
+        "area_px": 22912,
+        "density": 0.27702,
+        "chars": 35,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        215,
+        338,
+        1366,
+        425
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: SOCIOECONOMIC DATA FROM THE 1990 CENSUS\nYEAR ACTIVATED: 1992",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": -0.0083,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 14809,
+        "area_px": 101816,
+        "density": 0.14545,
+        "chars": 78,
+        "chars_per_1k_ink": 5.27
+      }
+    },
+    {
+      "bbox": [
+        215,
+        464,
+        671,
+        488
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 4829,
+        "area_px": 11475,
+        "density": 0.42083,
+        "chars": 23,
+        "chars_per_1k_ink": 4.76
+      }
+    },
+    {
+      "bbox": [
+        253,
+        494,
+        1486,
+        707
+      ],
+      "category": "Text",
+      "text": "The data will be prepared as a series of Summary Tape File 3 tabulations which will provide city, borough and census tract distributions for the highest demand items in the decennial census. Tabulations will also be prepared for Health Areas and Health Center Districts. Community District tabulations, along with those for other service areas, will be completed during the second half of 1992.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 79,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 66247,
+        "area_px": 265146,
+        "density": 0.24985,
+        "chars": 394,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        212,
+        745,
+        549,
+        768
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3690,
+        "area_px": 8160,
+        "density": 0.45221,
+        "chars": 17,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        251,
+        774,
+        1455,
+        924
+      ],
+      "category": "Text",
+      "text": "A comprehensive list of variables from the sample-count census questionnaire will be included-income, poverty status, education, journey to work, labor force status, occupation, industry and selected housing characteristics. The database resides on CDCSA mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0197,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 46,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 44423,
+        "area_px": 182710,
+        "density": 0.24313,
+        "chars": 265,
+        "chars_per_1k_ink": 5.97
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1056,
+        1441,
+        1173
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: DEMOGRAPHIC AND SOCIOECONOMIC DATA FROM THE 1980 CENSUS\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 34,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17706,
+        "area_px": 146320,
+        "density": 0.12101,
+        "chars": 94,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1211,
+        665,
+        1235
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4637,
+        "area_px": 11064,
+        "density": 0.41911,
+        "chars": 23,
+        "chars_per_1k_ink": 4.96
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1242,
+        1480,
+        1429
+      ],
+      "category": "Text",
+      "text": "These data have been prepared as a series of Summary Tape File 3 tabulations for the City, boroughs, community districts and other selected service districts (e.g., health areas). Data are presented in both profile form for basic items and in detailed cross-tabulations. There are special cross-classifications by race and Hispanic origin.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 55421,
+        "area_px": 232932,
+        "density": 0.23793,
+        "chars": 339,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        206,
+        1464,
+        544,
+        1487
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3678,
+        "area_px": 7843,
+        "density": 0.46895,
+        "chars": 17,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1494,
+        1455,
+        1617
+      ],
+      "category": "Text",
+      "text": "The large majority of variables in the 1980 Census have been compiled and cross-tabulated. Tabulations have been designed to address a multitude of specific issues of concern to city agencies. The database resides on CDCSA mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 48,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39207,
+        "area_px": 150536,
+        "density": 0.26045,
+        "chars": 233,
+        "chars_per_1k_ink": 5.94
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 717,
+    "content": {
+      "n_tokens": 320,
+      "mean": -0.0031,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 142,
+          "token_id": 72092,
+          "logprob": -0.75,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 97,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 230,
+      "mean": -0.0549,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 597,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 637,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 151,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 162,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 49,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 461,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 466,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 608,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 717,
+      "mean": -0.0192,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.59,
+    "std": 79.63,
+    "dark_fraction": 0.11665
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 273952,
+    "rule_px": 0,
+    "covered_px": 260994,
+    "covered_fraction": 0.9527,
+    "uncovered_px": 12958,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          184,
+          1506,
+          273
+        ],
+        "ink_px": 12306
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,701 @@
+{
+  "page": 44,
+  "source_image": "page_0044.png",
+  "elements": [
+    {
+      "bbox": [
+        264,
+        208,
+        983,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6289,
+        "area_px": 22880,
+        "density": 0.27487,
+        "chars": 35,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        223,
+        335,
+        543,
+        359
+      ],
+      "category": "Section-header",
+      "text": "### METHOD OF ACCESS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.1562,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 3267,
+        "area_px": 7975,
+        "density": 0.40966,
+        "chars": 20,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        262,
+        365,
+        1465,
+        488
+      ],
+      "category": "Text",
+      "text": "All the information is published annually in the COMMUNITY DISTRICT NEEDS publication which is available in the City Planning Bookstore at a cost of $2.00 (plus tax) per borough volume or $8.00 (plus tax) for the entire city.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37358,
+        "area_px": 148304,
+        "density": 0.2519,
+        "chars": 225,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        221,
+        583,
+        1482,
+        671
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FBI INDEX CRIMES-UNIFORM CRIME REPORTS (UCR)\nYEAR ACTIVATED: 1969",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16406,
+        "area_px": 111606,
+        "density": 0.147,
+        "chars": 83,
+        "chars_per_1k_ink": 5.06
+      }
+    },
+    {
+      "bbox": [
+        221,
+        709,
+        683,
+        733
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4877,
+        "area_px": 11500,
+        "density": 0.42409,
+        "chars": 27,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        262,
+        739,
+        1502,
+        862
+      ],
+      "category": "Text",
+      "text": "FBI Index presents the seven FBI Index crimes on a quarterly basis by crime type, police precinct and community district and citywide rank order. Data originate with the New York City Police Department.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 38,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33879,
+        "area_px": 152892,
+        "density": 0.22159,
+        "chars": 202,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        221,
+        895,
+        561,
+        919
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3811,
+        "area_px": 8475,
+        "density": 0.44968,
+        "chars": 21,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        260,
+        925,
+        1443,
+        1013
+      ],
+      "category": "Text",
+      "text": "Type of crime, police precinct, community district, borough total and citywide rank order for each crime type. The database resides on the CDCSA mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 27028,
+        "area_px": 104664,
+        "density": 0.25824,
+        "chars": 155,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1112,
+        1401,
+        1199
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FIRE INCIDENTS AND MALICIOUS FALSE ALARM REPORTS\nYEAR ACTIVATED: 1971",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16834,
+        "area_px": 103664,
+        "density": 0.16239,
+        "chars": 87,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1236,
+        681,
+        1260
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4839,
+        "area_px": 11550,
+        "density": 0.41896,
+        "chars": 27,
+        "chars_per_1k_ink": 5.58
+      }
+    },
+    {
+      "bbox": [
+        257,
+        1265,
+        1459,
+        1359
+      ],
+      "category": "Text",
+      "text": "Fire reports present annual data for fire fighting and emergency treatment activities by the Fire Department. Data originate with the New York City Fire Department.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28635,
+        "area_px": 113525,
+        "density": 0.25224,
+        "chars": 164,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1394,
+        476,
+        1418
+      ],
+      "category": "Section-header",
+      "text": "### DATA CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2820,
+        "area_px": 6500,
+        "density": 0.43385,
+        "chars": 17,
+        "chars_per_1k_ink": 6.03
+      }
+    },
+    {
+      "bbox": [
+        255,
+        1423,
+        1493,
+        1512
+      ],
+      "category": "Text",
+      "text": "Structural fires, non-structural fires and emergencies, fire company area, community district, borough and citywide totals. The data resides on CDCSA mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 27233,
+        "area_px": 110790,
+        "density": 0.24581,
+        "chars": 160,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1612,
+        920,
+        1698
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: IMMIGRATION DATA\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10492,
+        "area_px": 61248,
+        "density": 0.1713,
+        "chars": 55,
+        "chars_per_1k_ink": 5.24
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1737,
+        678,
+        1761
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4807,
+        "area_px": 11575,
+        "density": 0.41529,
+        "chars": 27,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        253,
+        1766,
+        1418,
+        1860
+      ],
+      "category": "Text",
+      "text": "Data from the annual tape files of the Immigration and Naturalization Service (INS) on new immigrants, defined as persons who have obtained status as permanent residents.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28351,
+        "area_px": 110105,
+        "density": 0.25749,
+        "chars": 170,
+        "chars_per_1k_ink": 6.0
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 896,
+    "content": {
+      "n_tokens": 318,
+      "mean": -0.002,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 14374,
+          "logprob": -0.625,
+          "text": "###"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 336,
+      "mean": -0.0487,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 281,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 750,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 535,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 669,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 845,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 59,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 194,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 292,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 297,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 896,
+      "mean": -0.0195,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 224.84,
+    "std": 78.3,
+    "dark_fraction": 0.11393
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 270256,
+    "rule_px": 0,
+    "covered_px": 256926,
+    "covered_fraction": 0.95068,
+    "uncovered_px": 13330,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          234,
+          181,
+          1511,
+          271
+        ],
+        "ink_px": 12878
+      }
+    ],
+    "cell_px": 24
+  }
+}

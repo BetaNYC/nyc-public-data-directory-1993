@@ -1,0 +1,471 @@
+{
+  "page": 104,
+  "source_image": "page_0104.png",
+  "elements": [
+    {
+      "bbox": [
+        221,
+        185,
+        384,
+        218
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2129,
+        "area_px": 5576,
+        "density": 0.38181,
+        "chars": 6,
+        "chars_per_1k_ink": 2.82
+      }
+    },
+    {
+      "bbox": [
+        207,
+        228,
+        1005,
+        633
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF HOUSING PRESERVATION AND DEVELOPMENT</td></tr><tr><td>100 Gold Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10038</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 67,
+          "mean": -0.0019,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 24280,
+        "area_px": 323604,
+        "density": 0.07503,
+        "chars": 171,
+        "chars_per_1k_ink": 7.04
+      }
+    },
+    {
+      "bbox": [
+        1063,
+        230,
+        1599,
+        357
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-566-4663</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1062,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4191,
+        "area_px": 56448,
+        "density": 0.07425,
+        "chars": 69,
+        "chars_per_1k_ink": 16.46
+      }
+    },
+    {
+      "bbox": [
+        1063,
+        392,
+        1599,
+        521
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.025,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 2693,
+        "area_px": 57330,
+        "density": 0.04697,
+        "chars": 37,
+        "chars_per_1k_ink": 13.74
+      }
+    },
+    {
+      "bbox": [
+        218,
+        674,
+        528,
+        708
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4091,
+        "area_px": 10920,
+        "density": 0.37463,
+        "chars": 14,
+        "chars_per_1k_ink": 3.42
+      }
+    },
+    {
+      "bbox": [
+        203,
+        755,
+        999,
+        982
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Ira Bourstein</td></tr><tr><td>Records Access Officer</td></tr><tr><td>Office of Legal Affairs / General Counsel</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 45,
+          "mean": -0.0083,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 13841,
+        "area_px": 180919,
+        "density": 0.0765,
+        "chars": 145,
+        "chars_per_1k_ink": 10.48
+      }
+    },
+    {
+      "bbox": [
+        1059,
+        755,
+        1597,
+        883
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-978-6273</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4133,
+        "area_px": 57405,
+        "density": 0.072,
+        "chars": 69,
+        "chars_per_1k_ink": 16.69
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1092,
+        627,
+        1125
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5629,
+        "area_px": 13695,
+        "density": 0.41103,
+        "chars": 17,
+        "chars_per_1k_ink": 3.02
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1154,
+        1493,
+        1885
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Housing Preservation and Development (HPD) preserves, upgrades, and expands the City's affordable housing stock. The Department rehabilitates private and City-owned occupied buildings and develops new housing through gut rehabilitation of vacant buildings and new construction. The Department also manages buildings taken through tax foreclosure, provides housing for homeless families and individuals, and monitors and enforces code compliance.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 86,
+          "mean": -0.0015,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 48909,
+        "area_px": 940576,
+        "density": 0.052,
+        "chars": 496,
+        "chars_per_1k_ink": 10.14
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 609,
+    "content": {
+      "n_tokens": 294,
+      "mean": -0.0034,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 255,
+          "token_id": 1472,
+          "logprob": -0.375,
+          "text": "></"
+        },
+        {
+          "index": 339,
+          "token_id": 522,
+          "logprob": -0.375,
+          "text": "</"
+        },
+        {
+          "index": 86,
+          "token_id": 3567,
+          "logprob": -0.125,
+          "text": " AND"
+        },
+        {
+          "index": 605,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.0649,
+      "min": -0.625,
+      "p05": -0.4875,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 22,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 43,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 145,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 149,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 270,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 509,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 232,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 308,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 54,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 161,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 609,
+      "mean": -0.0213,
+      "min": -0.625,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 240.51,
+    "std": 55.16,
+    "dark_fraction": 0.05254
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 120045,
+    "rule_px": 9642,
+    "covered_px": 109896,
+    "covered_fraction": 0.99541,
+    "uncovered_px": 507,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

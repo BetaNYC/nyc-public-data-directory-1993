@@ -1,0 +1,1000 @@
+{
+  "page": 36,
+  "source_image": "page_0036.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        216,
+        1062,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Business Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1447,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6723,
+        "area_px": 24000,
+        "density": 0.28013,
+        "chars": 39,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        219,
+        308,
+        959,
+        338
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Parking Violations",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6468,
+        "area_px": 22816,
+        "density": 0.28349,
+        "chars": 36,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        219,
+        372,
+        516,
+        395
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2990,
+        "area_px": 7104,
+        "density": 0.42089,
+        "chars": 15,
+        "chars_per_1k_ink": 5.02
+      }
+    },
+    {
+      "bbox": [
+        217,
+        434,
+        681,
+        457
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4584,
+        "area_px": 11088,
+        "density": 0.41342,
+        "chars": 23,
+        "chars_per_1k_ink": 5.02
+      }
+    },
+    {
+      "bbox": [
+        258,
+        464,
+        1443,
+        526
+      ],
+      "category": "Text",
+      "text": "This is a listing of parking violations that were issued by this agency on sites that are inspected by our staff.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18174,
+        "area_px": 74214,
+        "density": 0.24489,
+        "chars": 113,
+        "chars_per_1k_ink": 6.22
+      }
+    },
+    {
+      "bbox": [
+        217,
+        559,
+        559,
+        583
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3776,
+        "area_px": 8525,
+        "density": 0.44293,
+        "chars": 17,
+        "chars_per_1k_ink": 4.5
+      }
+    },
+    {
+      "bbox": [
+        258,
+        590,
+        572,
+        619
+      ],
+      "category": "Text",
+      "text": "Parking summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2967,
+        "area_px": 9390,
+        "density": 0.31597,
+        "chars": 16,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        215,
+        714,
+        973,
+        740
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Criminal Violations",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6882,
+        "area_px": 20358,
+        "density": 0.33805,
+        "chars": 37,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        215,
+        777,
+        513,
+        801
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2996,
+        "area_px": 7425,
+        "density": 0.4035,
+        "chars": 15,
+        "chars_per_1k_ink": 5.01
+      }
+    },
+    {
+      "bbox": [
+        215,
+        839,
+        677,
+        862
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4611,
+        "area_px": 11040,
+        "density": 0.41766,
+        "chars": 23,
+        "chars_per_1k_ink": 4.99
+      }
+    },
+    {
+      "bbox": [
+        255,
+        868,
+        1438,
+        924
+      ],
+      "category": "Text",
+      "text": "This is a tracking system for summonses and violations that this office issues.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12622,
+        "area_px": 67032,
+        "density": 0.1883,
+        "chars": 79,
+        "chars_per_1k_ink": 6.26
+      }
+    },
+    {
+      "bbox": [
+        215,
+        963,
+        555,
+        986
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3622,
+        "area_px": 8136,
+        "density": 0.44518,
+        "chars": 17,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        255,
+        992,
+        1493,
+        1048
+      ],
+      "category": "Text",
+      "text": "Summons processing, violations tracking, inspections tracking, crimes.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11831,
+        "area_px": 70167,
+        "density": 0.16861,
+        "chars": 70,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1150,
+        752,
+        1178
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Wharfage",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5016,
+        "area_px": 15631,
+        "density": 0.3209,
+        "chars": 26,
+        "chars_per_1k_ink": 5.18
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1213,
+        509,
+        1236
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2874,
+        "area_px": 7128,
+        "density": 0.4032,
+        "chars": 15,
+        "chars_per_1k_ink": 5.22
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1274,
+        673,
+        1297
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4657,
+        "area_px": 11040,
+        "density": 0.42183,
+        "chars": 23,
+        "chars_per_1k_ink": 4.94
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1304,
+        1512,
+        1365
+      ],
+      "category": "Text",
+      "text": "This is a database that is used for registering charges accrued by vessels tying up at City owned wharfage sites.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18418,
+        "area_px": 77748,
+        "density": 0.23689,
+        "chars": 113,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1399,
+        552,
+        1422
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3670,
+        "area_px": 8160,
+        "density": 0.44975,
+        "chars": 17,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1430,
+        606,
+        1459
+      ],
+      "category": "Text",
+      "text": "Tenant accounting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3159,
+        "area_px": 10620,
+        "density": 0.29746,
+        "chars": 18,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1555,
+        929,
+        1580
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Film Site Permits",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6292,
+        "area_px": 18642,
+        "density": 0.33752,
+        "chars": 35,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1619,
+        506,
+        1642
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2902,
+        "area_px": 7104,
+        "density": 0.4085,
+        "chars": 15,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1681,
+        671,
+        1704
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4579,
+        "area_px": 11040,
+        "density": 0.41476,
+        "chars": 23,
+        "chars_per_1k_ink": 5.02
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1710,
+        1493,
+        1771
+      ],
+      "category": "Text",
+      "text": "This is a database that tracks permits issued and related fees collected for filming sites in New York City.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16837,
+        "area_px": 76756,
+        "density": 0.21936,
+        "chars": 108,
+        "chars_per_1k_ink": 6.41
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1804,
+        549,
+        1828
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3555,
+        "area_px": 8475,
+        "density": 0.41947,
+        "chars": 17,
+        "chars_per_1k_ink": 4.78
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1834,
+        1163,
+        1865
+      ],
+      "category": "Text",
+      "text": "Film permits, motion pictures, fee collection.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7033,
+        "area_px": 29120,
+        "density": 0.24152,
+        "chars": 46,
+        "chars_per_1k_ink": 6.54
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 1072,
+    "content": {
+      "n_tokens": 179,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 516,
+      "mean": -0.0516,
+      "min": -0.75,
+      "p05": -0.4062,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 430,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 561,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 95,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 233,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 238,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 266,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 348,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 425,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 519,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 1072,
+      "mean": -0.0254,
+      "min": -0.75,
+      "p05": -0.1812,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.63,
+    "std": 64.22,
+    "dark_fraction": 0.07316
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 180224,
+    "rule_px": 0,
+    "covered_px": 167238,
+    "covered_fraction": 0.92795,
+    "uncovered_px": 12986,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          192,
+          1507,
+          278
+        ],
+        "ink_px": 12034
+      }
+    ],
+    "cell_px": 24
+  }
+}

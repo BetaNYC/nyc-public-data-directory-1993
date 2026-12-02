@@ -1,0 +1,299 @@
+{
+  "page": 74,
+  "source_image": "page_0074.png",
+  "elements": [
+    {
+      "bbox": [
+        265,
+        216,
+        861,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5144,
+        "area_px": 17910,
+        "density": 0.28721,
+        "chars": 29,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        224,
+        372,
+        1351,
+        737
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Commercial Rent Tax\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nProcesses the quarterly and annual Commercial Rent Tax.\n\n**DATABASE CONTENTS**\nNames, Addresses, non-filer information, receivables, correspondence responses, subtenant returns.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 68,
+          "mean": -0.0074,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 49534,
+        "area_px": 414343,
+        "density": 0.11955,
+        "chars": 292,
+        "chars_per_1k_ink": 5.89
+      }
+    },
+    {
+      "bbox": [
+        218,
+        898,
+        1268,
+        1232
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Real Property Transfer Tax (RPTT)\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nProcesses the sales of properties requiring a RPTT.\n\n**DATABASE CONTENTS**\nSales amounts, names, addresses.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 38467,
+        "area_px": 353472,
+        "density": 0.10883,
+        "chars": 236,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1394,
+        1344,
+        1730
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Real Property Income & Expense\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nProcesses the data filed with Income and Expense forms.\n\n**DATABASE CONTENTS**\nNames, addresses, income and expense amounts.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 41228,
+        "area_px": 382954,
+        "density": 0.10766,
+        "chars": 250,
+        "chars_per_1k_ink": 6.06
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 340,
+    "content": {
+      "n_tokens": 197,
+      "mean": -0.0025,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.375,
+          "text": " \"**"
+        },
+        {
+          "index": 83,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.0843,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 161,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 59,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 254,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 260,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 48,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 155,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 266,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 340,
+      "mean": -0.0228,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.69,
+    "std": 57.76,
+    "dark_fraction": 0.05804
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 147468,
+    "rule_px": 0,
+    "covered_px": 134373,
+    "covered_fraction": 0.9112,
+    "uncovered_px": 13095,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          237,
+          192,
+          1515,
+          279
+        ],
+        "ink_px": 12722
+      }
+    ],
+    "cell_px": 24
+  }
+}

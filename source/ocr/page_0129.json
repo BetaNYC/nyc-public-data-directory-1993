@@ -1,0 +1,453 @@
+{
+  "page": 129,
+  "source_image": "page_0129.png",
+  "elements": [
+    {
+      "bbox": [
+        221,
+        181,
+        386,
+        213
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2163,
+        "area_px": 5445,
+        "density": 0.39725,
+        "chars": 6,
+        "chars_per_1k_ink": 2.77
+      }
+    },
+    {
+      "bbox": [
+        207,
+        223,
+        1016,
+        626
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF PARKS AND RECREATION</td></tr><tr><td>830 Fifth Avenue, Room 305</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10021</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23331,
+        "area_px": 324412,
+        "density": 0.07192,
+        "chars": 166,
+        "chars_per_1k_ink": 7.11
+      }
+    },
+    {
+      "bbox": [
+        1076,
+        223,
+        1623,
+        351
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-360-8111</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4199,
+        "area_px": 57921,
+        "density": 0.0725,
+        "chars": 69,
+        "chars_per_1k_ink": 16.43
+      }
+    },
+    {
+      "bbox": [
+        1076,
+        385,
+        1623,
+        514
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-360-1339</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3785,
+        "area_px": 58370,
+        "density": 0.06484,
+        "chars": 67,
+        "chars_per_1k_ink": 17.7
+      }
+    },
+    {
+      "bbox": [
+        218,
+        668,
+        533,
+        701
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4218,
+        "area_px": 10676,
+        "density": 0.39509,
+        "chars": 14,
+        "chars_per_1k_ink": 3.32
+      }
+    },
+    {
+      "bbox": [
+        203,
+        747,
+        1012,
+        974
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Majorie Cadogan</td></tr><tr><td>General Counsel</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10040,
+        "area_px": 182172,
+        "density": 0.05511,
+        "chars": 81,
+        "chars_per_1k_ink": 8.07
+      }
+    },
+    {
+      "bbox": [
+        1072,
+        747,
+        1618,
+        875
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-360-1313</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4392,
+        "area_px": 58437,
+        "density": 0.07516,
+        "chars": 69,
+        "chars_per_1k_ink": 15.71
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1084,
+        633,
+        1117
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5886,
+        "area_px": 13728,
+        "density": 0.42876,
+        "chars": 17,
+        "chars_per_1k_ink": 2.89
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1145,
+        1511,
+        1876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Parks and Recreation seeks to maintain a clean and safe park system that provides the public with a greener city and a wide variety of recreational opportunities. The City's municipal park system of more than 26,000 acres makes available to the public 622 ball fields, 529 tennis courts, 45 indoor and outdoor swimming pools, 29 recreation centers, 14 miles of beaches, 13 golf courses, 6 ice rinks, 4 major stadiums, and 3 zoos. The Agency is also responsible for approximately 700,000 street trees and 2 million park trees.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 149,
+          "mean": -0.0025,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 58331,
+        "area_px": 947940,
+        "density": 0.06153,
+        "chars": 576,
+        "chars_per_1k_ink": 9.87
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 681,
+    "content": {
+      "n_tokens": 365,
+      "mean": -0.001,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 677,
+          "token_id": 29,
+          "logprob": -0.375,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0686,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 159,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 327,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 461,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 467,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 43,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 153,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 224,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 343,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 402,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 472,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 512,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 681,
+      "mean": -0.0191,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 240.39,
+    "std": 55.49,
+    "dark_fraction": 0.0546
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 126516,
+    "rule_px": 9285,
+    "covered_px": 116345,
+    "covered_fraction": 0.99244,
+    "uncovered_px": 886,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

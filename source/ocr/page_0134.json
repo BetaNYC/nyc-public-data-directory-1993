@@ -1,0 +1,453 @@
+{
+  "page": 134,
+  "source_image": "page_0134.png",
+  "elements": [
+    {
+      "bbox": [
+        239,
+        186,
+        404,
+        219
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2178,
+        "area_px": 5610,
+        "density": 0.38824,
+        "chars": 6,
+        "chars_per_1k_ink": 2.75
+      }
+    },
+    {
+      "bbox": [
+        225,
+        230,
+        1030,
+        631
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF PERSONNEL</td></tr><tr><td>2 Washington Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10004</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 58,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20447,
+        "area_px": 322404,
+        "density": 0.06342,
+        "chars": 148,
+        "chars_per_1k_ink": 7.24
+      }
+    },
+    {
+      "bbox": [
+        1088,
+        230,
+        1627,
+        357
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-487-5779</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4194,
+        "area_px": 56064,
+        "density": 0.07481,
+        "chars": 69,
+        "chars_per_1k_ink": 16.45
+      }
+    },
+    {
+      "bbox": [
+        1088,
+        391,
+        1627,
+        519
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-487-5781</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3603,
+        "area_px": 56502,
+        "density": 0.06377,
+        "chars": 67,
+        "chars_per_1k_ink": 18.6
+      }
+    },
+    {
+      "bbox": [
+        236,
+        672,
+        548,
+        706
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4023,
+        "area_px": 10885,
+        "density": 0.36959,
+        "chars": 14,
+        "chars_per_1k_ink": 3.48
+      }
+    },
+    {
+      "bbox": [
+        221,
+        752,
+        1025,
+        978
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Richard Cunningham</td></tr><tr><td>Records Access Officer</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10648,
+        "area_px": 181827,
+        "density": 0.05856,
+        "chars": 91,
+        "chars_per_1k_ink": 8.55
+      }
+    },
+    {
+      "bbox": [
+        1084,
+        752,
+        1625,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-487-6664</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4273,
+        "area_px": 57018,
+        "density": 0.07494,
+        "chars": 69,
+        "chars_per_1k_ink": 16.15
+      }
+    },
+    {
+      "bbox": [
+        232,
+        1088,
+        646,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5625,
+        "area_px": 14042,
+        "density": 0.40058,
+        "chars": 17,
+        "chars_per_1k_ink": 3.02
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1150,
+        1521,
+        1877
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Personnel recruits and identifies the best qualified candidates for City employment in a manner consistent with the State Constitution, Civil Service Law, and the laws governing equal employment opportunity. To accomplish this, the Department classifies positions, develops and administers competitive examinations, establishes minimum qualifications for positions, certifies lists of eligible applicants, and audits appointments and promotions. The Department identifies and monitors under representation of minorities and women at all levels of City government and helps agencies to develop remedial plans. In addition, the Department identifies the training needs of City employees, provides training, and develops and administers programs to increase productivity and improve the quality of work life for City employees.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 145,
+          "mean": -0.0009,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 81972,
+        "area_px": 947128,
+        "density": 0.08655,
+        "chars": 875,
+        "chars_per_1k_ink": 10.67
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 664,
+    "content": {
+      "n_tokens": 348,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 660,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0693,
+      "min": -0.75,
+      "p05": -0.4812,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 147,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 282,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 152,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 212,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 505,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 54,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 136,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 326,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 22,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.375,
+          "text": "Caption"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 664,
+      "mean": -0.0194,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.04,
+    "std": 60.76,
+    "dark_fraction": 0.06333
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 145820,
+    "rule_px": 8149,
+    "covered_px": 136963,
+    "covered_fraction": 0.99486,
+    "uncovered_px": 708,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "page": 14,
+  "source_image": "page_0014.png",
+  "elements": [
+    {
+      "bbox": [
+        653,
+        179,
+        1075,
+        271
+      ],
+      "category": "Title",
+      "text": "PUBLIC DATA DIRECTORY\n\nQUESTIONNAIRE",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6239,
+        "area_px": 39153,
+        "density": 0.15935,
+        "chars": 36,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        207,
+        377,
+        1515,
+        675
+      ],
+      "category": "Text",
+      "text": "The New York City Commission on Public Information and Communication welcomes your comments and suggestions on ways to improve future editions of the Public Data Directory and to expand methods of access to City agency electronic data. Please fill out this questionnaire and sent to the Commission at __________.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 52,
+          "mean": -0.0385,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 42273,
+        "area_px": 388401,
+        "density": 0.10884,
+        "chars": 312,
+        "chars_per_1k_ink": 7.38
+      }
+    },
+    {
+      "bbox": [
+        207,
+        774,
+        1390,
+        807
+      ],
+      "category": "List-item",
+      "text": "1. How did you obtain a copy of the Public Data Directory?",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7595,
+        "area_px": 39950,
+        "density": 0.19011,
+        "chars": 58,
+        "chars_per_1k_ink": 7.64
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1106,
+        1508,
+        1271
+      ],
+      "category": "List-item",
+      "text": "2. What methods for distribution of the Public Data Directory do you think would be most effective in reaching interested members of the public?",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19888,
+        "area_px": 213180,
+        "density": 0.09329,
+        "chars": 144,
+        "chars_per_1k_ink": 7.24
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1574,
+        1102,
+        1606
+      ],
+      "category": "List-item",
+      "text": "3. Please describe yourself as a \"user type\"",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5881,
+        "area_px": 29337,
+        "density": 0.20046,
+        "chars": 44,
+        "chars_per_1k_ink": 7.48
+      }
+    },
+    {
+      "bbox": [
+        297,
+        1639,
+        1004,
+        1674
+      ],
+      "category": "Text",
+      "text": "____ not-for-profit ____ individual",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.1071,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": -0.0833,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4145,
+        "area_px": 25308,
+        "density": 0.16378,
+        "chars": 35,
+        "chars_per_1k_ink": 8.44
+      }
+    },
+    {
+      "bbox": [
+        297,
+        1707,
+        1158,
+        1742
+      ],
+      "category": "Text",
+      "text": "____ business ____ other (please describe)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5380,
+        "area_px": 30816,
+        "density": 0.17458,
+        "chars": 42,
+        "chars_per_1k_ink": 7.81
+      }
+    },
+    {
+      "bbox": [
+        297,
+        1777,
+        600,
+        1808
+      ],
+      "category": "Text",
+      "text": "____ researcher",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1771,
+        "area_px": 9664,
+        "density": 0.18326,
+        "chars": 15,
+        "chars_per_1k_ink": 8.47
+      }
+    },
+    {
+      "bbox": [
+        813,
+        1941,
+        892,
+        1967
+      ],
+      "category": "Page-footer",
+      "text": "xiii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 528,
+        "area_px": 2160,
+        "density": 0.24444,
+        "chars": 4,
+        "chars_per_1k_ink": 7.58
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 461,
+    "content": {
+      "n_tokens": 129,
+      "mean": -0.0194,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 127,
+          "token_id": 1304,
+          "logprob": -0.75,
+          "text": " __"
+        },
+        {
+          "index": 129,
+          "token_id": 1189,
+          "logprob": -0.5,
+          "text": ".\""
+        },
+        {
+          "index": 122,
+          "token_id": 3208,
+          "logprob": -0.375,
+          "text": " sent"
+        },
+        {
+          "index": 87,
+          "token_id": 30866,
+          "logprob": -0.25,
+          "text": " Communication"
+        },
+        {
+          "index": 330,
+          "token_id": 2130,
+          "logprob": -0.25,
+          "text": "____"
+        },
+        {
+          "index": 128,
+          "token_id": 3979,
+          "logprob": -0.125,
+          "text": "________"
+        },
+        {
+          "index": 331,
+          "token_id": 537,
+          "logprob": -0.125,
+          "text": " not"
+        },
+        {
+          "index": 334,
+          "token_id": 30743,
+          "logprob": -0.125,
+          "text": " ____"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 194,
+      "mean": -0.0715,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 11,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 50,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 66,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 187,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 257,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 263,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 300,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 318,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 55,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 61,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 142,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 461,
+      "mean": -0.0361,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 244.19,
+    "std": 48.35,
+    "dark_fraction": 0.04046
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 95227,
+    "rule_px": 1199,
+    "covered_px": 93700,
+    "covered_fraction": 0.99651,
+    "uncovered_px": 328,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

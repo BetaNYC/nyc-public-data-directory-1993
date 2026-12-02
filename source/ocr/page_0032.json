@@ -1,0 +1,446 @@
+{
+  "page": 32,
+  "source_image": "page_0032.png",
+  "elements": [
+    {
+      "bbox": [
+        223,
+        188,
+        388,
+        221
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2130,
+        "area_px": 5610,
+        "density": 0.37968,
+        "chars": 6,
+        "chars_per_1k_ink": 2.82
+      }
+    },
+    {
+      "bbox": [
+        210,
+        231,
+        1015,
+        633
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF BUSINESS SERVICES</td></tr><tr><td>110 William Street, 3rd Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10038</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22521,
+        "area_px": 322803,
+        "density": 0.06977,
+        "chars": 166,
+        "chars_per_1k_ink": 7.37
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        231,
+        1617,
+        358
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-618-6300</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3935,
+        "area_px": 57728,
+        "density": 0.06816,
+        "chars": 69,
+        "chars_per_1k_ink": 17.53
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        394,
+        1617,
+        521
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-618-8991</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3420,
+        "area_px": 57728,
+        "density": 0.05924,
+        "chars": 67,
+        "chars_per_1k_ink": 19.59
+      }
+    },
+    {
+      "bbox": [
+        221,
+        675,
+        534,
+        708
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4162,
+        "area_px": 10608,
+        "density": 0.39235,
+        "chars": 14,
+        "chars_per_1k_ink": 3.36
+      }
+    },
+    {
+      "bbox": [
+        207,
+        755,
+        1011,
+        981
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Miriam Rullan</td></tr><tr><td>Director, Management Information Systems</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13198,
+        "area_px": 181146,
+        "density": 0.07286,
+        "chars": 104,
+        "chars_per_1k_ink": 7.88
+      }
+    },
+    {
+      "bbox": [
+        1071,
+        755,
+        1611,
+        882
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-618-8723</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3981,
+        "area_px": 58112,
+        "density": 0.06851,
+        "chars": 69,
+        "chars_per_1k_ink": 17.33
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1091,
+        634,
+        1124
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5877,
+        "area_px": 13662,
+        "density": 0.43017,
+        "chars": 17,
+        "chars_per_1k_ink": 2.89
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1153,
+        1507,
+        1881
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>As the business service arm of New York City's economic development efforts, DBS aims to expand economic activity, retain and create jobs, attract new businesses, promote business and employment opportunities for all groups within the City's population, and generally maintain and improve the City's business climate and conditions.</td></tr><tr><td>To accomplish its mission, the agency provides a range of services to individual businesses, including relocation, bonding, and energy assistance. DBS supports commercial revitalization programs in many neighborhoods, provides financial incentives to businesses operating in designated economic development zones, sponsors training programs, and serves as ombudsman for businesses working with City government.</td></tr><tr><td>The Department provides specially targeted services to minority, women-owned, and other small businesses, and to contractors who work in economically depressed areas or employ economically disadvantaged workers. DBS enforces Charter, Executive Order, and federal grant provisions which ensure that City contractors are equal opportunity employers.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 206,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 107993,
+        "area_px": 941139,
+        "density": 0.11475,
+        "chars": 1158,
+        "chars_per_1k_ink": 10.72
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 736,
+    "content": {
+      "n_tokens": 420,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0598,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 400,
+          "token_id": 16,
+          "logprob": -1.0,
+          "text": "1"
+        },
+        {
+          "index": 154,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 333,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 219,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 143,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 230,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 389,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 43,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        },
+        {
+          "index": 59,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 294,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 736,
+      "mean": -0.0149,
+      "min": -1.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.98,
+    "std": 65.33,
+    "dark_fraction": 0.07819
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 177692,
+    "rule_px": 9615,
+    "covered_px": 167217,
+    "covered_fraction": 0.99488,
+    "uncovered_px": 860,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

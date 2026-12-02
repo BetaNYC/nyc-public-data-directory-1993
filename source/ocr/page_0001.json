@@ -1,0 +1,399 @@
+{
+  "page": 1,
+  "source_image": "page_0001.png",
+  "elements": [
+    {
+      "bbox": [
+        203,
+        322,
+        469,
+        614
+      ],
+      "category": "Picture",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1458,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": null
+      },
+      "ink": {
+        "ink_px": 31163,
+        "area_px": 77964,
+        "density": 0.39971,
+        "chars": 0,
+        "chars_per_1k_ink": 0.0
+      }
+    },
+    {
+      "bbox": [
+        688,
+        364,
+        1483,
+        419
+      ],
+      "category": "Text",
+      "text": "THE CITY OF NEW YORK",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14196,
+        "area_px": 44110,
+        "density": 0.32183,
+        "chars": 20,
+        "chars_per_1k_ink": 1.41
+      }
+    },
+    {
+      "bbox": [
+        203,
+        727,
+        1455,
+        762
+      ],
+      "category": "Title",
+      "text": "COMMISSION ON PUBLIC INFORMATION AND COMMUNICATION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16031,
+        "area_px": 44135,
+        "density": 0.36323,
+        "chars": 50,
+        "chars_per_1k_ink": 3.12
+      }
+    },
+    {
+      "bbox": [
+        568,
+        1089,
+        1082,
+        1123
+      ],
+      "category": "Title",
+      "text": "PUBLIC DATA DIRECTORY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0952,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6361,
+        "area_px": 17646,
+        "density": 0.36048,
+        "chars": 21,
+        "chars_per_1k_ink": 3.3
+      }
+    },
+    {
+      "bbox": [
+        733,
+        1268,
+        920,
+        1298
+      ],
+      "category": "Text",
+      "text": "First Edition",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2029,
+        "area_px": 5890,
+        "density": 0.34448,
+        "chars": 13,
+        "chars_per_1k_ink": 6.41
+      }
+    },
+    {
+      "bbox": [
+        748,
+        1347,
+        901,
+        1382
+      ],
+      "category": "Text",
+      "text": "April 1993",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1638,
+        "area_px": 5580,
+        "density": 0.29355,
+        "chars": 10,
+        "chars_per_1k_ink": 6.11
+      }
+    },
+    {
+      "bbox": [
+        179,
+        1896,
+        994,
+        1970
+      ],
+      "category": "Text",
+      "text": "Published by: New York City Office of the Mayor\nOffice of Operations",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": -0.0268,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 9554,
+        "area_px": 59700,
+        "density": 0.16003,
+        "chars": 68,
+        "chars_per_1k_ink": 7.12
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 285,
+    "content": {
+      "n_tokens": 38,
+      "mean": -0.0099,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 279,
+          "token_id": 23914,
+          "logprob": -0.375,
+          "text": "Office"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 144,
+      "mean": -0.0851,
+      "min": -0.875,
+      "p05": -0.6062,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 238,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 36,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 124,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 137,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 245,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 41,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 47,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 119,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 159,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 285,
+      "mean": -0.0443,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.84,
+    "std": 59.59,
+    "dark_fraction": 0.06117
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 196176,
+    "rule_px": 24743,
+    "covered_px": 80972,
+    "covered_fraction": 0.47232,
+    "uncovered_px": 90461,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          206,
+          193,
+          1492,
+          259
+        ],
+        "ink_px": 45376
+      },
+      {
+        "bbox": [
+          206,
+          862,
+          1487,
+          913
+        ],
+        "ink_px": 44001
+      }
+    ],
+    "cell_px": 24
+  }
+}

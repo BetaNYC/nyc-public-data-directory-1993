@@ -1,0 +1,446 @@
+{
+  "page": 21,
+  "source_image": "page_0021.png",
+  "elements": [
+    {
+      "bbox": [
+        222,
+        178,
+        386,
+        211
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2084,
+        "area_px": 5445,
+        "density": 0.38274,
+        "chars": 6,
+        "chars_per_1k_ink": 2.88
+      }
+    },
+    {
+      "bbox": [
+        210,
+        221,
+        1012,
+        625
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF BUILDINGS</td></tr><tr><td>60 Hudson Street, 14th Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20519,
+        "area_px": 324415,
+        "density": 0.06325,
+        "chars": 157,
+        "chars_per_1k_ink": 7.65
+      }
+    },
+    {
+      "bbox": [
+        1071,
+        221,
+        1609,
+        345
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-312-8000</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3802,
+        "area_px": 54125,
+        "density": 0.07024,
+        "chars": 69,
+        "chars_per_1k_ink": 18.15
+      }
+    },
+    {
+      "bbox": [
+        1071,
+        381,
+        1609,
+        513
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-312-8065</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3870,
+        "area_px": 57589,
+        "density": 0.0672,
+        "chars": 67,
+        "chars_per_1k_ink": 17.31
+      }
+    },
+    {
+      "bbox": [
+        222,
+        667,
+        534,
+        701
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4026,
+        "area_px": 10990,
+        "density": 0.36633,
+        "chars": 14,
+        "chars_per_1k_ink": 3.48
+      }
+    },
+    {
+      "bbox": [
+        208,
+        748,
+        1009,
+        974
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Mark Ritze</td></tr><tr><td>Asst. Commissioner - Management Services</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12171,
+        "area_px": 181704,
+        "density": 0.06698,
+        "chars": 101,
+        "chars_per_1k_ink": 8.3
+      }
+    },
+    {
+      "bbox": [
+        1069,
+        748,
+        1605,
+        876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-312-8025</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4397,
+        "area_px": 56115,
+        "density": 0.07836,
+        "chars": 69,
+        "chars_per_1k_ink": 15.69
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1086,
+        633,
+        1120
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5670,
+        "area_px": 14178,
+        "density": 0.39992,
+        "chars": 17,
+        "chars_per_1k_ink": 3.0
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1148,
+        1503,
+        1880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Buildings oversees building construction and alteration in the City and enforces the Building and Electrical Codes, Zoning Resolution, State Multiple Dwelling Law, and energy, safety, labor, and other laws related to construction activity. The Department inspects construction and electrical, plumbing, and elevator installations. Department inspectors respond to complaints about the structural integrity of buildings and inspect places of assembly and other special occupancies. The Department periodically inspects elevators and uninsured boilers in commercial buildings and six-family dwellings. The Department regularly inspects major new buildings under construction for compliance with public safety regulations.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 130,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 74788,
+        "area_px": 948429,
+        "density": 0.07885,
+        "chars": 770,
+        "chars_per_1k_ink": 10.3
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 661,
+    "content": {
+      "n_tokens": 345,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0686,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 401,
+          "token_id": 20,
+          "logprob": -1.0,
+          "text": "5"
+        },
+        {
+          "index": 143,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 322,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 390,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 406,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 476,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 43,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 230,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 289,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 299,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 661,
+      "mean": -0.0191,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.1,
+    "std": 59.21,
+    "dark_fraction": 0.06126
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 139381,
+    "rule_px": 7671,
+    "covered_px": 131327,
+    "covered_fraction": 0.99709,
+    "uncovered_px": 383,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "page": 27,
+  "source_image": "page_0027.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        213,
+        892,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5587,
+        "area_px": 19902,
+        "density": 0.28073,
+        "chars": 31,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        208,
+        339,
+        1132,
+        426
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Environmental Control Board\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0221,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 12161,
+        "area_px": 81048,
+        "density": 0.15005,
+        "chars": 66,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        206,
+        465,
+        670,
+        488
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4727,
+        "area_px": 11064,
+        "density": 0.42724,
+        "chars": 23,
+        "chars_per_1k_ink": 4.87
+      }
+    },
+    {
+      "bbox": [
+        248,
+        494,
+        1477,
+        586
+      ],
+      "category": "Text",
+      "text": "This module is an interface between DEP's BARAMIS system and BIS. All ECB construction violations are down loaded nightly from DEP's violation tracking system and updated on BIS.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 38,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 30317,
+        "area_px": 113925,
+        "density": 0.26611,
+        "chars": 178,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        206,
+        620,
+        547,
+        643
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3705,
+        "area_px": 8112,
+        "density": 0.45673,
+        "chars": 17,
+        "chars_per_1k_ink": 4.59
+      }
+    },
+    {
+      "bbox": [
+        245,
+        649,
+        1368,
+        680
+      ],
+      "category": "Text",
+      "text": "Management reporting, structural non-compliance summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10166,
+        "area_px": 35808,
+        "density": 0.2839,
+        "chars": 56,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        204,
+        837,
+        927,
+        924
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Management Report\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10500,
+        "area_px": 63096,
+        "density": 0.16641,
+        "chars": 56,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        202,
+        961,
+        666,
+        984
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4467,
+        "area_px": 10968,
+        "density": 0.40728,
+        "chars": 23,
+        "chars_per_1k_ink": 5.15
+      }
+    },
+    {
+      "bbox": [
+        243,
+        990,
+        1411,
+        1052
+      ],
+      "category": "Text",
+      "text": "Summarizes operating performance by aggregate productivity and production within agency operating divisions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19002,
+        "area_px": 73332,
+        "density": 0.25912,
+        "chars": 108,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1086,
+        543,
+        1109
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3580,
+        "area_px": 8016,
+        "density": 0.44661,
+        "chars": 17,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1115,
+        1385,
+        1240
+      ],
+      "category": "Text",
+      "text": "Miscellaneous statistics, research/planning, management reporting, public safety inspections, building/structure inspections, other complaints, building code inspections/ violations, building applications/certificates/permits.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 38,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39463,
+        "area_px": 143640,
+        "density": 0.27474,
+        "chars": 226,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1397,
+        1506,
+        1487
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Illuminated Sign Permit and Fee Billing System\nYEAR ACTIVATED: 12/84",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14956,
+        "area_px": 117663,
+        "density": 0.12711,
+        "chars": 86,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1523,
+        664,
+        1546
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4444,
+        "area_px": 10920,
+        "density": 0.40696,
+        "chars": 23,
+        "chars_per_1k_ink": 5.18
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1552,
+        1462,
+        1615
+      ],
+      "category": "Text",
+      "text": "This is a batch program that bills and produces illuminated sign permits for all the illuminated signs in the 5 boroughs.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19151,
+        "area_px": 77888,
+        "density": 0.24588,
+        "chars": 121,
+        "chars_per_1k_ink": 6.32
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1650,
+        541,
+        1673
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3456,
+        "area_px": 7968,
+        "density": 0.43373,
+        "chars": 17,
+        "chars_per_1k_ink": 4.92
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1678,
+        1407,
+        1742
+      ],
+      "category": "Text",
+      "text": "Miscellaneous billings, fee collections/accounting, public safety inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": -0.0089,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12921,
+        "area_px": 75725,
+        "density": 0.17063,
+        "chars": 78,
+        "chars_per_1k_ink": 6.04
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 791,
+    "content": {
+      "n_tokens": 215,
+      "mean": -0.0041,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 83,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 128,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 782,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 334,
+      "mean": -0.0513,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 100,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 347,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 379,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 59,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 64,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 148,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 153,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 48,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 53,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 220,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 292,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 791,
+      "mean": -0.0237,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.08,
+    "std": 70.67,
+    "dark_fraction": 0.08756
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 212267,
+    "rule_px": 0,
+    "covered_px": 198603,
+    "covered_fraction": 0.93563,
+    "uncovered_px": 13664,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          219,
+          186,
+          1503,
+          276
+        ],
+        "ink_px": 12893
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "page": 153,
+  "source_image": "page_0153.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        212,
+        1005,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Taxi and Limousine Commission",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6873,
+        "area_px": 21336,
+        "density": 0.32213,
+        "chars": 37,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        206,
+        338,
+        1042,
+        426
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Vehicle On-line Inquiry\nYEAR ACTIVATED: 1984 - Revised 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": -0.01,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 14216,
+        "area_px": 74849,
+        "density": 0.18993,
+        "chars": 77,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        206,
+        465,
+        664,
+        489
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5111,
+        "area_px": 11550,
+        "density": 0.44251,
+        "chars": 23,
+        "chars_per_1k_ink": 4.5
+      }
+    },
+    {
+      "bbox": [
+        245,
+        495,
+        1485,
+        645
+      ],
+      "category": "Text",
+      "text": "This system maintains data on all vehicles licensed by the Taxi and Limousine Commission, yellow medallion cabs, for-hire vehicles, para-transit ambulettes as well as those vehicles stopped while operating without a license or with a expired license.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 53,
+          "mean": -0.0142,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 43992,
+        "area_px": 188146,
+        "density": 0.23382,
+        "chars": 250,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        204,
+        684,
+        542,
+        708
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4062,
+        "area_px": 8500,
+        "density": 0.47788,
+        "chars": 17,
+        "chars_per_1k_ink": 4.19
+      }
+    },
+    {
+      "bbox": [
+        242,
+        714,
+        1495,
+        899
+      ],
+      "category": "Text",
+      "text": "Name and address of owner, TLC license number, telephone number, name and address of secretary if a corporation, insurance policy number, name and address of insurance carrier, license plate number, vehicle identification number, make and model year of vehicle, meter make and serial number if, a medallion cab, expiration date of license, status of license.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 60653,
+        "area_px": 233100,
+        "density": 0.2602,
+        "chars": 358,
+        "chars_per_1k_ink": 5.9
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 375,
+    "content": {
+      "n_tokens": 162,
+      "mean": -0.0085,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 211,
+          "token_id": 83,
+          "logprob": -0.625,
+          "text": "t"
+        },
+        {
+          "index": 140,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 88,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 187,
+          "token_id": 78275,
+          "logprob": -0.125,
+          "text": " Taxi"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 121,
+      "mean": -0.0537,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 289,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 160,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 165,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 52,
+          "token_id": 21,
+          "logprob": -0.25,
+          "text": "6"
+        },
+        {
+          "index": 112,
+          "token_id": 21,
+          "logprob": -0.25,
+          "text": "6"
+        },
+        {
+          "index": 122,
+          "token_id": 19,
+          "logprob": -0.25,
+          "text": "4"
+        },
+        {
+          "index": 149,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        },
+        {
+          "index": 237,
+          "token_id": 19,
+          "logprob": -0.25,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 375,
+      "mean": -0.0223,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.27,
+    "std": 58.64,
+    "dark_fraction": 0.05865
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 148653,
+    "rule_px": 0,
+    "covered_px": 134907,
+    "covered_fraction": 0.90753,
+    "uncovered_px": 13746,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          219,
+          184,
+          1504,
+          275
+        ],
+        "ink_px": 13122
+      },
+      {
+        "bbox": [
+          823,
+          1964,
+          877,
+          1984
+        ],
+        "ink_px": 548
+      }
+    ],
+    "cell_px": 24
+  }
+}

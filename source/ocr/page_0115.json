@@ -1,0 +1,453 @@
+{
+  "page": 115,
+  "source_image": "page_0115.png",
+  "elements": [
+    {
+      "bbox": [
+        215,
+        180,
+        381,
+        213
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2179,
+        "area_px": 5511,
+        "density": 0.39539,
+        "chars": 6,
+        "chars_per_1k_ink": 2.75
+      }
+    },
+    {
+      "bbox": [
+        202,
+        223,
+        1005,
+        628
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>LANDMARKS PRESERVATION COMMISSION</td></tr><tr><td>225 Broadway</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22610,
+        "area_px": 324412,
+        "density": 0.0697,
+        "chars": 151,
+        "chars_per_1k_ink": 6.68
+      }
+    },
+    {
+      "bbox": [
+        1064,
+        225,
+        1601,
+        353
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-553-1100</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4140,
+        "area_px": 56760,
+        "density": 0.07294,
+        "chars": 69,
+        "chars_per_1k_ink": 16.67
+      }
+    },
+    {
+      "bbox": [
+        1064,
+        388,
+        1601,
+        517
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-513-1618</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3909,
+        "area_px": 57200,
+        "density": 0.06834,
+        "chars": 67,
+        "chars_per_1k_ink": 17.14
+      }
+    },
+    {
+      "bbox": [
+        213,
+        671,
+        526,
+        705
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4233,
+        "area_px": 11025,
+        "density": 0.38395,
+        "chars": 14,
+        "chars_per_1k_ink": 3.31
+      }
+    },
+    {
+      "bbox": [
+        198,
+        752,
+        1000,
+        979
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Fred DeLeon</td></tr><tr><td>Records Access Officer</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10150,
+        "area_px": 181146,
+        "density": 0.05603,
+        "chars": 84,
+        "chars_per_1k_ink": 8.28
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        752,
+        1599,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-553-1119</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4373,
+        "area_px": 57276,
+        "density": 0.07635,
+        "chars": 69,
+        "chars_per_1k_ink": 15.78
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1089,
+        625,
+        1123
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5869,
+        "area_px": 14212,
+        "density": 0.41296,
+        "chars": 17,
+        "chars_per_1k_ink": 2.9
+      }
+    },
+    {
+      "bbox": [
+        194,
+        1152,
+        1497,
+        1885
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Landmarks Preservation Commission was established in 1965 to protect the City's architectural and historic resources. The Commission identifies, designates, and regulates alterations to landmarks, buildings in historic districts, scenic landmarks, and designated landmark interiors considered significant for their architectural, historic, cultural, or aesthetic qualities. The Commission surveys potential landmarks and historic districts, evaluates and reviews proposals for landmark designation, and regulates and monitors alterations to designated buildings and scenic landmarks. In addition, the Commission seeks alternate uses or purchasers for threatened landmarks, salvages and recycles architectural elements, and provides technical assistance and distributes funds through its Facade Improvement Program to help eligible property owners preserve their designated buildings.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 148,
+          "mean": -0.0008,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 87480,
+        "area_px": 946080,
+        "density": 0.09247,
+        "chars": 920,
+        "chars_per_1k_ink": 10.52
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 672,
+    "content": {
+      "n_tokens": 356,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 668,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0693,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 383,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 11,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 281,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 510,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 43,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 48,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 140,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 151,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 291,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 319,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 672,
+      "mean": -0.0192,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.96,
+    "std": 62.64,
+    "dark_fraction": 0.06949
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 157252,
+    "rule_px": 11693,
+    "covered_px": 144943,
+    "covered_fraction": 0.99577,
+    "uncovered_px": 616,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

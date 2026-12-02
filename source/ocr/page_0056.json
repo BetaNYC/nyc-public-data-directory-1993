@@ -1,0 +1,515 @@
+{
+  "page": 56,
+  "source_image": "page_0056.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        213,
+        1009,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of the NYC Comptroller",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6251,
+        "area_px": 23560,
+        "density": 0.26532,
+        "chars": 37,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        213,
+        339,
+        1007,
+        489
+      ],
+      "category": "Text",
+      "text": "User Bureau: Law Department\n\nAPPLICATION NAME: Workers' Compensation\n\nYEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 16274,
+        "area_px": 119550,
+        "density": 0.13613,
+        "chars": 85,
+        "chars_per_1k_ink": 5.22
+      }
+    },
+    {
+      "bbox": [
+        211,
+        527,
+        669,
+        587
+      ],
+      "category": "Text",
+      "text": "APPLICATION DESCRIPTION\nRecipient Data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7612,
+        "area_px": 27600,
+        "density": 0.2758,
+        "chars": 39,
+        "chars_per_1k_ink": 5.12
+      }
+    },
+    {
+      "bbox": [
+        211,
+        622,
+        547,
+        645
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.125,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 3738,
+        "area_px": 8112,
+        "density": 0.4608,
+        "chars": 17,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        250,
+        652,
+        1379,
+        712
+      ],
+      "category": "Text",
+      "text": "Employee and provider names, addresses, check amounts and SSNs/EINS.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.025,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 12201,
+        "area_px": 69113,
+        "density": 0.17654,
+        "chars": 68,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        209,
+        808,
+        903,
+        957
+      ],
+      "category": "Text",
+      "text": "User Bureau: Accountancy\n\nAPPLICATION NAME: Security Deposit\n\nYEAR ACTIVATED: 1976",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14919,
+        "area_px": 103853,
+        "density": 0.14365,
+        "chars": 82,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        206,
+        995,
+        664,
+        1019
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4747,
+        "area_px": 11500,
+        "density": 0.41278,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1025,
+        901,
+        1056
+      ],
+      "category": "Text",
+      "text": "Contractors' payments of deposits",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5826,
+        "area_px": 21024,
+        "density": 0.27711,
+        "chars": 33,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        206,
+        1088,
+        543,
+        1112
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3609,
+        "area_px": 8136,
+        "density": 0.44358,
+        "chars": 17,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1119,
+        1351,
+        1150
+      ],
+      "category": "Text",
+      "text": "Names and addresses of depositors plus amount deposited.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9927,
+        "area_px": 35520,
+        "density": 0.27948,
+        "chars": 56,
+        "chars_per_1k_ink": 5.64
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 456,
+    "content": {
+      "n_tokens": 99,
+      "mean": -0.0101,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 176,
+          "token_id": 46499,
+          "logprob": -0.375,
+          "text": "DATABASE"
+        },
+        {
+          "index": 227,
+          "token_id": 9557,
+          "logprob": -0.375,
+          "text": "INS"
+        },
+        {
+          "index": 87,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 91,
+          "token_id": 35698,
+          "logprob": -0.125,
+          "text": " Workers"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 205,
+      "mean": -0.0671,
+      "min": -0.875,
+      "p05": -0.475,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 53,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 235,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 246,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 309,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 332,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 158,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 186,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 456,
+      "mean": -0.0326,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 245.17,
+    "std": 46.85,
+    "dark_fraction": 0.03638
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 98039,
+    "rule_px": 0,
+    "covered_px": 85104,
+    "covered_fraction": 0.86806,
+    "uncovered_px": 12935,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          185,
+          1502,
+          275
+        ],
+        "ink_px": 12324
+      }
+    ],
+    "cell_px": 24
+  }
+}

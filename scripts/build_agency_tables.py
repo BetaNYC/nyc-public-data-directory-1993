@@ -28,7 +28,7 @@ AGENCIES = {
     "DEPARTMENT OF CONSUMER AFFAIRS": ("consumer-affairs", "Department of Consumer Affairs"),
     "OFFICE OF CONTRACTS": ("contracts", "Office of Contracts"),
     "DEPARTMENT OF CORRECTION": ("correction", "Department of Correction"),
-    "DEPARTMENT OF EMPLOYMENT ~": ("employment", "Department of Employment"),
+    "DEPARTMENT OF EMPLOYMENT": ("employment", "Department of Employment"),
     "DEPARTMENT OF ENVIRONMENTAL PROTECTION": ("environmental-protection", "Department of Environmental Protection"),
     "DEPARTMENT OF FINANCE": ("finance", "Department of Finance"),
     "FINANCIAL INFORMATION SERVICES AGENCY": ("fisa", "Financial Information Services Agency"),
@@ -56,7 +56,7 @@ AGENCIES = {
     "DEPARTMENT OF SANITATION": ("sanitation", "Department of Sanitation"),
     "OFFICE OF THE CITY SHERIFF": ("sheriff", "Office of the City Sheriff"),
     "TAXI AND LIMOUSINE COMMISSION": ("tlc", "Taxi and Limousine Commission"),
-    "DEP AR TMENT OF TELECOMMUNICATIONS AND ENERGY": (
+    "DEPARTMENT OF TELECOMMUNICATIONS AND ENERGY": (
         "telecommunications-energy", "Department of Telecommunications and Energy"),
     "DEPARTMENT OF TRANSPORTATION": ("transportation", "Department of Transportation"),
     "DEPARTMENT OF YOUTH SERVICES": ("youth-services", "Department of Youth Services"),

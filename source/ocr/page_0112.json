@@ -1,0 +1,367 @@
+{
+  "page": 112,
+  "source_image": "page_0112.png",
+  "elements": [
+    {
+      "bbox": [
+        244,
+        207,
+        1021,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Juvenile Justice",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1316,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6724,
+        "area_px": 24180,
+        "density": 0.27808,
+        "chars": 38,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        204,
+        333,
+        959,
+        421
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Volunteers Database\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": -0.0391,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 10991,
+        "area_px": 66616,
+        "density": 0.16499,
+        "chars": 58,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        204,
+        460,
+        661,
+        484
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 5055,
+        "area_px": 11450,
+        "density": 0.44148,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        242,
+        489,
+        1417,
+        613
+      ],
+      "category": "Text",
+      "text": "This application provides an address directory for all volunteers to the Department of Juvenile Justice, and keeps track of the number of hours, type of task, and the site of each volunteer's participation.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 39,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 34062,
+        "area_px": 146196,
+        "density": 0.23299,
+        "chars": 206,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        204,
+        648,
+        539,
+        672
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3883,
+        "area_px": 8400,
+        "density": 0.46226,
+        "chars": 17,
+        "chars_per_1k_ink": 4.38
+      }
+    },
+    {
+      "bbox": [
+        242,
+        677,
+        1415,
+        740
+      ],
+      "category": "Text",
+      "text": "Volunteers, address directory, street name and address/Geo-support.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11793,
+        "area_px": 74151,
+        "density": 0.15904,
+        "chars": 67,
+        "chars_per_1k_ink": 5.68
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 294,
+    "content": {
+      "n_tokens": 82,
+      "mean": -0.0091,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 84,
+          "token_id": 87201,
+          "logprob": -0.625,
+          "text": "YEAR"
+        },
+        {
+          "index": 129,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 120,
+      "mean": -0.0708,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 66,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 61,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 217,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 23,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 227,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 51,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 105,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 116,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 154,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 294,
+      "mean": -0.0323,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 246.87,
+    "std": 42.83,
+    "dark_fraction": 0.03027
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 85201,
+    "rule_px": 0,
+    "covered_px": 72508,
+    "covered_fraction": 0.85102,
+    "uncovered_px": 12693,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          217,
+          179,
+          1494,
+          264
+        ],
+        "ink_px": 12122
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "page": 99,
+  "source_image": "page_0099.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        203,
+        831,
+        232
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5184,
+        "area_px": 17460,
+        "density": 0.29691,
+        "chars": 28,
+        "chars_per_1k_ink": 5.4
+      }
+    },
+    {
+      "bbox": [
+        212,
+        327,
+        1489,
+        641
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Diagnostic Immunology Proficiency Testing\n\n**YEAR ACTIVATED:** 1987\n\n**APPLICATION DESCRIPTION**\nResults of proficiency tests submitted to Labs, in the area of diagnostic immunology.\n\n**DATABASE CONTENTS**\nQuality control inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": -0.0083,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 44028,
+        "area_px": 403176,
+        "density": 0.1092,
+        "chars": 256,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        208,
+        766,
+        1446,
+        887
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Patient Information and Billing System/Data Line\n\n**YEAR ACTIVATED:** 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15955,
+        "area_px": 151890,
+        "density": 0.10504,
+        "chars": 96,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        208,
+        925,
+        1465,
+        1077
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nSystem contains records of patients enrolled in Department of Health Clinics, records of individual visits and records of provider services. System is also used for medicaid billing, and maintains records of payments and accounts receivable.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 48,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45952,
+        "area_px": 192128,
+        "density": 0.23917,
+        "chars": 269,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        206,
+        1112,
+        1501,
+        1298
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nAccounts receivable, financial accounting, administrative reports, audits, fee collections/accounting, health records/reports/statistics, management reporting, revenue collection, demographic statistics, economic/financial statistics, medicaid program.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": -0.0115,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 48052,
+        "area_px": 242358,
+        "density": 0.19827,
+        "chars": 274,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        206,
+        1332,
+        1136,
+        1545
+      ],
+      "category": "Text",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**\nPublic Health Law Section 2805-g(3).\n10 New York Codes Rules & Reg. Sec. 751.9(m).\nCivil Practice Law & Rules Sec. 4504(a).\n42 CFR Sec. 431.300 et seq.\nPublic Officers Law Article 6-A.\nSocial Services Law Sec. 369(3)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 97,
+          "mean": -0.0039,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 39874,
+        "area_px": 199368,
+        "density": 0.2,
+        "chars": 249,
+        "chars_per_1k_ink": 6.24
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 497,
+    "content": {
+      "n_tokens": 284,
+      "mean": -0.0051,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 338,
+          "token_id": 10758,
+          "logprob": -0.5,
+          "text": "/re"
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.375,
+          "text": " \"**"
+        },
+        {
+          "index": 407,
+          "token_id": 12676,
+          "logprob": -0.375,
+          "text": "Public"
+        },
+        {
+          "index": 106,
+          "token_id": 9801,
+          "logprob": -0.125,
+          "text": "Results"
+        },
+        {
+          "index": 333,
+          "token_id": 47920,
+          "logprob": -0.0625,
+          "text": "/account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 125,
+      "mean": -0.074,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 283,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 22,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 59,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 200,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 211,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 147,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 153,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 386,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 64,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 497,
+      "mean": -0.0215,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.14,
+    "std": 70.76,
+    "dark_fraction": 0.08877
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 212386,
+    "rule_px": 0,
+    "covered_px": 199045,
+    "covered_fraction": 0.93719,
+    "uncovered_px": 13341,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          176,
+          1510,
+          264
+        ],
+        "ink_px": 12814
+      },
+      {
+        "bbox": [
+          829,
+          1955,
+          863,
+          1975
+        ],
+        "ink_px": 430
+      }
+    ],
+    "cell_px": 24
+  }
+}

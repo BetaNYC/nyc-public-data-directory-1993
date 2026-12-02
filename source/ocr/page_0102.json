@@ -1,0 +1,558 @@
+{
+  "page": 102,
+  "source_image": "page_0102.png",
+  "elements": [
+    {
+      "bbox": [
+        257,
+        208,
+        832,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5254,
+        "area_px": 16849,
+        "density": 0.31183,
+        "chars": 28,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        217,
+        332,
+        1425,
+        639
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Venereal Disease\n\n**YEAR ACTIVATED:** 1950\n\n**APPLICATION DESCRIPTION**\nA file of cases of sexually transmitted diseases, for batch processing.\n\n**DATABASE CONTENTS**\nPreventable diseases.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": -0.0045,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 35234,
+        "area_px": 373926,
+        "density": 0.09423,
+        "chars": 210,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        215,
+        677,
+        766,
+        704
+      ],
+      "category": "Section-header",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": -0.0781,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 6236,
+        "area_px": 15568,
+        "density": 0.40057,
+        "chars": 32,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        254,
+        708,
+        1195,
+        889
+      ],
+      "category": "Text",
+      "text": "Public Health Law Sec. 2805-g(3).\n10 New York Codes Rules and Regs. Sec. 751.9(m).\nCivil Practice Law and Rules Sec. 4504(a).\n10 NYCRR Sec. 2.32.\nHealth Code Sec. 11.07(a)(2).\nPublic Health Law Sec. 2306.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 90,
+          "mean": -0.0014,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 31449,
+        "area_px": 171950,
+        "density": 0.1829,
+        "chars": 204,
+        "chars_per_1k_ink": 6.49
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1019,
+        1400,
+        1105
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Prevention of Perinatal Aids Transmission\n\n**YEAR ACTIVATED:** 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.1607,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14476,
+        "area_px": 104487,
+        "density": 0.13854,
+        "chars": 89,
+        "chars_per_1k_ink": 6.15
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1144,
+        666,
+        1167
+      ],
+      "category": "Section-header",
+      "text": "**APPLICATION DESCRIPTION**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4744,
+        "area_px": 11088,
+        "density": 0.42785,
+        "chars": 27,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        249,
+        1174,
+        1352,
+        1200
+      ],
+      "category": "Text",
+      "text": "Tracks medical treatment of infants born with HIV virus.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9180,
+        "area_px": 30051,
+        "density": 0.30548,
+        "chars": 56,
+        "chars_per_1k_ink": 6.1
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1238,
+        546,
+        1261
+      ],
+      "category": "Section-header",
+      "text": "**DATABASE CONTENTS**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3675,
+        "area_px": 8184,
+        "density": 0.44905,
+        "chars": 21,
+        "chars_per_1k_ink": 5.71
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1268,
+        1417,
+        1330
+      ],
+      "category": "Text",
+      "text": "Miscellaneous statistics, demographic statistics, research/ planning, grants/specific funded programs.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0221,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 17781,
+        "area_px": 74340,
+        "density": 0.23918,
+        "chars": 102,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1364,
+        761,
+        1392
+      ],
+      "category": "Section-header",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6379,
+        "area_px": 16182,
+        "density": 0.3942,
+        "chars": 32,
+        "chars_per_1k_ink": 5.02
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1395,
+        1192,
+        1607
+      ],
+      "category": "Text",
+      "text": "Public Health Law Sec. 2805-g(3).\n10 New York Codes Rules and Regs. Sec. 751.9(m).\nCivil Practice Law and Rules Sec. 4504(a).\nPublic Health Code Sec. 206(1)(j).\n10 NYCRR Sec. 24-1.2.\nPublic Health Law Article Sec. 27-F (a).\n10 NYCRR Part 63.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 104,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37001,
+        "area_px": 202248,
+        "density": 0.18295,
+        "chars": 241,
+        "chars_per_1k_ink": 6.51
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 727,
+    "content": {
+      "n_tokens": 332,
+      "mean": -0.0041,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 164,
+          "token_id": 67961,
+          "logprob": -0.625,
+          "text": " \"**"
+        },
+        {
+          "index": 531,
+          "token_id": 14,
+          "logprob": -0.375,
+          "text": "/"
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 282,
+          "token_id": 2376,
+          "logprob": -0.125,
+          "text": ")("
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 234,
+      "mean": -0.0678,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 56,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 145,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 303,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 320,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 371,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 421,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 463,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 469,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 564,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 727,
+      "mean": -0.0239,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.5,
+    "std": 66.07,
+    "dark_fraction": 0.07581
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 184626,
+    "rule_px": 0,
+    "covered_px": 171409,
+    "covered_fraction": 0.92841,
+    "uncovered_px": 13217,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          181,
+          1510,
+          269
+        ],
+        "ink_px": 12671
+      },
+      {
+        "bbox": [
+          830,
+          1957,
+          866,
+          1977
+        ],
+        "ink_px": 426
+      }
+    ],
+    "cell_px": 24
+  }
+}

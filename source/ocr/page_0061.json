@@ -1,0 +1,465 @@
+{
+  "page": 61,
+  "source_image": "page_0061.png",
+  "elements": [
+    {
+      "bbox": [
+        220,
+        177,
+        383,
+        209
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2080,
+        "area_px": 5445,
+        "density": 0.382,
+        "chars": 6,
+        "chars_per_1k_ink": 2.88
+      }
+    },
+    {
+      "bbox": [
+        207,
+        220,
+        1005,
+        623
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF CORRECTION</td></tr><tr><td>60 Hudson Street, 6th Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20762,
+        "area_px": 324415,
+        "density": 0.064,
+        "chars": 157,
+        "chars_per_1k_ink": 7.56
+      }
+    },
+    {
+      "bbox": [
+        1064,
+        220,
+        1600,
+        347
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-266-1000</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4075,
+        "area_px": 56576,
+        "density": 0.07203,
+        "chars": 69,
+        "chars_per_1k_ink": 16.93
+      }
+    },
+    {
+      "bbox": [
+        1064,
+        382,
+        1600,
+        511
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0167,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 2082,
+        "area_px": 57460,
+        "density": 0.03623,
+        "chars": 37,
+        "chars_per_1k_ink": 17.77
+      }
+    },
+    {
+      "bbox": [
+        218,
+        665,
+        528,
+        698
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4053,
+        "area_px": 10676,
+        "density": 0.37964,
+        "chars": 14,
+        "chars_per_1k_ink": 3.45
+      }
+    },
+    {
+      "bbox": [
+        203,
+        744,
+        1000,
+        972
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Michael Calabrese</td></tr><tr><td>Manager of Records</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10086,
+        "area_px": 183658,
+        "density": 0.05492,
+        "chars": 86,
+        "chars_per_1k_ink": 8.53
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        744,
+        1598,
+        873
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-389-5236, or 6078 and 6122</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": -0.0051,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 5187,
+        "area_px": 57980,
+        "density": 0.08946,
+        "chars": 87,
+        "chars_per_1k_ink": 16.77
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1082,
+        627,
+        1115
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5763,
+        "area_px": 13761,
+        "density": 0.41879,
+        "chars": 17,
+        "chars_per_1k_ink": 2.95
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1143,
+        1495,
+        1875
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Correction provides custody for four categories of inmates: those in detention who are awaiting trial or sentence, those sentenced to one year or less, State prisoners with court appearances in New York City, and alleged parole violators being held while revocation proceedings are conducted. The Department maintains 19 jails and court detention facilities in five boroughs; the Department also contracts with the State to operate two upstate facilities. In addition to housing inmates, the Department transports them to court, to work locations, and to medical services. The Department also provides counseling services, education and training programs, daily recreation, and access to law libraries. The Department houses hospitalized inmates on three secure and three semi-secure wards managed by the Health and Hospitals Corporation, and operates a mental health center and five jail infirmaries on Rikers Island.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 178,
+          "mean": -0.0007,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 88723,
+        "area_px": 951031,
+        "density": 0.09329,
+        "chars": 969,
+        "chars_per_1k_ink": 10.92
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 698,
+    "content": {
+      "n_tokens": 382,
+      "mean": -0.0016,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 253,
+          "token_id": 1472,
+          "logprob": -0.25,
+          "text": "></"
+        },
+        {
+          "index": 428,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 694,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0598,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 301,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 47,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 143,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 263,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 7,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.375,
+          "text": "Caption"
+        },
+        {
+          "index": 43,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 54,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 152,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 159,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 698,
+      "mean": -0.0167,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.34,
+    "std": 61.85,
+    "dark_fraction": 0.06675
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 152706,
+    "rule_px": 9143,
+    "covered_px": 142811,
+    "covered_fraction": 0.99476,
+    "uncovered_px": 752,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

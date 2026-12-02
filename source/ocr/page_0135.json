@@ -1,0 +1,728 @@
+{
+  "page": 135,
+  "source_image": "page_0135.png",
+  "elements": [
+    {
+      "bbox": [
+        240,
+        203,
+        878,
+        232
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Personnel",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1389,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5455,
+        "area_px": 19230,
+        "density": 0.28367,
+        "chars": 31,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        200,
+        298,
+        1458,
+        386
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Application Production and Processing System\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0132,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 15017,
+        "area_px": 110616,
+        "density": 0.13576,
+        "chars": 83,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        199,
+        424,
+        658,
+        448
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 4716,
+        "area_px": 11375,
+        "density": 0.41459,
+        "chars": 23,
+        "chars_per_1k_ink": 4.88
+      }
+    },
+    {
+      "bbox": [
+        238,
+        455,
+        1481,
+        579
+      ],
+      "category": "Text",
+      "text": "This application allows the Department of Personnel to process applicants for Civil Service examinations. Civil Service examination test scores and eligible lists are processed and maintained in this system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 35255,
+        "area_px": 154628,
+        "density": 0.228,
+        "chars": 207,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        198,
+        613,
+        536,
+        637
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3729,
+        "area_px": 8325,
+        "density": 0.44793,
+        "chars": 17,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        238,
+        644,
+        1336,
+        736
+      ],
+      "category": "Text",
+      "text": "Correspondences, personnel examination, administrative examination, fee collections/accounting, skilled trades licensing, and demographic statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0054,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 25898,
+        "area_px": 102486,
+        "density": 0.2527,
+        "chars": 149,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        195,
+        831,
+        1454,
+        949
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Certification Evaluation, Reporting/Tracking System\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15941,
+        "area_px": 147854,
+        "density": 0.10782,
+        "chars": 90,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        193,
+        988,
+        654,
+        1011
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4558,
+        "area_px": 10824,
+        "density": 0.4211,
+        "chars": 23,
+        "chars_per_1k_ink": 5.05
+      }
+    },
+    {
+      "bbox": [
+        234,
+        1017,
+        1494,
+        1142
+      ],
+      "category": "Text",
+      "text": "This application allows the Department of Personnel to maintain eligible lists and to certify eligibles to obtain job vacancies in Civil Service tenured positions in various New York City departments.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 32472,
+        "area_px": 158000,
+        "density": 0.20552,
+        "chars": 200,
+        "chars_per_1k_ink": 6.16
+      }
+    },
+    {
+      "bbox": [
+        193,
+        1177,
+        533,
+        1200
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3600,
+        "area_px": 7920,
+        "density": 0.45455,
+        "chars": 17,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        232,
+        1207,
+        1432,
+        1268
+      ],
+      "category": "Text",
+      "text": "Employee processing, employee certifications, city employee/personnel, audits, administrative reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.006,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": -0.0078,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 17741,
+        "area_px": 74648,
+        "density": 0.23766,
+        "chars": 102,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        190,
+        1363,
+        1352,
+        1451
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Managerial Analysis and Tracking System\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14080,
+        "area_px": 102439,
+        "density": 0.13745,
+        "chars": 78,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        190,
+        1491,
+        651,
+        1514
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4565,
+        "area_px": 10752,
+        "density": 0.42457,
+        "chars": 23,
+        "chars_per_1k_ink": 5.04
+      }
+    },
+    {
+      "bbox": [
+        230,
+        1520,
+        1492,
+        1677
+      ],
+      "category": "Text",
+      "text": "This application enables the Department of Personnel to perform analysis of the managerial titles throughout New York City government. Managerial allocations are tracked and analysis performed to determine the appropriateness of the title and type of managerial position.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.006,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45275,
+        "area_px": 198762,
+        "density": 0.22778,
+        "chars": 271,
+        "chars_per_1k_ink": 5.99
+      }
+    },
+    {
+      "bbox": [
+        190,
+        1711,
+        530,
+        1735
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3540,
+        "area_px": 8175,
+        "density": 0.43303,
+        "chars": 17,
+        "chars_per_1k_ink": 4.8
+      }
+    },
+    {
+      "bbox": [
+        230,
+        1742,
+        1332,
+        1834
+      ],
+      "category": "Text",
+      "text": "Demographic statistics, personnel records, management reporting, employee transactions, correspondences, city employee/personnel, administrative reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25887,
+        "area_px": 102858,
+        "density": 0.25168,
+        "chars": 153,
+        "chars_per_1k_ink": 5.91
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 830,
+    "content": {
+      "n_tokens": 251,
+      "mean": -0.004,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 130,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 85,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 283,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        },
+        {
+          "index": 543,
+          "token_id": 56461,
+          "logprob": -0.125,
+          "text": "/person"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 337,
+      "mean": -0.0516,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 407,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 6,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 102,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 139,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 367,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 413,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 100,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 112,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 312,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 830,
+      "mean": -0.0233,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.69,
+    "std": 79.41,
+    "dark_fraction": 0.11605
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 270453,
+    "rule_px": 0,
+    "covered_px": 257729,
+    "covered_fraction": 0.95295,
+    "uncovered_px": 12724,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          212,
+          174,
+          1497,
+          264
+        ],
+        "ink_px": 12007
+      },
+      {
+        "bbox": [
+          816,
+          1955,
+          870,
+          1976
+        ],
+        "ink_px": 534
+      }
+    ],
+    "cell_px": 24
+  }
+}

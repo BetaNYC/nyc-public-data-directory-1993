@@ -1,0 +1,509 @@
+{
+  "page": 42,
+  "source_image": "page_0042.png",
+  "elements": [
+    {
+      "bbox": [
+        274,
+        218,
+        988,
+        248
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6036,
+        "area_px": 22134,
+        "density": 0.2727,
+        "chars": 35,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        234,
+        344,
+        586,
+        367
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.05,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 3670,
+        "area_px": 8448,
+        "density": 0.43442,
+        "chars": 22,
+        "chars_per_1k_ink": 5.99
+      }
+    },
+    {
+      "bbox": [
+        271,
+        373,
+        1530,
+        620
+      ],
+      "category": "Text",
+      "text": "Application number; applicant; description of what application is for; type of application; location; address; community district(s); project name; fees collected; zoning map number; zoning resolution sections; related ULURP applications and CEQR information; and key dates and actions such as date received, date certified, and votes by community boards, borough presidents, City Planning Commission, and the City Council. The data resides in a mainframe database system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 89,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 79760,
+        "area_px": 312495,
+        "density": 0.25524,
+        "chars": 472,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        229,
+        717,
+        748,
+        802
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: MISLAND\nYEAR ACTIVATED: 1979",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": -0.0078,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 8644,
+        "area_px": 44634,
+        "density": 0.19366,
+        "chars": 46,
+        "chars_per_1k_ink": 5.32
+      }
+    },
+    {
+      "bbox": [
+        228,
+        840,
+        689,
+        863
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4625,
+        "area_px": 11064,
+        "density": 0.41802,
+        "chars": 27,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        266,
+        870,
+        1487,
+        1052
+      ],
+      "category": "Text",
+      "text": "MISLAND is a report generation system used to obtain recent and historical land use, housing and population data about the City's neighborhoods. Users may choose from over thirty standard report formats. Most of the data originates from other city agencies and is processed by City Planning for the MISLAND system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 58,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 51840,
+        "area_px": 224480,
+        "density": 0.23093,
+        "chars": 314,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        226,
+        1087,
+        565,
+        1109
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3604,
+        "area_px": 7820,
+        "density": 0.46087,
+        "chars": 21,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        264,
+        1116,
+        1502,
+        1427
+      ],
+      "category": "Text",
+      "text": "Vacant structures; residential structures' vacancy rates; land use; property transactions; real estate tax arrearage; city owned and leased property including property name and address, use, and responsible agency; residential construction, conversions and demolitions; land use acreage; building floor area; housing unit changes; assessed values; property market values; property address and location; property owner's name; building and lot dimensions; property sales aggregations; and selected 1970, 1980 and 1990 Census information including housing, demographic, social and economic characteristics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 119,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 101740,
+        "area_px": 387181,
+        "density": 0.26277,
+        "chars": 604,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        222,
+        1461,
+        542,
+        1483
+      ],
+      "category": "Section-header",
+      "text": "### METHOD OF ACCESS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3057,
+        "area_px": 7383,
+        "density": 0.41406,
+        "chars": 20,
+        "chars_per_1k_ink": 6.54
+      }
+    },
+    {
+      "bbox": [
+        261,
+        1491,
+        1512,
+        1771
+      ],
+      "category": "Text",
+      "text": "Customized report(s) will be produced. Users must request the report name and list their geography either by Community District(s), census tract(s), or tax block(s) depending upon the report requested. Users may request a special report title and selection criteria such as year(s) of data, building classes, and summary criteria depending upon the requested report's available options. The charge per report is $25 for the first 100 pages and $10 for each additional 100 pages. MISLAND User's Manuals are available by calling (212) 720-3587.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 126,
+          "mean": -0.001,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 87175,
+        "area_px": 352500,
+        "density": 0.2473,
+        "chars": 542,
+        "chars_per_1k_ink": 6.22
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 791,
+    "content": {
+      "n_tokens": 431,
+      "mean": -0.0012,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 14374,
+          "logprob": -0.25,
+          "text": "###"
+        },
+        {
+          "index": 246,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 764,
+          "token_id": 13,
+          "logprob": -0.125,
+          "text": "."
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 208,
+      "mean": -0.0595,
+      "min": -0.875,
+      "p05": -0.4562,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 442,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 89,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 651,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 223,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 273,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 318,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 609,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 645,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 791,
+      "mean": -0.0164,
+      "min": -0.875,
+      "p05": -0.0625,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 213.06,
+    "std": 89.52,
+    "dark_fraction": 0.15563
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 363149,
+    "rule_px": 0,
+    "covered_px": 350151,
+    "covered_fraction": 0.96421,
+    "uncovered_px": 12998,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          244,
+          192,
+          1522,
+          281
+        ],
+        "ink_px": 12400
+      }
+    ],
+    "cell_px": 24
+  }
+}

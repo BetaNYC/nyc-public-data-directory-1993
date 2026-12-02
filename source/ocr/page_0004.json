@@ -1,0 +1,317 @@
+{
+  "page": 4,
+  "source_image": "page_0004.png",
+  "elements": [
+    {
+      "bbox": [
+        746,
+        182,
+        983,
+        206
+      ],
+      "category": "Title",
+      "text": "# INTRODUCTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.2083,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 2378,
+        "area_px": 5950,
+        "density": 0.39966,
+        "chars": 14,
+        "chars_per_1k_ink": 5.89
+      }
+    },
+    {
+      "bbox": [
+        211,
+        313,
+        1514,
+        609
+      ],
+      "category": "Text",
+      "text": "Section 1062 of the New York City Charter requires the New York City Commission on Public Information and Communication to publish a \"Public Data Directory\" describing the computerized databases maintained by City agencies. This is the first \"Public Data Directory\" published pursuant to that requirement.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 40155,
+        "area_px": 385506,
+        "density": 0.10416,
+        "chars": 305,
+        "chars_per_1k_ink": 7.6
+      }
+    },
+    {
+      "bbox": [
+        206,
+        712,
+        1510,
+        1273
+      ],
+      "category": "Text",
+      "text": "Publication of this first edition represents an important step towards fulfilling the goal of improving public access to information about the wide variety of computerized data maintained by the city. Information maintained by City agencies is increasingly being stored in computers. Until now, however, there has been no source of information available to researchers, community groups, businesses, and other members of the public regarding the types of electronic data kept by City agencies, much of which is required by law to be accessible to the public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 96,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 74011,
+        "area_px": 728914,
+        "density": 0.10154,
+        "chars": 558,
+        "chars_per_1k_ink": 7.54
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1375,
+        1505,
+        1874
+      ],
+      "category": "Text",
+      "text": "The New York City Commission on Public Information and Communication is a new City agency, established by the 1989 amendments to the New York City Charter. The Commission is chaired by the President of the City Council, and includes public members as well as representatives of the Mayor, the City Council and a number of City agencies. In addition to publication of the Public Data Directory, the Commission's responsibilities include education and outreach to assist the public in obtaining access to City",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 93,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 66606,
+        "area_px": 646000,
+        "density": 0.10311,
+        "chars": 507,
+        "chars_per_1k_ink": 7.61
+      }
+    },
+    {
+      "bbox": [
+        825,
+        1942,
+        882,
+        1968
+      ],
+      "category": "Page-footer",
+      "text": "iii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 357,
+        "area_px": 1566,
+        "density": 0.22797,
+        "chars": 3,
+        "chars_per_1k_ink": 8.4
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 430,
+    "content": {
+      "n_tokens": 249,
+      "mean": -0.0025,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 33,
+          "token_id": 5869,
+          "logprob": -0.625,
+          "text": " \"#"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 104,
+      "mean": -0.0673,
+      "min": -0.625,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 48,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 43,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 134,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 139,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 284,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 407,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 54,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.25,
+          "text": "2"
+        },
+        {
+          "index": 28,
+          "token_id": 3851,
+          "logprob": -0.25,
+          "text": "Title"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 430,
+      "mean": -0.0177,
+      "min": -0.625,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.19,
+    "std": 68.15,
+    "dark_fraction": 0.08189
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 184430,
+    "rule_px": 651,
+    "covered_px": 183507,
+    "covered_fraction": 0.99852,
+    "uncovered_px": 272,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

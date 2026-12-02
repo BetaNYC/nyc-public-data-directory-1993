@@ -1,0 +1,342 @@
+{
+  "page": 125,
+  "source_image": "page_0125.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        207,
+        1055,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of Management and Budget",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7341,
+        "area_px": 25728,
+        "density": 0.28533,
+        "chars": 39,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        206,
+        363,
+        1135,
+        451
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: QUARTERLY ALLOCATION SYSTEM\n\nYEAR ACTIVATED: 1977",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.0341,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 13646,
+        "area_px": 81969,
+        "density": 0.16648,
+        "chars": 67,
+        "chars_per_1k_ink": 4.91
+      }
+    },
+    {
+      "bbox": [
+        206,
+        488,
+        1113,
+        513
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION and DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": -0.0208,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 9877,
+        "area_px": 23374,
+        "density": 0.42256,
+        "chars": 45,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        243,
+        518,
+        1453,
+        892
+      ],
+      "category": "Text",
+      "text": "In accordance with Section 106(b) of the City Charter, the Mayor shall establish Quarterly Spending Allotments and aggregate position and salary limits for each unit of appropriation within an agency. The Quarterly Allocation System (QAS) is used to plan and monitor monthly spending by agency. Expenditure plans are maintained by Personal Service (e.g. salaries, overtime, etc.) and Other Than Personal Services (e.g. equipment, rent, etc.). Agencies are required to remain within their spending plan by unit of appropriation and funding source. The QAS supports various fiscal monitoring exercises which include cashflow, variance reporting and surplus/needs exercises.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 130,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 121162,
+        "area_px": 451125,
+        "density": 0.26858,
+        "chars": 671,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        240,
+        924,
+        1508,
+        1292
+      ],
+      "category": "Text",
+      "text": "Expenditure forecasts for the City's cashflow are prepared each month. Variance reports on dollars and employee headcount are issued monthly to the agencies with a comparison between their actuals and plan. Any overspending/underspending that has occurred must be explained by the agency. This system provides early warnings on overspending and enables an agency to take corrective action. The surplus/needs analysis projects variances for the remainder of the current fiscal year for each agency, and surpluses and needs are balanced out across agencies to ensure that on an aggregate basis the City is within budget. The QAS data supports development of the Four Year Financial Plan.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 130,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 123148,
+        "area_px": 464048,
+        "density": 0.26538,
+        "chars": 685,
+        "chars_per_1k_ink": 5.56
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 476,
+    "content": {
+      "n_tokens": 296,
+      "mean": -0.003,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 90,
+          "token_id": 1699,
+          "logprob": -0.75,
+          "text": "\\n"
+        },
+        {
+          "index": 137,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 103,
+      "mean": -0.0898,
+      "min": -0.75,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 56,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 113,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 119,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 314,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 51,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 124,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 150,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 161,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 476,
+      "mean": -0.0221,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.08,
+    "std": 80.47,
+    "dark_fraction": 0.12174
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 288805,
+    "rule_px": 0,
+    "covered_px": 275174,
+    "covered_fraction": 0.9528,
+    "uncovered_px": 13631,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          218,
+          179,
+          1503,
+          272
+        ],
+        "ink_px": 12900
+      },
+      {
+        "bbox": [
+          820,
+          1959,
+          875,
+          1980
+        ],
+        "ink_px": 599
+      }
+    ],
+    "cell_px": 24
+  }
+}

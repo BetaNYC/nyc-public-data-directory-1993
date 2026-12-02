@@ -1,0 +1,472 @@
+{
+  "page": 118,
+  "source_image": "page_0118.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        212,
+        719,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Law Department",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4106,
+        "area_px": 13770,
+        "density": 0.29818,
+        "chars": 22,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        217,
+        336,
+        741,
+        424
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Citylaw\nYEAR ACTIVATED: 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8681,
+        "area_px": 46458,
+        "density": 0.18686,
+        "chars": 46,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        215,
+        463,
+        679,
+        486
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4740,
+        "area_px": 11088,
+        "density": 0.42749,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        258,
+        493,
+        969,
+        522
+      ],
+      "category": "Text",
+      "text": "Legal research and retrieval system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6340,
+        "area_px": 21210,
+        "density": 0.29892,
+        "chars": 36,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        215,
+        556,
+        556,
+        579
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3869,
+        "area_px": 8160,
+        "density": 0.47414,
+        "chars": 17,
+        "chars_per_1k_ink": 4.39
+      }
+    },
+    {
+      "bbox": [
+        255,
+        586,
+        1499,
+        771
+      ],
+      "category": "Text",
+      "text": "Contains the full text of Mayoral Directives and Executive Orders, formal opinions of the Corporation Counsel, the Opinions of the New York City Conflicts of Interest Board, and other Law Department material having precedential value. The contents of Citylaw are generally available in hard copy form through law libraries.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54631,
+        "area_px": 230082,
+        "density": 0.23744,
+        "chars": 323,
+        "chars_per_1k_ink": 5.91
+      }
+    },
+    {
+      "bbox": [
+        212,
+        866,
+        1516,
+        953
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: City of New York, Workers' Compensation System\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15363,
+        "area_px": 114136,
+        "density": 0.1346,
+        "chars": 85,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        211,
+        991,
+        675,
+        1014
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4768,
+        "area_px": 11088,
+        "density": 0.43001,
+        "chars": 23,
+        "chars_per_1k_ink": 4.82
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1021,
+        1497,
+        1143
+      ],
+      "category": "Text",
+      "text": "Workers' compensation claims data, including claimant data, injury information, medical findings, payment transactions, worker's compensation providers, and various coding tables for locations, agencies, injuries, occupations, and payment rates.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 42252,
+        "area_px": 151158,
+        "density": 0.27952,
+        "chars": 245,
+        "chars_per_1k_ink": 5.8
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 477,
+    "content": {
+      "n_tokens": 159,
+      "mean": -0.0008,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 125,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 181,
+      "mean": -0.067,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 228,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 323,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 62,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 188,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 365,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        },
+        {
+          "index": 97,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 134,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 184,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 409,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 477,
+      "mean": -0.0265,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.14,
+    "std": 60.45,
+    "dark_fraction": 0.06413
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 157735,
+    "rule_px": 0,
+    "covered_px": 144750,
+    "covered_fraction": 0.91768,
+    "uncovered_px": 12985,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          228,
+          184,
+          1507,
+          274
+        ],
+        "ink_px": 11976
+      },
+      {
+        "bbox": [
+          831,
+          1961,
+          885,
+          1981
+        ],
+        "ink_px": 506
+      }
+    ],
+    "cell_px": 24
+  }
+}

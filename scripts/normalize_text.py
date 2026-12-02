@@ -1,36 +1,25 @@
 #!/usr/bin/env python3
-"""Produce spell-normalized ("clean") editions of the 1993 Public Data Directory data.
+"""Produce the "clean" edition of the 1993 Public Data Directory data.
 
-Reads:  data/public-data-directory-1993.json  (verbatim OCR values)
+Reads:  data/public-data-directory-1993.json  (the scan as dots.ocr read it)
+        data/corrections.csv                  (fixes a person checked against the scan)
 Writes: data/public-data-directory-1993-clean.json
         data/public-data-directory-1993-applications-clean.csv
 
-Strategy: deterministic, dictionary-checked repair of the scan's known OCR
-substitutions. A token is only altered when (a) it is not already a known
-word and (b) applying one or more of the substitutions below yields a word
-found in the system dictionary (plus a small domain wordlist). Tokens that
-cannot be confidently repaired are left verbatim. No language model, no
-guessing beyond the substitution table.
-
-Known 1993-typescript OCR substitutions:
-    q -> g   (aqency -> agency)      z -> i   (applzcatzon -> application)
-    x -> i   (actxvated -> activated) k -> m  (kanaqement -> management)
-    h -> m   (hanagement -> management) 9 -> o (acc9unts -> accounts)
-    0 -> o   1 -> l   ~ -> b (contri~utes -> contributes)
+The clean edition is the reading plus the reviewed corrections, nothing else.
+The substitution rules that repaired the PDF's old text layer (q->g, z->i, ...)
+were retired when the scan was re-read: on clean text they turned real words
+into wrong ones ("has" -> "mas"). DICT, TOKEN and known() stay for
+scripts/check_ocr_words.py.
 """
 import csv
 import json
-import itertools
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "data"
-
-SUBS = {"q": ("g",), "z": ("i",), "x": ("i",), "k": ("m",), "h": ("m", "b"),
-        "9": ("o",), "0": ("o",), "1": ("l", "i"),
-        "~": ("b", "r", "m", "s", "t", "a", "e", "n", "d", "g")}
 
 DOMAIN_WORDS = {
     "citywide", "online", "database", "databases", "printout", "printouts",
@@ -60,20 +49,13 @@ def load_dictionary():
 DICT = load_dictionary()
 TOKEN = re.compile(r"[A-Za-z0-9~']+")
 
-# Hand-verified fixes for tokens the substitution table cannot reach
-# (glued words, dropped letters). Checked against the scan's context.
-EXPLICIT_FIXES = {
-    "aanaqers": "managers",
-    "byaqency": "by agency",
-    "dat~ase": "database",
-    "demoqraphi~": "demographic",
-    "planninqlicenses": "planning licenses",
-    "prevent~le": "preventable",
-    "p~lic": "public",
-    "qeoqraphyonly": "geography only",
-    "~istory": "history",
-    "~y": "by",
-}
+FIXES = {}
+
+# Reviewed fixes: one row per scan word a person checked against the scan page
+# (data/corrections.csv; review list: scripts/check_ocr_words.py).
+with (DATA / "corrections.csv").open(newline="") as _f:
+    for _row in csv.DictReader(_f):
+        FIXES[_row["scan_text"].strip().lower()] = _row["fix"].strip()
 
 
 def known(word):
@@ -97,60 +79,16 @@ def known(word):
     return False
 
 
-def repair(word):
-    """Try substitutions at every combination of suspicious positions."""
-    positions = [i for i, ch in enumerate(word) if ch.lower() in SUBS]
-    if not positions or len(positions) > 6:
-        return None
-    attempts = 0
-    for r in range(1, len(positions) + 1):
-        for combo in itertools.combinations(positions, r):
-            choice_sets = [SUBS[word[i].lower()] for i in combo]
-            for reps in itertools.product(*choice_sets):
-                attempts += 1
-                if attempts > 5000:
-                    return None
-                chars = list(word)
-                for i, rep in zip(combo, reps):
-                    chars[i] = rep.upper() if chars[i].isupper() else rep
-                cand = "".join(chars)
-                if known(cand):
-                    return cand
-    return None
-
-
-def fix_case(word):
-    """pUblic -> public / Public; leave acronyms and normal words alone."""
-    if word.isupper() or word.islower() or word.istitle():
-        return word
-    if word.lower() in DICT:
-        return word.capitalize() if word[0].isupper() else word.lower()
-    return word
-
-
-STATS = {"checked": 0, "repaired": 0, "recased": 0}
+STATS = {"repaired": 0}
 
 
 def normalize_token(m):
     word = m.group(0)
-    if word.lower() in EXPLICIT_FIXES:
-        STATS["repaired"] += 1
-        fix = EXPLICIT_FIXES[word.lower()]
-        return fix.capitalize() if word[0].isupper() else fix
-    if any(ch.isalpha() for ch in word):
-        STATS["checked"] += 1
-        if word.isupper() and "~" not in word and not any(ch.isdigit() for ch in word):
-            return word  # likely acronym; leave alone
-        if not known(word):
-            fixed = repair(word)
-            if fixed is not None:
-                STATS["repaired"] += 1
-                return fixed
-        recased = fix_case(word)
-        if recased != word:
-            STATS["recased"] += 1
-        return recased
-    return word
+    fix = FIXES.get(word.lower())
+    if fix is None:
+        return word
+    STATS["repaired"] += 1
+    return fix.capitalize() if word[0].isupper() else fix
 
 
 def normalize_str(s):
@@ -171,28 +109,26 @@ def main():
     doc = json.loads((DATA / "public-data-directory-1993.json").read_text())
     clean = walk(doc)
     clean["extraction_note"] = (
-        "Machine-normalized edition: known OCR substitutions (q>g, z/x>i, k/h>m, "
-        "digit>letter, ~>b) were repaired only where the result is a dictionary "
-        "word; everything else is verbatim from the scan. For the untouched OCR "
-        "text, use public-data-directory-1993.json. Verify citations against the "
-        "PDF page in pdf_page.")
+        "Clean edition: the dots.ocr reading of the scan plus fixes a person checked "
+        "against the scan (data/corrections.csv). For the reading alone, use "
+        "public-data-directory-1993.json. Verify citations against the PDF page in "
+        "pdf_page.")
     out = DATA / "public-data-directory-1993-clean.json"
     out.write_text(json.dumps(clean, indent=2, ensure_ascii=False))
 
     csv_path = DATA / "public-data-directory-1993-applications-clean.csv"
     with csv_path.open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["agency", "user_bureau", "application_name", "year_activated",
+        w.writerow(["record_id", "agency", "user_bureau", "application_name", "year_activated",
                     "application_description", "database_contents", "status",
                     "confidentiality", "method_of_access", "pdf_page"])
         for a in clean["agencies"]:
             for r in a["applications"]:
-                w.writerow([a["agency_name"], r["user_bureau"], r["application_name"],
+                w.writerow([r["record_id"], a["agency_name"], r["user_bureau"], r["application_name"],
                             r["year_activated"], r["application_description"],
                             r["database_contents"], r["status"], r["confidentiality"],
                             r["method_of_access"], r["pdf_page"]])
-    print(f"tokens checked: {STATS['checked']}, repaired: {STATS['repaired']}, "
-          f"recased: {STATS['recased']}")
+    print(f"reviewed corrections applied: {STATS['repaired']}")
     print("wrote", out.name, "and", csv_path.name)
 
 

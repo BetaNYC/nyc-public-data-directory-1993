@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Public Data Directory 1993</title>
-<meta name="description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 269 databases, read straight from this repository's data files.">
+<meta name="description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 273 databases, read straight from this repository's data files.">
 <meta name="author" content="BetaNYC">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Public Data Directory 1993">
-<meta property="og:description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 269 databases.">
+<meta property="og:description" content="Search NYC's first Public Data Directory (COPIC, April 1993): 37 agencies and 273 databases.">
 <meta property="og:url" content="https://betanyc.github.io/nyc-public-data-directory-1993/">
 <meta property="og:image" content="https://betanyc.github.io/nyc-public-data-directory-1993/site/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Public Data Directory 1993 search site, styled like an early-1990s desktop.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site/win31.css?v=7">
+<link rel="stylesheet" href="site/win31.css?v=8">
 </head>
 <body>
 <div class="skip" aria-label="Skip links">
@@ -88,8 +88,8 @@
         </fieldset>
         <fieldset class="row group-box">
           <legend>Text Edition</legend>
-          <label><input type="radio" name="ed" value="clean" checked> <span>Clean (OCR repaired)</span></label>
-          <label><input type="radio" name="ed" value="verbatim"> <span>Verbatim (as scanned)</span></label>
+          <label><input type="radio" name="ed" value="clean" checked> <span>Clean (reviewed fixes)</span></label>
+          <label><input type="radio" name="ed" value="verbatim"> <span>As read from the scan</span></label>
         </fieldset>
         <div class="btns">
           <button type="submit" class="btn default">Find</button>
@@ -118,7 +118,7 @@
     </div>
   </section>
 
-  <!-- Full text (Notepad-style grep over the OCR text) -->
+  <!-- Full text (Notepad-style grep over source/ocr-text.txt) -->
   <section class="win" id="w-text" data-title="Full Text" style="left:600px;top:420px;width:620px;">
     <header class="titlebar"><button class="sysmenu" aria-hidden="true" tabindex="-1"></button><h2 class="title">Full Text - EXTRACTED.TXT</h2><button class="tb-btn min" aria-label="Minimize"></button><button class="tb-btn max" aria-label="Maximize"></button><button class="tb-btn close" aria-label="Close"></button></header>
     <div class="client">
@@ -127,7 +127,7 @@
         <input id="tq" type="search" accesskey="n" placeholder="any word or phrase in the scan's text">
         <button class="btn default" type="submit">Find Next</button>
       </form>
-      <p class="hint">Searches the raw OCR text of all 169 pages, including the introduction, users notes and sample FOIL letters. Spelling is as scanned, so try short words.</p>
+      <p class="hint">Searches the text of all 169 pages, including the introduction, users notes and sample FOIL letters.</p>
       <div id="text-results" class="notepad" tabindex="0" aria-live="polite"></div>
     </div>
     <footer class="statusbar"><span id="text-status" role="status">Ready</span></footer>
@@ -139,11 +139,11 @@
     <div class="client card prose">
       <p><b>Public Data Directory, First Edition</b><br>April 1993. Published by the NYC Commission on Public Information and Communication (COPIC) under NYC Charter § 1062.</p>
       <p>It was the City's first list of the computer databases its agencies kept: what each one held, which bureau ran it, and who to call. Most records were only available by a Freedom of Information Law (FOIL) request.</p>
-      <p>This page reads the directory's data straight from the <a href="https://github.com/BetaNYC/nyc-public-data-directory-1993" target="_blank" rel="noopener">BetaNYC/nyc-public-data-directory-1993</a> repository: the JSON records for <b>Find</b> and the <b>Agency Cardfile</b>, and the scan's OCR text for <b>Full Text</b>. Nothing is rewritten on the way.</p>
-      <p>The text came from a 1993 typescript scan, so it has errors. The <i>Clean</i> edition repairs known OCR mistakes; the <i>Verbatim</i> edition does not. Check anything you plan to cite against the scan page shown on each record.</p>
+      <p>This page reads the directory's data straight from the <a href="https://github.com/BetaNYC/nyc-public-data-directory-1993" target="_blank" rel="noopener">BetaNYC/nyc-public-data-directory-1993</a> repository: the JSON records for <b>Find</b> and the <b>Agency Cardfile</b>, and the text of every page for <b>Full Text</b>. Nothing is rewritten on the way.</p>
+      <p>The text was read from a 1993 typescript scan, so it can still have errors. The <i>Clean</i> edition adds fixes a person checked against the scan; <i>As read</i> shows the reading alone. Check anything you plan to cite against the scan page shown on each record.</p>
       <p>Three agencies (Police, HPD and HRA) listed no databases and promised them "in future editions." That is the original document, not a gap.</p>
       <p class="donate-line"><img src="site/betanyc-b.svg" alt="" width="20" height="20"> <span>BetaNYC keeps records like this one open and searchable. <a href="https://beta.nyc/donate" target="_blank" rel="noopener">Donate to BetaNYC</a>.</span></p>
-      <p><b>How we used AI.</b> BetaNYC used an AI coding assistant to write the scripts that read this directory's scan and to build this site. The data itself is produced by fixed rules, not by AI: no language model rewrote, guessed at or invented any value. A person checked the results against the scan, and every record links to its page so you can check it too. We disclose this under <a href="https://beta.nyc/about/ai-policy" target="_blank" rel="noopener">BetaNYC's AI Policy</a>.</p>
+      <p><b>How we used AI.</b> BetaNYC used an AI coding assistant to write the scripts and build this site. An AI model that reads images (dots.ocr, run on our own computer) turned the scanned pages into text. It only transcribed the pages; no AI rewrote, summarized or filled in any value. We checked its reading against a second, non-AI reading, every correction is made by a person, and every record links to its page so you can check it too. We disclose this under <a href="https://beta.nyc/about/ai-policy" target="_blank" rel="noopener">BetaNYC's AI Policy</a>.</p>
       <p class="small">Data: CC0. Site by <a href="https://beta.nyc" target="_blank" rel="noopener">BetaNYC</a>. The visual style is a tribute to early-1990s desktop software.</p>
       <div class="btns"><button class="btn default" data-close>OK</button></div>
     </div>
@@ -196,6 +196,6 @@
   <!-- Minimized windows park here as icons -->
   <div id="tray" class="tray" aria-label="Minimized windows"></div>
 </main>
-<script src="site/app.js?v=7"></script>
+<script src="site/app.js?v=8"></script>
 </body>
 </html>

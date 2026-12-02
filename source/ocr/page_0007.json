@@ -1,0 +1,391 @@
+{
+  "page": 7,
+  "source_image": "page_0007.png",
+  "elements": [
+    {
+      "bbox": [
+        728,
+        168,
+        948,
+        193
+      ],
+      "category": "Title",
+      "text": "USERS NOTES",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2229,
+        "area_px": 5550,
+        "density": 0.40162,
+        "chars": 11,
+        "chars_per_1k_ink": 4.93
+      }
+    },
+    {
+      "bbox": [
+        188,
+        301,
+        387,
+        326
+      ],
+      "category": "Section-header",
+      "text": "1. Access",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 986,
+        "area_px": 4758,
+        "density": 0.20723,
+        "chars": 9,
+        "chars_per_1k_ink": 9.13
+      }
+    },
+    {
+      "bbox": [
+        185,
+        365,
+        1489,
+        665
+      ],
+      "category": "Text",
+      "text": "You may obtain information from the databases listed in the Directory by making a written request to the agency Records Access Officer under the New York State Freedom of Information Law (\"FOIL\") (Public Officers Law Section 84 et seq.). See attached sample FOIL request letter at page x.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 58,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39935,
+        "area_px": 385112,
+        "density": 0.1037,
+        "chars": 288,
+        "chars_per_1k_ink": 7.21
+      }
+    },
+    {
+      "bbox": [
+        179,
+        767,
+        1487,
+        1468
+      ],
+      "category": "Text",
+      "text": "FOIL provides that all records of an agency are available to the public, except to the extent that records or portions thereof fall within one or more of the grounds for denial of access appearing in section 87(2) (a) through (i) of the law. For example, a record may be denied where an agency determines that disclosure of a record pertaining to an individual would result in \"an unwarranted invasion of personal privacy\".* If an agency denies access to a record, it must do so in writing and should specify the grounds for denial. You may appeal a denial of access to a designated appeals officer at the agency. A sample appeal letter is attached at page xii.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 141,
+          "mean": -0.0027,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 88589,
+        "area_px": 898914,
+        "density": 0.09855,
+        "chars": 661,
+        "chars_per_1k_ink": 7.46
+      }
+    },
+    {
+      "bbox": [
+        177,
+        1571,
+        1485,
+        1669
+      ],
+      "category": "Text",
+      "text": "In some instances, City agencies may be required to keep certain information confidential (e.g., under tax secrecy laws or",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16731,
+        "area_px": 125832,
+        "density": 0.13296,
+        "chars": 122,
+        "chars_per_1k_ink": 7.29
+      }
+    },
+    {
+      "bbox": [
+        177,
+        1738,
+        1485,
+        1867
+      ],
+      "category": "Footnote",
+      "text": "* A useful brochure on the Freedom of Information Law may be obtained from the Committee on Open Government, N.Y.S. Department of State, 162 Washington Avenue, N.Y. 12231, or call (518) 474-2518.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24230,
+        "area_px": 165636,
+        "density": 0.14628,
+        "chars": 195,
+        "chars_per_1k_ink": 8.05
+      }
+    },
+    {
+      "bbox": [
+        808,
+        1940,
+        850,
+        1965
+      ],
+      "category": "Page-footer",
+      "text": "vi",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 261,
+        "area_px": 1118,
+        "density": 0.23345,
+        "chars": 2,
+        "chars_per_1k_ink": 7.66
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 545,
+    "content": {
+      "n_tokens": 291,
+      "mean": -0.0013,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 248,
+          "token_id": 8,
+          "logprob": -0.25,
+          "text": ")"
+        },
+        {
+          "index": 294,
+          "token_id": 4908,
+          "logprob": -0.125,
+          "text": ".*"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 147,
+      "mean": -0.0621,
+      "min": -0.625,
+      "p05": -0.4625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 82,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 418,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 54,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 93,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 358,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 44,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 180,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 192,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 352,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 545,
+      "mean": -0.0181,
+      "min": -0.625,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.35,
+    "std": 66.78,
+    "dark_fraction": 0.07913
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 175246,
+    "rule_px": 1832,
+    "covered_px": 172961,
+    "covered_fraction": 0.99739,
+    "uncovered_px": 453,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

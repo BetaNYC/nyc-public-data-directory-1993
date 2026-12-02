@@ -1,0 +1,446 @@
+{
+  "page": 108,
+  "source_image": "page_0108.png",
+  "elements": [
+    {
+      "bbox": [
+        222,
+        182,
+        385,
+        215
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.625,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2158,
+        "area_px": 5610,
+        "density": 0.38467,
+        "chars": 6,
+        "chars_per_1k_ink": 2.78
+      }
+    },
+    {
+      "bbox": [
+        210,
+        225,
+        1003,
+        628
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF JUVENILE JUSTICE</td></tr><tr><td>365 Broadway</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19372,
+        "area_px": 322400,
+        "density": 0.06009,
+        "chars": 148,
+        "chars_per_1k_ink": 7.64
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        225,
+        1597,
+        354
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-925-7779</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4216,
+        "area_px": 57720,
+        "density": 0.07304,
+        "chars": 69,
+        "chars_per_1k_ink": 16.37
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        388,
+        1597,
+        515
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-219-9358</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3249,
+        "area_px": 56832,
+        "density": 0.05717,
+        "chars": 67,
+        "chars_per_1k_ink": 20.62
+      }
+    },
+    {
+      "bbox": [
+        220,
+        671,
+        530,
+        704
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4073,
+        "area_px": 10676,
+        "density": 0.38151,
+        "chars": 14,
+        "chars_per_1k_ink": 3.44
+      }
+    },
+    {
+      "bbox": [
+        207,
+        751,
+        998,
+        976
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Kay C. Murray, Esq.</td></tr><tr><td>Counsel and Records Access Officer</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10530,
+        "area_px": 180348,
+        "density": 0.05839,
+        "chars": 104,
+        "chars_per_1k_ink": 9.88
+      }
+    },
+    {
+      "bbox": [
+        1058,
+        751,
+        1595,
+        878
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-925-7779, ext. 211</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4483,
+        "area_px": 57344,
+        "density": 0.07818,
+        "chars": 79,
+        "chars_per_1k_ink": 17.62
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1088,
+        628,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5729,
+        "area_px": 13695,
+        "density": 0.41833,
+        "chars": 17,
+        "chars_per_1k_ink": 2.97
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1149,
+        1492,
+        1878
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Juvenile Justice (DJJ) is mandated to provide detention, aftercare and prevention services. DJJ provides detention for alleged juvenile delinquents and alleged juvenile offenders, aged 7 through 15, pending adjudication of their cases or transfer to state institutions after disposition or sentencing. Secure detention is provided at Spofford Juvenile Center. Non-secure detention (NSD) is provided through a network of 10 group homes. DJJ also operates a school for NSD residents. Aftercare helps children released from detention to return to school and provides support services to their families. The Family Ties program provides an alternative to placement for adjudicated juvenile delinquents by teaching families new ways of dealing with problems. DJJ has also initiated new programs under the Mayor's Safe Streets, Safe City Plan: the Court Appearance Program provides mentor and escort services, to ensure that children who are released home from detention will return to court; the Detention Alternative Program works with children in detention who, with close supervision and support, can return to their homes and communities to await disposition of their cases; and the Reading Achievement Program provides on-site tutoring to help children stay in school.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 253,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 120752,
+        "area_px": 944944,
+        "density": 0.12779,
+        "chars": 1319,
+        "chars_per_1k_ink": 10.92
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 790,
+    "content": {
+      "n_tokens": 475,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.069,
+      "min": -0.625,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.625,
+          "text": "Caption"
+        },
+        {
+          "index": 141,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 152,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 291,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 320,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 335,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 54,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 400,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 517,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 523,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 790,
+      "mean": -0.016,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.34,
+    "std": 67.4,
+    "dark_fraction": 0.08115
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 183832,
+    "rule_px": 8719,
+    "covered_px": 174562,
+    "covered_fraction": 0.99685,
+    "uncovered_px": 551,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

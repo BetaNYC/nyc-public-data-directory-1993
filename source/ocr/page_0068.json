@@ -1,0 +1,537 @@
+{
+  "page": 68,
+  "source_image": "page_0068.png",
+  "elements": [
+    {
+      "bbox": [
+        257,
+        215,
+        1484,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Environmental Protection Page 2 of 4",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1842,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9937,
+        "area_px": 37820,
+        "density": 0.26274,
+        "chars": 58,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        216,
+        339,
+        1520,
+        458
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Bureau of Air Resources Management Information System (BARAMIS)\n\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": -0.0139,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 18442,
+        "area_px": 155640,
+        "density": 0.11849,
+        "chars": 103,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        216,
+        496,
+        679,
+        520
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 4914,
+        "area_px": 11525,
+        "density": 0.42638,
+        "chars": 23,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        255,
+        524,
+        1520,
+        681
+      ],
+      "category": "Text",
+      "text": "System contains data of two distinct types: Violation data in relation to BAR, NYFD, and DOB; and Application and permit data for BAR. Violation data is processed through the Environmental Control Board while Application/Permit data is exclusively the province of BAR.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 54,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45443,
+        "area_px": 198764,
+        "density": 0.22863,
+        "chars": 268,
+        "chars_per_1k_ink": 5.9
+      }
+    },
+    {
+      "bbox": [
+        214,
+        716,
+        556,
+        739
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3833,
+        "area_px": 8184,
+        "density": 0.46835,
+        "chars": 17,
+        "chars_per_1k_ink": 4.44
+      }
+    },
+    {
+      "bbox": [
+        253,
+        745,
+        1418,
+        897
+      ],
+      "category": "Text",
+      "text": "Building applications/certificates/permits for pollution emitting devices, building code inspections/violations for pollution emitting devices, management reports, noise violations, Buildings Department violations, Environmental Control Board cases adjudicated.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 41,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45251,
+        "area_px": 177327,
+        "density": 0.25518,
+        "chars": 261,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1022,
+        1490,
+        1111
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Automated Violations Processing System (AVPS)\n\nYEAR ACTIVATED: 1980",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15578,
+        "area_px": 113297,
+        "density": 0.1375,
+        "chars": 85,
+        "chars_per_1k_ink": 5.46
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1150,
+        674,
+        1173
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4559,
+        "area_px": 11088,
+        "density": 0.41117,
+        "chars": 23,
+        "chars_per_1k_ink": 5.04
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1179,
+        1494,
+        1272
+      ],
+      "category": "Text",
+      "text": "AVPS keeps track of sanitation violations. Containing all the key dates and locations, the file contains the current status and history of all statuses and important transactions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 29524,
+        "area_px": 116278,
+        "density": 0.25391,
+        "chars": 179,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1305,
+        552,
+        1328
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3687,
+        "area_px": 8184,
+        "density": 0.45051,
+        "chars": 17,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1334,
+        1511,
+        1516
+      ],
+      "category": "Text",
+      "text": "Accounts receivable file, collection agency listing file, collection agency history file, collection agency current month activity, notice of violations file, audit file of violations activity, security sign-on file, list of agencies making citations, list of violation codes, holiday table, list of valid transactions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 51127,
+        "area_px": 229848,
+        "density": 0.22244,
+        "chars": 319,
+        "chars_per_1k_ink": 6.24
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 655,
+    "content": {
+      "n_tokens": 257,
+      "mean": -0.0034,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 146,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 100,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 231,
+      "mean": -0.0763,
+      "min": -0.875,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 16,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 56,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 67,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 298,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 436,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 579,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 160,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 254,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 258,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 655,
+      "mean": -0.0294,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 228.32,
+    "std": 74.21,
+    "dark_fraction": 0.10115
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 243750,
+    "rule_px": 0,
+    "covered_px": 232295,
+    "covered_fraction": 0.95301,
+    "uncovered_px": 11455,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          227,
+          192,
+          1505,
+          277
+        ],
+        "ink_px": 10840
+      }
+    ],
+    "cell_px": 24
+  }
+}

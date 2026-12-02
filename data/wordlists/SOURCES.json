@@ -1,0 +1,26 @@
+{
+  "charter-code-rules": {
+    "source": "NYC Charter, Administrative Code and Rules (American Legal Publishing), via BetaNYC/nyc-charter-laws-rules",
+    "files": [
+      "admin_code.md",
+      "charter.md",
+      "rules.md"
+    ],
+    "min_count": 2,
+    "built": "2026-12-01",
+    "words": 30544
+  },
+  "greenbook": {
+    "source": "The Green Book, NYC Open Data mdcw-n682 (DCAS)",
+    "url": "https://data.cityofnewyork.us/dataset/mdcw-n682",
+    "columns": "agency, acronym, division and title only; no person names",
+    "built": "2026-12-01",
+    "words": 1118
+  },
+  "agencies": {
+    "source": "NYC Governance Organizations, NYC Open Data t3jq-9nkf (MODA)",
+    "url": "https://data.cityofnewyork.us/dataset/t3jq-9nkf",
+    "built": "2026-12-01",
+    "words": 681
+  }
+}

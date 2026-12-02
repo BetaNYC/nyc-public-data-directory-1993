@@ -1,0 +1,617 @@
+{
+  "page": 114,
+  "source_image": "page_0114.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        209,
+        928,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of Labor Relations",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1389,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5525,
+        "area_px": 19012,
+        "density": 0.29061,
+        "chars": 33,
+        "chars_per_1k_ink": 5.97
+      }
+    },
+    {
+      "bbox": [
+        209,
+        302,
+        1502,
+        678
+      ],
+      "category": "Text",
+      "text": "The Mayor's Office of Labor Relations (OLR) administers the City's health benefits program through the PACES on-line system. This program provides health benefits for approximately one million active and retired City employees, and their family members-- making NYC the largest purchaser of employee health services in the Greater New York area. These benefits are derived through collective bargaining agreements between OLR and the municipal unions. Employees may choose to receive these benefits from any of 17 health insurance carriers. The City pays the full cost of the basic health plan to its enrollees for most health benefit plans. Additional coverage can be obtained through contributions by the enrollee.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 130,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 121606,
+        "area_px": 486375,
+        "density": 0.25003,
+        "chars": 716,
+        "chars_per_1k_ink": 5.89
+      }
+    },
+    {
+      "bbox": [
+        207,
+        710,
+        1502,
+        896
+      ],
+      "category": "Text",
+      "text": "The Employee Benefits Program is also responsible for the processing and distribution of the Medicare Reimbursement Program which refunds to eligible retirees a percentage of the cost of Medicare Insurance. This figure is a set rate per month as voted on by the City Council and last year distributed over $40 million to 75,000 eligible retirees.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 68,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 57076,
+        "area_px": 241614,
+        "density": 0.23623,
+        "chars": 346,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        204,
+        992,
+        1461,
+        1111
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** PREMIUM ACCOUNTING/CENTRAL ENROLLMENT SYSTEM RETIREE (PACES)\n\n**YEAR ACTIVATED:** 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": -0.0174,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 19418,
+        "area_px": 149940,
+        "density": 0.12951,
+        "chars": 108,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1148,
+        663,
+        1173
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.1667,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 4782,
+        "area_px": 11960,
+        "density": 0.39983,
+        "chars": 27,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1179,
+        1419,
+        1240
+      ],
+      "category": "Text",
+      "text": "Processes health and Medicare reimbursement information for retired City employees.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14353,
+        "area_px": 73036,
+        "density": 0.19652,
+        "chars": 83,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1273,
+        542,
+        1297
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3734,
+        "area_px": 8136,
+        "density": 0.45895,
+        "chars": 21,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        243,
+        1304,
+        1457,
+        1363
+      ],
+      "category": "Text",
+      "text": "City retiree health information, Medicare reimbursement check information, rate tables for health insurance.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18616,
+        "area_px": 73080,
+        "density": 0.25473,
+        "chars": 108,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1495,
+        1316,
+        1613
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** PREMIUM ACCOUNTING/CONTROL ENROLLMENT SYSTEM/ACTIVE (PACES II)\n\n**YEAR ACTIVATED:** 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19951,
+        "area_px": 132685,
+        "density": 0.15036,
+        "chars": 110,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1651,
+        660,
+        1674
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4528,
+        "area_px": 10511,
+        "density": 0.43079,
+        "chars": 27,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        243,
+        1680,
+        1191,
+        1710
+      ],
+      "category": "Text",
+      "text": "Processes health information for City employees.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8264,
+        "area_px": 29481,
+        "density": 0.28032,
+        "chars": 48,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1745,
+        539,
+        1769
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3581,
+        "area_px": 8400,
+        "density": 0.42631,
+        "chars": 21,
+        "chars_per_1k_ink": 5.86
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1774,
+        1297,
+        1832
+      ],
+      "category": "Text",
+      "text": "City active health information, rate tables for health insurance.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": -0.0227,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 10193,
+        "area_px": 62540,
+        "density": 0.16298,
+        "chars": 65,
+        "chars_per_1k_ink": 6.38
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 810,
+    "content": {
+      "n_tokens": 336,
+      "mean": -0.0041,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 345,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        },
+        {
+          "index": 418,
+          "token_id": 14374,
+          "logprob": -0.5,
+          "text": "###"
+        },
+        {
+          "index": 801,
+          "token_id": 11,
+          "logprob": -0.25,
+          "text": ","
+        },
+        {
+          "index": 369,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 279,
+      "mean": -0.0573,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 529,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 394,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 535,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 653,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 12,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 48,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 583,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 659,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 682,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 694,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 810,
+      "mean": -0.0221,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 219.57,
+    "std": 83.74,
+    "dark_fraction": 0.13162
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 304174,
+    "rule_px": 0,
+    "covered_px": 291627,
+    "covered_fraction": 0.95875,
+    "uncovered_px": 12547,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          180,
+          1503,
+          272
+        ],
+        "ink_px": 11979
+      }
+    ],
+    "cell_px": 24
+  }
+}

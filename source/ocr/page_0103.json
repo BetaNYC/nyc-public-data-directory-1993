@@ -1,0 +1,465 @@
+{
+  "page": 103,
+  "source_image": "page_0103.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        213,
+        835,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5180,
+        "area_px": 16878,
+        "density": 0.30691,
+        "chars": 28,
+        "chars_per_1k_ink": 5.41
+      }
+    },
+    {
+      "bbox": [
+        211,
+        337,
+        1458,
+        366
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Vital Statistics Special Request On-Line MF",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11265,
+        "area_px": 37290,
+        "density": 0.30209,
+        "chars": 61,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        211,
+        401,
+        509,
+        424
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3169,
+        "area_px": 7128,
+        "density": 0.44458,
+        "chars": 15,
+        "chars_per_1k_ink": 4.73
+      }
+    },
+    {
+      "bbox": [
+        211,
+        465,
+        674,
+        488
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4984,
+        "area_px": 11088,
+        "density": 0.44949,
+        "chars": 23,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        252,
+        495,
+        1475,
+        555
+      ],
+      "category": "Text",
+      "text": "Tapes created for Federal, State, other agencies and institutions. Reports are usually listings of selected data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19484,
+        "area_px": 74420,
+        "density": 0.26181,
+        "chars": 113,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        211,
+        589,
+        551,
+        612
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3824,
+        "area_px": 8136,
+        "density": 0.47001,
+        "chars": 17,
+        "chars_per_1k_ink": 4.45
+      }
+    },
+    {
+      "bbox": [
+        250,
+        619,
+        1333,
+        679
+      ],
+      "category": "Text",
+      "text": "Health records/reports/statistics, death certificates, research/planning.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13444,
+        "area_px": 65880,
+        "density": 0.20407,
+        "chars": 73,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        209,
+        713,
+        768,
+        738
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5992,
+        "area_px": 14482,
+        "density": 0.41376,
+        "chars": 28,
+        "chars_per_1k_ink": 4.67
+      }
+    },
+    {
+      "bbox": [
+        248,
+        743,
+        1127,
+        895
+      ],
+      "category": "Text",
+      "text": "Names Confidential.\nPublic Health Law Sec. 2805-G(3).\n10 NYCRR Sec. 751.9(m).\nNew York Administrative Code Sec. 17-169.\nHealth Code Sec. 201.07, 205.07, and 207.11.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 78,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25986,
+        "area_px": 134028,
+        "density": 0.19388,
+        "chars": 164,
+        "chars_per_1k_ink": 6.31
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 461,
+    "content": {
+      "n_tokens": 145,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 179,
+      "mean": -0.0705,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 169,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 274,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 311,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 322,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 358,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 327,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 62,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 364,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 461,
+      "mean": -0.0279,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 244.12,
+    "std": 49.24,
+    "dark_fraction": 0.03997
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 107107,
+    "rule_px": 0,
+    "covered_px": 93328,
+    "covered_fraction": 0.87135,
+    "uncovered_px": 13779,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          222,
+          185,
+          1508,
+          275
+        ],
+        "ink_px": 13219
+      },
+      {
+        "bbox": [
+          825,
+          1966,
+          861,
+          1986
+        ],
+        "ink_px": 407
+      }
+    ],
+    "cell_px": 24
+  }
+}

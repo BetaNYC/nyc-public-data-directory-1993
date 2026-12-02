@@ -1,0 +1,249 @@
+{
+  "page": 3,
+  "source_image": "page_0003.png",
+  "elements": [
+    {
+      "bbox": [
+        704,
+        176,
+        1028,
+        199
+      ],
+      "category": "Title",
+      "text": "ACKNOWLEDGEMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3579,
+        "area_px": 7752,
+        "density": 0.46169,
+        "chars": 16,
+        "chars_per_1k_ink": 4.47
+      }
+    },
+    {
+      "bbox": [
+        204,
+        307,
+        1520,
+        935
+      ],
+      "category": "Text",
+      "text": "The Commission on Public Information and Communication gratefully acknowledges a grant received from the New York Times Foundation for the design and preparation of the Public Data Directory and valuable assistance received from the Community Service Society and the Fund for the City of New York. In particular, the Commission thanks Patricia A. Friedland, Director, Office of Information, Community Service Society, and Bruce Posner, Vice President, Fund for the City of New York, for their support and encouragement in making this first edition of the Public Data Directory a reality.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 104,
+          "mean": -0.0012,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 81247,
+        "area_px": 820216,
+        "density": 0.09906,
+        "chars": 587,
+        "chars_per_1k_ink": 7.22
+      }
+    },
+    {
+      "bbox": [
+        838,
+        1938,
+        875,
+        1963
+      ],
+      "category": "Page-footer",
+      "text": "ii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 241,
+        "area_px": 988,
+        "density": 0.24393,
+        "chars": 2,
+        "chars_per_1k_ink": 8.3
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 220,
+    "content": {
+      "n_tokens": 110,
+      "mean": -0.0011,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 82,
+          "token_id": 85354,
+          "logprob": -0.125,
+          "text": " grate"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 62,
+      "mean": -0.0766,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 203,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 52,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 21,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 47,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 58,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        },
+        {
+          "index": 197,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.25,
+          "text": "6"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 29,
+          "token_id": 3851,
+          "logprob": -0.25,
+          "text": "Title"
+        },
+        {
+          "index": 63,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        },
+        {
+          "index": 57,
+          "token_id": 17,
+          "logprob": -0.125,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 220,
+      "mean": -0.0233,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 245.12,
+    "std": 46.35,
+    "dark_fraction": 0.03693
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 86043,
+    "rule_px": 853,
+    "covered_px": 85067,
+    "covered_fraction": 0.99856,
+    "uncovered_px": 123,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

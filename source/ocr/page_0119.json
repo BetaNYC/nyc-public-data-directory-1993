@@ -1,0 +1,463 @@
+{
+  "page": 119,
+  "source_image": "page_0119.png",
+  "elements": [
+    {
+      "bbox": [
+        217,
+        180,
+        381,
+        212
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2118,
+        "area_px": 5478,
+        "density": 0.38664,
+        "chars": 6,
+        "chars_per_1k_ink": 2.83
+      }
+    },
+    {
+      "bbox": [
+        204,
+        223,
+        1002,
+        626
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>NYC LOFT BOARD</td></tr><tr><td>1 Centre Street, #2358</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 64,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18861,
+        "area_px": 324012,
+        "density": 0.05821,
+        "chars": 142,
+        "chars_per_1k_ink": 7.53
+      }
+    },
+    {
+      "bbox": [
+        1061,
+        223,
+        1598,
+        350
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-4373</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4205,
+        "area_px": 56960,
+        "density": 0.07382,
+        "chars": 69,
+        "chars_per_1k_ink": 16.41
+      }
+    },
+    {
+      "bbox": [
+        1061,
+        385,
+        1598,
+        513
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-669-4408</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3595,
+        "area_px": 57405,
+        "density": 0.06263,
+        "chars": 67,
+        "chars_per_1k_ink": 18.64
+      }
+    },
+    {
+      "bbox": [
+        213,
+        668,
+        525,
+        702
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4164,
+        "area_px": 11025,
+        "density": 0.37769,
+        "chars": 14,
+        "chars_per_1k_ink": 3.36
+      }
+    },
+    {
+      "bbox": [
+        199,
+        747,
+        994,
+        974
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Public Information Unit</td></tr><tr><td></td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8081,
+        "area_px": 181488,
+        "density": 0.04453,
+        "chars": 74,
+        "chars_per_1k_ink": 9.16
+      }
+    },
+    {
+      "bbox": [
+        1056,
+        747,
+        1596,
+        876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-4373</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4441,
+        "area_px": 58500,
+        "density": 0.07591,
+        "chars": 69,
+        "chars_per_1k_ink": 15.54
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1085,
+        623,
+        1119
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5898,
+        "area_px": 14212,
+        "density": 0.415,
+        "chars": 17,
+        "chars_per_1k_ink": 2.88
+      }
+    },
+    {
+      "bbox": [
+        193,
+        1147,
+        1492,
+        1877
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The New York City Loft Board was established pursuant to state law and Executive Order No. 66 of September 30, 1982 to resolve issues regarding the legalization and regulation of loft buildings converted to residential use. The staff of the Loft Board also enforces the zoning resolution and administrative code to prevent illegal conversion of lofts throughout the City.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 85,
+          "mean": -0.0015,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 41514,
+        "area_px": 946242,
+        "density": 0.04387,
+        "chars": 404,
+        "chars_per_1k_ink": 9.73
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 606,
+    "content": {
+      "n_tokens": 291,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 602,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.0615,
+      "min": -0.75,
+      "p05": -0.4875,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 456,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 158,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 331,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 48,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 54,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 142,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 218,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 326,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 396,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 11,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 606,
+      "mean": -0.019,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 242.69,
+    "std": 51.23,
+    "dark_fraction": 0.04382
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 102241,
+    "rule_px": 8485,
+    "covered_px": 92877,
+    "covered_fraction": 0.99062,
+    "uncovered_px": 879,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          821,
+          1961,
+          875,
+          1981
+        ],
+        "ink_px": 438
+      }
+    ],
+    "cell_px": 24
+  }
+}

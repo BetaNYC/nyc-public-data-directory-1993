@@ -1,5 +1,5 @@
 /* Public Data Directory 1993 search.
- * Reads the repository's own files at runtime: the JSON records and the OCR
+ * Reads the repository's own files at runtime: the JSON records and the page
  * text. Served from GitHub Pages they load from this site; opened anywhere
  * else they load from the repository on GitHub. Nothing is rewritten. */
 (function () {
@@ -9,7 +9,7 @@
   var FILES = {
     clean: "data/public-data-directory-1993-clean.json",
     verbatim: "data/public-data-directory-1993.json",
-    text: "source/extracted-text.txt"
+    text: "source/ocr-text.txt"
   };
   var PDF_PATH = "source/1993-NYC-Public-Data-Directory.pdf";
   // Page anchors only work when the PDF is served next to this page.
@@ -60,11 +60,14 @@
     var out = [];
     doc.agencies.forEach(function (a, ai) {
       a.applications.forEach(function (ap) {
-        var r = { id: out.length, ai: ai, agency: a.agency_name, pdf_page: ap.pdf_page, year: yearNumber(ap.year_activated) };
+        var r = { id: ap.record_id != null ? ap.record_id : out.length, pos: out.length, ai: ai, agency: a.agency_name, pdf_page: ap.pdf_page, year: yearNumber(ap.year_activated) };
         SEARCHABLE.forEach(function (k) { r[k] = ap[k] || ""; });
         out.push(r);
       });
     });
+    // #rec=N is the pinned record_id, not the position (data/record-ids.csv)
+    out.byId = {};
+    out.forEach(function (r) { out.byId[r.id] = r; });
     return out;
   }
 
@@ -130,7 +133,7 @@
       }
       results.push({ r: r, score: score });
     });
-    if (ts.length) results.sort(function (a, b) { return b.score - a.score || a.r.id - b.r.id; });
+    if (ts.length) results.sort(function (a, b) { return b.score - a.score || a.r.pos - b.r.pos; });
     results = results.map(function (x) { return x.r; });
     renderResults(ts, c.whole);
     writeHash();
@@ -170,7 +173,7 @@
     ul.appendChild(frag);
     var total = editions[edition].records.length;
     $("status").textContent = results.length + " of " + total + " database(s) found";
-    $("src").textContent = (edition === "clean" ? "Clean" : "Verbatim") + " edition · from " + sourceLabel;
+    $("src").textContent = (edition === "clean" ? "Clean edition" : "As read") + " · from " + sourceLabel;
   }
 
   function select(i, scroll) {
@@ -307,7 +310,7 @@
   });
 
   function openRecordById(id) {
-    var r = editions[edition].records[id];
+    var r = editions[edition].records.byId[id];
     if (!r) return;
     if (results.indexOf(r) < 0) { $("q").value = ""; $("agency").value = String(r.ai); search(); }
     var i = results.indexOf(r);
@@ -362,7 +365,7 @@
       $("status").textContent = "Loading the " + want + " edition…";
       load(want).then(function () {
         edition = want; renderAgencies(); search();
-        if (keepId !== null && !$("w-record").classList.contains("hidden")) openRecord(editions[edition].records[keepId], true);
+        if (keepId !== null && !$("w-record").classList.contains("hidden")) openRecord(editions[edition].records.byId[keepId], true);
       });
     });
   });
@@ -564,7 +567,7 @@
       $("agency").value = p.get("agency") || "";
       search();
       var rec = p.get("rec");
-      var r0 = rec !== null && editions[edition].records[+rec];
+      var r0 = rec !== null && editions[edition].records.byId[+rec];
       if (r0) { var i0 = results.indexOf(r0); if (i0 >= 0) select(i0, true); else openRecord(r0, true); }
       var ag = /(?:^|&)agency=(\d+)/.exec(location.hash.slice(1));
       if (!p.get("q") && ag && p.toString() === "agency=" + ag[1]) showAgency(+ag[1]);
@@ -586,17 +589,18 @@
 
   /* ---------- data files window ---------- */
   var DATA_FILES = [
-    ["data/public-data-directory-1993-clean.json", 223645, "All records, OCR repaired (JSON)"],
-    ["data/public-data-directory-1993.json", 223554, "All records, verbatim as scanned (JSON)"],
-    ["data/public-data-directory-1993-applications-clean.csv", 109396, "269 databases, one per row, repaired (CSV)"],
-    ["data/public-data-directory-1993-applications.csv", 109390, "269 databases, one per row, verbatim (CSV)"],
-    ["data/agencies-1993.csv", 7967, "37 agencies, one per row (CSV)"],
+    ["data/public-data-directory-1993-clean.json", 233191, "All records, clean edition (JSON)"],
+    ["data/public-data-directory-1993.json", 233208, "All records, as read from the scan (JSON)"],
+    ["data/public-data-directory-1993-applications-clean.csv", 111256, "273 databases, one per row, clean (CSV)"],
+    ["data/public-data-directory-1993-applications.csv", 111256, "273 databases, one per row, as read (CSV)"],
+    ["data/agencies-1993.csv", 8215, "37 agencies, one per row (CSV)"],
     ["data/agency-name-registry.csv", 4257, "Agency names over time (CSV)"],
-    ["source/extracted-text.txt", 194323, "Raw OCR text of all 169 pages"],
+    ["source/ocr-text.txt", 181254, "Text of all 169 pages"],
+    ["source/extracted-text.txt", 194323, "The PDF's original text layer (many misreadings)"],
     ["source/1993-NYC-Public-Data-Directory.pdf", 9026315, "The original scan (PDF)"],
-    ["scripts/parse_directory.py", 10184, "PDF to verbatim JSON and CSV"],
-    ["scripts/normalize_text.py", 7514, "Builds the repaired edition"],
-    ["scripts/build_agency_tables.py", 5731, "Builds the agency tables"],
+    ["scripts/parse_directory.py", 10813, "Page text to JSON and CSV"],
+    ["scripts/normalize_text.py", 5033, "Builds the clean edition"],
+    ["scripts/build_agency_tables.py", 5727, "Builds the agency tables"],
     ["DATA-LICENSE.md", 1766, "Data license (CC0)"],
     ["LICENSE", 1064, "Code license"]
   ];

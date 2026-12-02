@@ -1,0 +1,728 @@
+{
+  "page": 166,
+  "source_image": "page_0166.png",
+  "elements": [
+    {
+      "bbox": [
+        253,
+        208,
+        983,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1528,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6796,
+        "area_px": 23584,
+        "density": 0.28816,
+        "chars": 36,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        213,
+        333,
+        1484,
+        422
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Flagged Bridge Tracking - Batch (MVS) Version\n\n**YEAR ACTIVATED:** 1978",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": -0.0268,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 15610,
+        "area_px": 114098,
+        "density": 0.13681,
+        "chars": 93,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        211,
+        460,
+        668,
+        484
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.1667,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5175,
+        "area_px": 11550,
+        "density": 0.44805,
+        "chars": 27,
+        "chars_per_1k_ink": 5.22
+      }
+    },
+    {
+      "bbox": [
+        253,
+        490,
+        1400,
+        551
+      ],
+      "category": "Text",
+      "text": "Uses same files as above, but is used for generating large reports in IBM Batch Mode.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14712,
+        "area_px": 71734,
+        "density": 0.20509,
+        "chars": 85,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        211,
+        586,
+        547,
+        609
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3878,
+        "area_px": 8160,
+        "density": 0.47525,
+        "chars": 21,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        251,
+        615,
+        1375,
+        675
+      ],
+      "category": "Text",
+      "text": "Bridges, Public Safety inspections, Management Reporting, Statistics, Public Complaints.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15785,
+        "area_px": 69174,
+        "density": 0.22819,
+        "chars": 88,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        209,
+        802,
+        883,
+        889
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Microfilm Index\n\n**YEAR ACTIVATED:** 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10263,
+        "area_px": 59840,
+        "density": 0.17151,
+        "chars": 63,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        209,
+        928,
+        665,
+        951
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4736,
+        "area_px": 11064,
+        "density": 0.42805,
+        "chars": 27,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        247,
+        957,
+        1433,
+        1018
+      ],
+      "category": "Text",
+      "text": "Maintains a list of drawings of all the cities bridges with a cross reference to where the original drawings are stored.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19745,
+        "area_px": 74152,
+        "density": 0.26628,
+        "chars": 120,
+        "chars_per_1k_ink": 6.08
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1052,
+        544,
+        1076
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3871,
+        "area_px": 8525,
+        "density": 0.45408,
+        "chars": 21,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1083,
+        401,
+        1113
+      ],
+      "category": "Text",
+      "text": "Bridges.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1596,
+        "area_px": 4710,
+        "density": 0.33885,
+        "chars": 8,
+        "chars_per_1k_ink": 5.01
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1238,
+        1077,
+        1325
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Project Status Monitoring\n\n**YEAR ACTIVATED:** 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11982,
+        "area_px": 77440,
+        "density": 0.15473,
+        "chars": 73,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1365,
+        663,
+        1389
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4858,
+        "area_px": 11575,
+        "density": 0.4197,
+        "chars": 27,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1395,
+        1395,
+        1457
+      ],
+      "category": "Text",
+      "text": "Maintains milestone data for all bridges in rehabilitation program.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12029,
+        "area_px": 73143,
+        "density": 0.16446,
+        "chars": 67,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1492,
+        559,
+        1515
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": -0.025,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 3851,
+        "area_px": 8592,
+        "density": 0.44821,
+        "chars": 22,
+        "chars_per_1k_ink": 5.71
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1519,
+        1471,
+        1582
+      ],
+      "category": "Text",
+      "text": "Bridges, management reporting, capital construction contracts, projects/programs, miscellaneous statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18812,
+        "area_px": 79232,
+        "density": 0.23743,
+        "chars": 107,
+        "chars_per_1k_ink": 5.69
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 759,
+    "content": {
+      "n_tokens": 187,
+      "mean": -0.0074,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 138,
+          "token_id": 14374,
+          "logprob": -0.5,
+          "text": "###"
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.375,
+          "text": " \"**"
+        },
+        {
+          "index": 91,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        },
+        {
+          "index": 701,
+          "token_id": 2974,
+          "logprob": -0.125,
+          "text": ":\""
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 333,
+      "mean": -0.0548,
+      "min": -0.875,
+      "p05": -0.425,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 541,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 110,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 256,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 306,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 355,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 442,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 596,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 619,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 759,
+      "mean": -0.0268,
+      "min": -0.875,
+      "p05": -0.1375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.88,
+    "std": 62.52,
+    "dark_fraction": 0.06708
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 167683,
+    "rule_px": 0,
+    "covered_px": 153699,
+    "covered_fraction": 0.9166,
+    "uncovered_px": 13984,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          227,
+          181,
+          1507,
+          272
+        ],
+        "ink_px": 13209
+      },
+      {
+        "bbox": [
+          830,
+          1958,
+          884,
+          1978
+        ],
+        "ink_px": 550
+      }
+    ],
+    "cell_px": 24
+  }
+}

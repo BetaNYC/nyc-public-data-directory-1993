@@ -1,0 +1,537 @@
+{
+  "page": 19,
+  "source_image": "page_0019.png",
+  "elements": [
+    {
+      "bbox": [
+        246,
+        206,
+        914,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department For The Aging",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5721,
+        "area_px": 20615,
+        "density": 0.27752,
+        "chars": 32,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        206,
+        330,
+        952,
+        419
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Client Information\n\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0441,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 10843,
+        "area_px": 66510,
+        "density": 0.16303,
+        "chars": 58,
+        "chars_per_1k_ink": 5.35
+      }
+    },
+    {
+      "bbox": [
+        206,
+        458,
+        670,
+        482
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 4971,
+        "area_px": 11475,
+        "density": 0.4332,
+        "chars": 23,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        244,
+        488,
+        1453,
+        641
+      ],
+      "category": "Text",
+      "text": "This system processes information collected on New York City's elderly population who are served by the Department's 400+ service providers. The processed information is used for both Federal, State, and City reporting and for use by DFTA's Research and Planning Units.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 53,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 46633,
+        "area_px": 185108,
+        "density": 0.25192,
+        "chars": 269,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        204,
+        676,
+        545,
+        699
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3856,
+        "area_px": 8040,
+        "density": 0.4796,
+        "chars": 17,
+        "chars_per_1k_ink": 4.41
+      }
+    },
+    {
+      "bbox": [
+        244,
+        705,
+        1389,
+        792
+      ],
+      "category": "Text",
+      "text": "Program reports (Individual client data is confidential), demographic statistics, research/planning, federal/state reimbursements.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23183,
+        "area_px": 100232,
+        "density": 0.23129,
+        "chars": 130,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1048,
+        926,
+        1135
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Grants Management\n\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10884,
+        "area_px": 62118,
+        "density": 0.17521,
+        "chars": 57,
+        "chars_per_1k_ink": 5.24
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1173,
+        664,
+        1197
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4905,
+        "area_px": 11325,
+        "density": 0.43311,
+        "chars": 23,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1204,
+        1491,
+        1384
+      ],
+      "category": "Text",
+      "text": "This system controls, by Cost Center, the budgets and expenses for each of the Department's 400+ service providers. The system ensures that prompt reimbursements occur each month to these service organizations to assure continuous cash flow for necessary purchases of provisions, staples, goods, and other materials.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 55414,
+        "area_px": 225526,
+        "density": 0.24571,
+        "chars": 316,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1424,
+        541,
+        1447
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3665,
+        "area_px": 7944,
+        "density": 0.46135,
+        "chars": 17,
+        "chars_per_1k_ink": 4.64
+      }
+    },
+    {
+      "bbox": [
+        236,
+        1453,
+        1405,
+        1546
+      ],
+      "category": "Text",
+      "text": "Miscellaneous statistics, grants/specific funded programs, federal/state grants, service contractors, contractor directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0893,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21938,
+        "area_px": 109322,
+        "density": 0.20067,
+        "chars": 123,
+        "chars_per_1k_ink": 5.61
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 599,
+    "content": {
+      "n_tokens": 204,
+      "mean": -0.0061,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 82,
+          "token_id": 1699,
+          "logprob": -0.75,
+          "text": "\\n"
+        },
+        {
+          "index": 128,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 228,
+      "mean": -0.0592,
+      "min": -1.0,
+      "p05": -0.4562,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 137,
+          "token_id": 19,
+          "logprob": -1.0,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 63,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 547,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 49,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 100,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 109,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 317,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 235,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 553,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 559,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 599,
+      "mean": -0.0253,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.7,
+    "std": 68.67,
+    "dark_fraction": 0.08473
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 204453,
+    "rule_px": 0,
+    "covered_px": 192013,
+    "covered_fraction": 0.93915,
+    "uncovered_px": 12440,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          217,
+          179,
+          1502,
+          264
+        ],
+        "ink_px": 12003
+      }
+    ],
+    "cell_px": 24
+  }
+}

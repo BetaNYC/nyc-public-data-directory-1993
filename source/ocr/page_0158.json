@@ -1,0 +1,750 @@
+{
+  "page": 158,
+  "source_image": "page_0158.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        211,
+        1002,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6714,
+        "area_px": 22940,
+        "density": 0.29268,
+        "chars": 36,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        219,
+        305,
+        561,
+        332
+      ],
+      "category": "Section-header",
+      "text": "Bureau of Traffic",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.0625,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 2977,
+        "area_px": 9548,
+        "density": 0.31179,
+        "chars": 17,
+        "chars_per_1k_ink": 5.71
+      }
+    },
+    {
+      "bbox": [
+        217,
+        400,
+        1115,
+        487
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Car Inventory System (CIS)\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.006,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12005,
+        "area_px": 78584,
+        "density": 0.15277,
+        "chars": 65,
+        "chars_per_1k_ink": 5.41
+      }
+    },
+    {
+      "bbox": [
+        217,
+        524,
+        680,
+        547
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5058,
+        "area_px": 11064,
+        "density": 0.45716,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        257,
+        554,
+        1461,
+        610
+      ],
+      "category": "Text",
+      "text": "Contains vehicle maintenance history of cars owned by Bureau of Traffic",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12659,
+        "area_px": 68229,
+        "density": 0.18554,
+        "chars": 71,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        217,
+        649,
+        557,
+        672
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3951,
+        "area_px": 8136,
+        "density": 0.48562,
+        "chars": 17,
+        "chars_per_1k_ink": 4.3
+      }
+    },
+    {
+      "bbox": [
+        257,
+        679,
+        1519,
+        740
+      ],
+      "category": "Text",
+      "text": "License plate, ID number, make, model, mileage, persons or units assigned to the vehicle, maintenance history.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19100,
+        "area_px": 77810,
+        "density": 0.24547,
+        "chars": 110,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        213,
+        867,
+        1512,
+        953
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Traffic Enf. Agent Issuance Rept. & Acct. Sys. (TIRAS)\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16351,
+        "area_px": 112404,
+        "density": 0.14547,
+        "chars": 93,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        213,
+        990,
+        676,
+        1014
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4996,
+        "area_px": 11525,
+        "density": 0.43349,
+        "chars": 23,
+        "chars_per_1k_ink": 4.6
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1020,
+        1338,
+        1081
+      ],
+      "category": "Text",
+      "text": "Maintains the timekeeping for TEA's and records ticket issuance by TEA.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12808,
+        "area_px": 67022,
+        "density": 0.1911,
+        "chars": 71,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1115,
+        553,
+        1138
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3666,
+        "area_px": 8184,
+        "density": 0.44795,
+        "chars": 17,
+        "chars_per_1k_ink": 4.64
+      }
+    },
+    {
+      "bbox": [
+        251,
+        1145,
+        1356,
+        1175
+      ],
+      "category": "Text",
+      "text": "Name of TEA, Ticket issuance by TEA, timekeeping by TEA",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9515,
+        "area_px": 34069,
+        "density": 0.27929,
+        "chars": 55,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1302,
+        1172,
+        1389
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Traffic Control Roster System\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12861,
+        "area_px": 84304,
+        "density": 0.15256,
+        "chars": 68,
+        "chars_per_1k_ink": 5.29
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1428,
+        674,
+        1451
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5063,
+        "area_px": 11112,
+        "density": 0.45563,
+        "chars": 23,
+        "chars_per_1k_ink": 4.54
+      }
+    },
+    {
+      "bbox": [
+        249,
+        1458,
+        1107,
+        1487
+      ],
+      "category": "Text",
+      "text": "Tracks Personnel assignments and transfers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8082,
+        "area_px": 25590,
+        "density": 0.31583,
+        "chars": 43,
+        "chars_per_1k_ink": 5.32
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1522,
+        551,
+        1545
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3848,
+        "area_px": 8184,
+        "density": 0.47019,
+        "chars": 17,
+        "chars_per_1k_ink": 4.42
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1552,
+        1165,
+        1581
+      ],
+      "category": "Text",
+      "text": "Name of TEA, personnel assignments, transfers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8130,
+        "area_px": 27360,
+        "density": 0.29715,
+        "chars": 46,
+        "chars_per_1k_ink": 5.66
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 799,
+    "content": {
+      "n_tokens": 184,
+      "mean": -0.002,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 33,
+          "logprob": -0.25,
+          "text": "B"
+        },
+        {
+          "index": 127,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 358,
+      "mean": -0.0492,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 757,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 181,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 281,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 334,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 410,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 492,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 64,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 99,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 186,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 192,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 270,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 799,
+      "mean": -0.0232,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.92,
+    "std": 60.84,
+    "dark_fraction": 0.06469
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 162013,
+    "rule_px": 0,
+    "covered_px": 147784,
+    "covered_fraction": 0.91217,
+    "uncovered_px": 14229,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          228,
+          183,
+          1509,
+          272
+        ],
+        "ink_px": 12349
+      },
+      {
+        "bbox": [
+          831,
+          1960,
+          886,
+          1980
+        ],
+        "ink_px": 496
+      }
+    ],
+    "cell_px": 24
+  }
+}

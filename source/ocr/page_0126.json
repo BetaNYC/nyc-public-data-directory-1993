@@ -1,0 +1,469 @@
+{
+  "page": 126,
+  "source_image": "page_0126.png",
+  "elements": [
+    {
+      "bbox": [
+        235,
+        189,
+        401,
+        222
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.625,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2086,
+        "area_px": 5678,
+        "density": 0.36738,
+        "chars": 6,
+        "chars_per_1k_ink": 2.88
+      }
+    },
+    {
+      "bbox": [
+        222,
+        232,
+        1023,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF MENTAL HEALTH, MENTAL RETARDATION AND ALCOHOLISM SERVICES</td></tr><tr><td>93 Worth Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": -0.0017,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 26260,
+        "area_px": 322002,
+        "density": 0.08155,
+        "chars": 192,
+        "chars_per_1k_ink": 7.31
+      }
+    },
+    {
+      "bbox": [
+        1082,
+        232,
+        1624,
+        358
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-334-2081</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4025,
+        "area_px": 56515,
+        "density": 0.07122,
+        "chars": 69,
+        "chars_per_1k_ink": 17.14
+      }
+    },
+    {
+      "bbox": [
+        1082,
+        392,
+        1624,
+        520
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-941-0794</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3692,
+        "area_px": 57850,
+        "density": 0.06382,
+        "chars": 67,
+        "chars_per_1k_ink": 18.15
+      }
+    },
+    {
+      "bbox": [
+        232,
+        674,
+        543,
+        707
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4050,
+        "area_px": 10608,
+        "density": 0.38179,
+        "chars": 14,
+        "chars_per_1k_ink": 3.46
+      }
+    },
+    {
+      "bbox": [
+        217,
+        752,
+        1019,
+        979
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Donna Ball</td></tr><tr><td>Assistant Commissioner</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10640,
+        "area_px": 183658,
+        "density": 0.05793,
+        "chars": 83,
+        "chars_per_1k_ink": 7.8
+      }
+    },
+    {
+      "bbox": [
+        1078,
+        752,
+        1620,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-334-1170</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3822,
+        "area_px": 57921,
+        "density": 0.06599,
+        "chars": 69,
+        "chars_per_1k_ink": 18.05
+      }
+    },
+    {
+      "bbox": [
+        228,
+        1088,
+        642,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5688,
+        "area_px": 14076,
+        "density": 0.40409,
+        "chars": 17,
+        "chars_per_1k_ink": 2.99
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1150,
+        1513,
+        1876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Mental Health, Mental Retardation and Alcoholism Services is mandated by the City Charter and State Mental Hygiene Law to plan, contract for, monitor, and evaluate local mental health, mental retardation, and alcoholism services in New York City. The Department administers approximately 820 programs through 334 contracts with more than 150 voluntary agencies, 14 Health and Hospitals Corporation facilities, the City's correctional facilities, Family Criminal Courts, and the Human Resources Administration. The services directly funded and monitored by the Department provide care to more than 425,000 persons each year, including emotionally disturbed children and adolescents, mentally retarded and developmentally disabled children and adults, mentally ill adults, alcoholics, persons referred from the courts and prisons for psychiatric services, and mentally disabled men and women.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 185,
+          "mean": -0.0007,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 91686,
+        "area_px": 947700,
+        "density": 0.09675,
+        "chars": 941,
+        "chars_per_1k_ink": 10.26
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 721,
+    "content": {
+      "n_tokens": 405,
+      "mean": -0.0006,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 84,
+          "token_id": 11,
+          "logprob": -0.125,
+          "text": ","
+        },
+        {
+          "index": 717,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0713,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 43,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 11,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.625,
+          "text": "Caption"
+        },
+        {
+          "index": 164,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 504,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 54,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 153,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 169,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 240,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 395,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 721,
+      "mean": -0.0186,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.5,
+    "std": 63.16,
+    "dark_fraction": 0.07029
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 161691,
+    "rule_px": 8826,
+    "covered_px": 151949,
+    "covered_fraction": 0.99401,
+    "uncovered_px": 916,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          834,
+          1968,
+          887,
+          1988
+        ],
+        "ink_px": 403
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "page": 35,
+  "source_image": "page_0035.png",
+  "elements": [
+    {
+      "bbox": [
+        237,
+        210,
+        1035,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Business Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6819,
+        "area_px": 24150,
+        "density": 0.28236,
+        "chars": 39,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        197,
+        335,
+        1492,
+        1802
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Division of Economic & Financial Opportunity (DEFO) Certified Companies\n\n**YEAR ACTIVATED:** 1987\n\n**APPLICATION DESCRIPTION**\nThis is a tracking system to follow up certification processing of companies that are eligible for DEFO services, and is used to produce a directory of certified firms for distribution to procurement officers.\n\n**DATABASE CONTENTS**\nApplication processing, business listing, vendor directory, commodities directory, mailing directories.\n\n**APPLICATION NAME:** DEFO Contract Compliance\n\n**YEAR ACTIVATED:** 1992\n\n**APPLICATION DESCRIPTION**\nThis is a database that tracks contracts that are awarded by City agencies to DEFO certified firms.\n\n**DATABASE CONTENTS**\nContractor directory, contractor payments, services contracts, purchase contracts.\n\n**APPLICATION NAME:** Integrated Work Permits/Inspection System\n\n**YEAR ACTIVATED:**\n\n**APPLICATION DESCRIPTION**\nThis is a database that contains information regarding inspections that were performed and violations that were issued for certain building sites.\n\n**DATABASE CONTENTS**\nBuilding applications/certificates/permits, buildings/structures inspections, building code inspections/violations, environmental inspections/violations, public facilities inspections, quality control inspections, inspection reports, fee collections/accounting, building construction, building demolition, building modifications & repairs.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1812,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 285,
+          "mean": -0.0022,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 230147,
+        "area_px": 1900272,
+        "density": 0.12111,
+        "chars": 1419,
+        "chars_per_1k_ink": 6.17
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 365,
+    "content": {
+      "n_tokens": 292,
+      "mean": -0.0021,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 349,
+          "token_id": 47920,
+          "logprob": -0.25,
+          "text": "/account"
+        },
+        {
+          "index": 78,
+          "token_id": 67961,
+          "logprob": -0.125,
+          "text": " \"**"
+        },
+        {
+          "index": 320,
+          "token_id": 46094,
+          "logprob": -0.125,
+          "text": "structures"
+        },
+        {
+          "index": 326,
+          "token_id": 5457,
+          "logprob": -0.125,
+          "text": "/v"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 42,
+      "mean": -0.1399,
+      "min": -0.875,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 61,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 55,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 60,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 67,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 50,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 64,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 11,
+          "token_id": 16,
+          "logprob": -0.25,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 15,
+          "logprob": -0.125,
+          "text": "0"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.125,
+          "text": "Page"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 365,
+      "mean": -0.0182,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 226.54,
+    "std": 76.22,
+    "dark_fraction": 0.10495
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 249616,
+    "rule_px": 0,
+    "covered_px": 236966,
+    "covered_fraction": 0.94932,
+    "uncovered_px": 12650,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          211,
+          182,
+          1497,
+          272
+        ],
+        "ink_px": 12211
+      }
+    ],
+    "cell_px": 24
+  }
+}
