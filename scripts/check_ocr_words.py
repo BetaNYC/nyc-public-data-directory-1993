@@ -82,7 +82,7 @@ def main():
                 if tok.lower() in civic and tok.lower() not in plain:
                     saved_by_civic.add(tok.lower())
                 continue
-            if cat == "acronym" and tok.lower() in civic:
+            if cat != "word" and tok.lower() in civic:  # civic includes reviewed-keep.txt
                 continue
             h = hits[(cat, tok.lower())]
             h["count"] += 1
