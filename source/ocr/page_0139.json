@@ -1,0 +1,286 @@
+{
+  "page": 139,
+  "source_image": "page_0139.png",
+  "elements": [
+    {
+      "bbox": [
+        268,
+        217,
+        789,
+        246
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Police Department",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1806,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4768,
+        "area_px": 15720,
+        "density": 0.30331,
+        "chars": 25,
+        "chars_per_1k_ink": 5.24
+      }
+    },
+    {
+      "bbox": [
+        228,
+        341,
+        1527,
+        436
+      ],
+      "category": "Text",
+      "text": "The NYC Police Department is in the process of reviewing database applications in order to prepare entries for inclusion in future editions the Public Data Directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28991,
+        "area_px": 126488,
+        "density": 0.2292,
+        "chars": 166,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        226,
+        468,
+        1489,
+        560
+      ],
+      "category": "Text",
+      "text": "Pending publication of this information in future editions, the public liaison listed on the agency cover sheet is available to answer questions regarding access to computerized data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31405,
+        "area_px": 118017,
+        "density": 0.26611,
+        "chars": 183,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        840,
+        1960,
+        895,
+        1981
+      ],
+      "category": "Page-footer",
+      "text": "122",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 486,
+        "area_px": 1254,
+        "density": 0.38756,
+        "chars": 3,
+        "chars_per_1k_ink": 6.17
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 210,
+    "content": {
+      "n_tokens": 65,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 82,
+      "mean": -0.1037,
+      "min": -1.0,
+      "p05": -0.6188,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -1.0,
+          "text": "8"
+        },
+        {
+          "index": 109,
+          "token_id": 21,
+          "logprob": -1.0,
+          "text": "6"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 58,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 16,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        },
+        {
+          "index": 47,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 63,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 125,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 179,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 6,
+          "token_id": 21,
+          "logprob": -0.25,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 210,
+      "mean": -0.0429,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 247.43,
+    "std": 41.38,
+    "dark_fraction": 0.02778
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 78509,
+    "rule_px": 0,
+    "covered_px": 65650,
+    "covered_fraction": 0.83621,
+    "uncovered_px": 12859,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          241,
+          192,
+          1527,
+          282
+        ],
+        "ink_px": 12787
+      }
+    ],
+    "cell_px": 24
+  }
+}

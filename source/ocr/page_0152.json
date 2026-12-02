@@ -1,0 +1,728 @@
+{
+  "page": 152,
+  "source_image": "page_0152.png",
+  "elements": [
+    {
+      "bbox": [
+        262,
+        212,
+        1026,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Taxi and Limousine Commission",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6940,
+        "area_px": 20520,
+        "density": 0.33821,
+        "chars": 37,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        220,
+        337,
+        1265,
+        424
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Centralized Safety and Inspection\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0132,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 13772,
+        "area_px": 91432,
+        "density": 0.15063,
+        "chars": 72,
+        "chars_per_1k_ink": 5.23
+      }
+    },
+    {
+      "bbox": [
+        220,
+        463,
+        684,
+        487
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5028,
+        "area_px": 11550,
+        "density": 0.43532,
+        "chars": 23,
+        "chars_per_1k_ink": 4.57
+      }
+    },
+    {
+      "bbox": [
+        260,
+        492,
+        1425,
+        615
+      ],
+      "category": "Text",
+      "text": "This system inspects medallion taxicabs a minimum of three (3) times per year. Three initial inspections and as many re-inspections as necessary to correct failed components, i.e. brakes, emission, alignment, etc.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 48,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37026,
+        "area_px": 143592,
+        "density": 0.25786,
+        "chars": 213,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        220,
+        651,
+        560,
+        674
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3947,
+        "area_px": 8136,
+        "density": 0.48513,
+        "chars": 17,
+        "chars_per_1k_ink": 4.31
+      }
+    },
+    {
+      "bbox": [
+        258,
+        681,
+        1441,
+        772
+      ],
+      "category": "Text",
+      "text": "Vehicle car make and model year, name and address of owner, results of inspection/re-inspection, items that pass, fail, advice given, notice to correct fault.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 34,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 26917,
+        "area_px": 108192,
+        "density": 0.24879,
+        "chars": 158,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        217,
+        836,
+        1098,
+        923
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Complaint Tracking System\nYEAR ACTIVATED: 1984 - Revised 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14719,
+        "area_px": 77176,
+        "density": 0.19072,
+        "chars": 79,
+        "chars_per_1k_ink": 5.37
+      }
+    },
+    {
+      "bbox": [
+        215,
+        961,
+        680,
+        984
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4919,
+        "area_px": 11112,
+        "density": 0.44267,
+        "chars": 23,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        256,
+        990,
+        1421,
+        1082
+      ],
+      "category": "Text",
+      "text": "This system tracks summonses issued to drivers or vehicles licensed by the Taxi and Limousine Commission from date of issue to adjudication.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24370,
+        "area_px": 107694,
+        "density": 0.22629,
+        "chars": 140,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1117,
+        557,
+        1139
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3618,
+        "area_px": 7843,
+        "density": 0.4613,
+        "chars": 17,
+        "chars_per_1k_ink": 4.7
+      }
+    },
+    {
+      "bbox": [
+        254,
+        1146,
+        1441,
+        1331
+      ],
+      "category": "Text",
+      "text": "Name and TLC license number of driver or vehicle, summons number, state driver license number, vehicle identification number, time, date and place of violation, rule number(s) violated, time and place of adjudication hearing, name and number of hearing judge, disposition of summonses, fine amount and receipt number, (if any) for each summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 57502,
+        "area_px": 219480,
+        "density": 0.26199,
+        "chars": 344,
+        "chars_per_1k_ink": 5.98
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1396,
+        1255,
+        1483
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Driver on-line System and Reports\nYEAR ACTIVATED: 1984 - Revised 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15576,
+        "area_px": 91344,
+        "density": 0.17052,
+        "chars": 87,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1522,
+        677,
+        1545
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4870,
+        "area_px": 11112,
+        "density": 0.43826,
+        "chars": 23,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        252,
+        1552,
+        1496,
+        1708
+      ],
+      "category": "Text",
+      "text": "This system maintains all data on drivers licensed by the Taxi and Limousine Commission to operate yellow medallion cabs, for-hire vehicles, car services and limousines, para-transit ambulettes, as well as unlicensed drivers stopped while operating a vehicle.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 57,
+          "mean": -0.0132,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 43044,
+        "area_px": 194209,
+        "density": 0.22164,
+        "chars": 259,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1743,
+        554,
+        1766
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3743,
+        "area_px": 8184,
+        "density": 0.45736,
+        "chars": 17,
+        "chars_per_1k_ink": 4.54
+      }
+    },
+    {
+      "bbox": [
+        252,
+        1772,
+        1498,
+        1889
+      ],
+      "category": "Text",
+      "text": "Name and address, TLC driver number, state driver number, date of birth, social security number, height, weight, hair color, eye color, race, date license expires, telephone number and status of license.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 32098,
+        "area_px": 146202,
+        "density": 0.21955,
+        "chars": 203,
+        "chars_per_1k_ink": 6.32
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 951,
+    "content": {
+      "n_tokens": 373,
+      "mean": -0.004,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 134,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 814,
+          "token_id": 83,
+          "logprob": -0.5,
+          "text": "t"
+        },
+        {
+          "index": 89,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 813,
+          "token_id": 1111,
+          "logprob": -0.25,
+          "text": "ule"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 336,
+      "mean": -0.048,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 508,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 68,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 154,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 23,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 63,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 116,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 121,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 429,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 440,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 498,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 951,
+      "mean": -0.0196,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 220.08,
+    "std": 83.32,
+    "dark_fraction": 0.13246
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 311893,
+    "rule_px": 0,
+    "covered_px": 298089,
+    "covered_fraction": 0.95574,
+    "uncovered_px": 13804,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          184,
+          1511,
+          275
+        ],
+        "ink_px": 12915
+      },
+      {
+        "bbox": [
+          833,
+          1961,
+          888,
+          1981
+        ],
+        "ink_px": 524
+      }
+    ],
+    "cell_px": 24
+  }
+}

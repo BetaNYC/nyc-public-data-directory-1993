@@ -1,0 +1,713 @@
+{
+  "page": 62,
+  "source_image": "page_0062.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        210,
+        920,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Correction",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1667,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5781,
+        "area_px": 19860,
+        "density": 0.29109,
+        "chars": 32,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        214,
+        334,
+        1094,
+        421
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Cashier/Commissary System\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 12002,
+        "area_px": 77088,
+        "density": 0.15569,
+        "chars": 64,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        214,
+        460,
+        676,
+        484
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 4977,
+        "area_px": 11500,
+        "density": 0.43278,
+        "chars": 23,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        253,
+        490,
+        1515,
+        671
+      ],
+      "category": "Text",
+      "text": "This system maintains accounts in a legal trust for inmates. Inmates are legally entitled to weekly access to their accounts which can be debited either towards credit to another inmate or towards purchase of consumer goods from the commissary. Any balance is paid in cash to inmates upon their release from incarceration.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54348,
+        "area_px": 228410,
+        "density": 0.23794,
+        "chars": 322,
+        "chars_per_1k_ink": 5.92
+      }
+    },
+    {
+      "bbox": [
+        211,
+        710,
+        552,
+        733
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3827,
+        "area_px": 8160,
+        "density": 0.469,
+        "chars": 17,
+        "chars_per_1k_ink": 4.44
+      }
+    },
+    {
+      "bbox": [
+        253,
+        740,
+        1390,
+        800
+      ],
+      "category": "Text",
+      "text": "Inmate reports/statistics, inmates, inmate bank balances, inmate purchases, commissary inventory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16360,
+        "area_px": 68991,
+        "density": 0.23713,
+        "chars": 97,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        208,
+        927,
+        1089,
+        1013
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inmate Information System\nYEAR ACTIVATED: 1979",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11774,
+        "area_px": 76212,
+        "density": 0.15449,
+        "chars": 64,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1051,
+        670,
+        1074
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4680,
+        "area_px": 11016,
+        "density": 0.42484,
+        "chars": 23,
+        "chars_per_1k_ink": 4.91
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1081,
+        1493,
+        1170
+      ],
+      "category": "Text",
+      "text": "To track inmates from admission to discharge as they are moved to courts and hospitals, etc. Maintains case, warrant, identification, classification and other information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28150,
+        "area_px": 110182,
+        "density": 0.25549,
+        "chars": 171,
+        "chars_per_1k_ink": 6.07
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1207,
+        547,
+        1230
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3646,
+        "area_px": 8088,
+        "density": 0.45079,
+        "chars": 17,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1237,
+        1490,
+        1329
+      ],
+      "category": "Text",
+      "text": "Inmate reports/statistics; identification; admission/transfer/discharge: dates, times & locations; cases and warrants; classification; inmate history; housing.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": -0.0121,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 27110,
+        "area_px": 114855,
+        "density": 0.23604,
+        "chars": 159,
+        "chars_per_1k_ink": 5.86
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1456,
+        946,
+        1542
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inmate Infractions\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10194,
+        "area_px": 63858,
+        "density": 0.15964,
+        "chars": 57,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1582,
+        667,
+        1605
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4728,
+        "area_px": 10944,
+        "density": 0.43202,
+        "chars": 23,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1612,
+        1490,
+        1699
+      ],
+      "category": "Text",
+      "text": "To maintain a history of infractions of departmental rules by inmates for determination of classification during current and future incarceration.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24102,
+        "area_px": 109032,
+        "density": 0.22105,
+        "chars": 146,
+        "chars_per_1k_ink": 6.06
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1739,
+        544,
+        1762
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3580,
+        "area_px": 8016,
+        "density": 0.44661,
+        "chars": 17,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1768,
+        1387,
+        1829
+      ],
+      "category": "Text",
+      "text": "Inmates, violent infractions, disciplinary action, inmate reports/statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12396,
+        "area_px": 70494,
+        "density": 0.17584,
+        "chars": 77,
+        "chars_per_1k_ink": 6.21
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 838,
+    "content": {
+      "n_tokens": 258,
+      "mean": -0.0048,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 132,
+          "token_id": 72092,
+          "logprob": -0.625,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 570,
+          "token_id": 41510,
+          "logprob": -0.375,
+          "text": "/dis"
+        },
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 338,
+      "mean": -0.0588,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 21,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 669,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 421,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 541,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 614,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 658,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 797,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 104,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 152,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 273,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 838,
+      "mean": -0.0258,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 228.37,
+    "std": 74.11,
+    "dark_fraction": 0.10092
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 240463,
+    "rule_px": 0,
+    "covered_px": 227655,
+    "covered_fraction": 0.94674,
+    "uncovered_px": 12808,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          183,
+          1503,
+          272
+        ],
+        "ink_px": 12157
+      }
+    ],
+    "cell_px": 24
+  }
+}

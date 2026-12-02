@@ -1,0 +1,537 @@
+{
+  "page": 91,
+  "source_image": "page_0091.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        207,
+        1026,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of General Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1711,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7014,
+        "area_px": 24335,
+        "density": 0.28823,
+        "chars": 38,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        209,
+        301,
+        1486,
+        390
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Mortgage Accounting / Sales Receivable System\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 15523,
+        "area_px": 114632,
+        "density": 0.13542,
+        "chars": 84,
+        "chars_per_1k_ink": 5.41
+      }
+    },
+    {
+      "bbox": [
+        207,
+        428,
+        666,
+        452
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.2917,
+          "min": -0.875
+        }
+      },
+      "ink": {
+        "ink_px": 4938,
+        "area_px": 11600,
+        "density": 0.42569,
+        "chars": 27,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        247,
+        458,
+        1461,
+        613
+      ],
+      "category": "Text",
+      "text": "This system bills for mortgages created as a result of sales conducted by the Division of Real Property. Bills are sent monthly. Late charges, if applicable, are calculated monthly and dunning letters are sent. Also tracks receivables resulting from DRP sales, and records defaults.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 49762,
+        "area_px": 191100,
+        "density": 0.2604,
+        "chars": 282,
+        "chars_per_1k_ink": 5.67
+      }
+    },
+    {
+      "bbox": [
+        207,
+        647,
+        544,
+        671
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3918,
+        "area_px": 8525,
+        "density": 0.45959,
+        "chars": 21,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        245,
+        677,
+        1479,
+        802
+      ],
+      "category": "Text",
+      "text": "Mortgagee descriptive data; premise data; mortgage financial terms; current mortgage balances; billing and payment history; current receivable balances; enforcement data; multiple-property data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 35005,
+        "area_px": 155625,
+        "density": 0.22493,
+        "chars": 194,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        204,
+        897,
+        1473,
+        984
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Integrated Property Information System (IPIS)\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15413,
+        "area_px": 112552,
+        "density": 0.13694,
+        "chars": 84,
+        "chars_per_1k_ink": 5.45
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1021,
+        662,
+        1045
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4867,
+        "area_px": 11550,
+        "density": 0.42139,
+        "chars": 27,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1051,
+        1498,
+        1396
+      ],
+      "category": "Text",
+      "text": "This system tracks an inventory of City-owned and City Interest properties. Tracks various DRP and non-DRP processes affecting these properties. Monitors city acquisitions and dispositions. Correlates data with DOF files, Geosupport system, DRP Tenant Accounting system, DRP Mortgage Accounting / Sales Receivable system, and HPD Tenant system, and maintains a file of discrepancies between these files. Maintains a central name index of all people doing business in real estate with the City. Inventories all properties leased-in by the City. Records agency needs and tracks the resolution of those needs. Supports the City Land Committee meeting schedule.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 128,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 114256,
+        "area_px": 437460,
+        "density": 0.26118,
+        "chars": 657,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1430,
+        539,
+        1453
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3688,
+        "area_px": 8112,
+        "density": 0.45464,
+        "chars": 21,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        239,
+        1459,
+        1473,
+        1833
+      ],
+      "category": "Text",
+      "text": "Property descriptive data; district data; land use regulation data; zoning data; inspection data; management data; actions required; address data; deed data; Fee Title (ownership) data; In Rem process data; condemnation data; negotiated purchase data; other acquisition data; auction data; negotiated sale data; release data; other disposition data; lease-out data; lease-in data; lease enforcement data; restrictions on use; pre-closing obligations; restrictive covenants; easements; jurisdiction/assignments & surrenders; City Land Committee requests and meeting history; use data; office data; ulurp data; appraisal data; fencing requests and actions; agency needs; central name index; Dept. of Finance data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 144,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 120739,
+        "area_px": 465630,
+        "density": 0.2593,
+        "chars": 711,
+        "chars_per_1k_ink": 5.89
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 822,
+    "content": {
+      "n_tokens": 426,
+      "mean": -0.0029,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 134,
+          "token_id": 14374,
+          "logprob": -0.875,
+          "text": "###"
+        },
+        {
+          "index": 89,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 229,
+      "mean": -0.0611,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -1.0,
+          "text": "6"
+        },
+        {
+          "index": 144,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 605,
+          "token_id": 15,
+          "logprob": -0.875,
+          "text": "0"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 354,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 55,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 359,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 452,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 664,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 50,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 822,
+      "mean": -0.019,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 209.65,
+    "std": 92.49,
+    "dark_fraction": 0.16785
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 388389,
+    "rule_px": 0,
+    "covered_px": 375123,
+    "covered_fraction": 0.96584,
+    "uncovered_px": 13266,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          223,
+          180,
+          1508,
+          269
+        ],
+        "ink_px": 12855
+      }
+    ],
+    "cell_px": 24
+  }
+}

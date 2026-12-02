@@ -1,0 +1,366 @@
+{
+  "page": 101,
+  "source_image": "page_0101.png",
+  "elements": [
+    {
+      "bbox": [
+        254,
+        212,
+        836,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1528,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5078,
+        "area_px": 17430,
+        "density": 0.29134,
+        "chars": 28,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        213,
+        336,
+        1484,
+        642
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Preventable Disease\n\n**YEAR ACTIVATED:** 1982\n\n**APPLICATION DESCRIPTION**\nA PC-based system for tracking reported information regarding approximately 80 communicable diseases.\n\n**DATABASE CONTENTS**\nPreventable diseases.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0085,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 42919,
+        "area_px": 388969,
+        "density": 0.11034,
+        "chars": 243,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        211,
+        680,
+        1148,
+        829
+      ],
+      "category": "Text",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**\nPublic Health Law Sec. 2805-g(3).\n10 New York Codes Rules & Reg. Sec. 751.9(m).\nCivil Practice Law and Rules Sec. 4504(a).\nHealth Code Sec. 11.07.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 71,
+          "mean": -0.0018,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 29254,
+        "area_px": 140100,
+        "density": 0.20881,
+        "chars": 179,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        207,
+        959,
+        1454,
+        1269
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Sexually Transmitted Disease On-Line System\n\n**YEAR ACTIVATED:** 1984\n\n**APPLICATION DESCRIPTION**\nA syphilis registry, keeping patient histories, including tests, diagnoses, and treatments, for on-line use.\n\n**DATABASE CONTENTS**\nContagious diseases.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45885,
+        "area_px": 386262,
+        "density": 0.11879,
+        "chars": 273,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1304,
+        1143,
+        1515
+      ],
+      "category": "Text",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**\nPublic Health Law Sec. 2805-g(3).\n10 New York Codes Rules & Reg. Sec. 751.9(m).\nCivil Practice Law and Rule Sec. 4504(a).\n10 NYCRR Sec. 2.32.\nHealth Code Sec. 11.07(a)(2).\nPublic Health Law Sec. 2306.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 99,
+          "mean": -0.0101,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 37349,
+        "area_px": 197584,
+        "density": 0.18903,
+        "chars": 233,
+        "chars_per_1k_ink": 6.24
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 481,
+    "content": {
+      "n_tokens": 305,
+      "mean": -0.0053,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 429,
+          "token_id": 18100,
+          "logprob": -0.625,
+          "text": " Rule"
+        },
+        {
+          "index": 464,
+          "token_id": 2376,
+          "logprob": -0.375,
+          "text": ")("
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 83,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 103,
+          "token_id": 32,
+          "logprob": -0.125,
+          "text": "A"
+        },
+        {
+          "index": 178,
+          "token_id": 12676,
+          "logprob": -0.125,
+          "text": "Public"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 103,
+      "mean": -0.0862,
+      "min": -0.875,
+      "p05": -0.6125,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 17,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 250,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 56,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 363,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 146,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 261,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 48,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 62,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 149,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 481,
+      "mean": -0.0221,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.87,
+    "std": 64.09,
+    "dark_fraction": 0.07037
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 173866,
+    "rule_px": 0,
+    "covered_px": 160485,
+    "covered_fraction": 0.92304,
+    "uncovered_px": 13381,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          224,
+          185,
+          1509,
+          274
+        ],
+        "ink_px": 12886
+      },
+      {
+        "bbox": [
+          826,
+          1964,
+          861,
+          1984
+        ],
+        "ink_px": 411
+      }
+    ],
+    "cell_px": 24
+  }
+}

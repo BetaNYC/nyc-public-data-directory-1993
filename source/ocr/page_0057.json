@@ -1,0 +1,453 @@
+{
+  "page": 57,
+  "source_image": "page_0057.png",
+  "elements": [
+    {
+      "bbox": [
+        213,
+        176,
+        377,
+        208
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2116,
+        "area_px": 5478,
+        "density": 0.38627,
+        "chars": 6,
+        "chars_per_1k_ink": 2.84
+      }
+    },
+    {
+      "bbox": [
+        200,
+        219,
+        1000,
+        623
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF CONSUMER AFFAIRS</td></tr><tr><td>42 Broadway</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10004</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 61,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19901,
+        "area_px": 322400,
+        "density": 0.06173,
+        "chars": 147,
+        "chars_per_1k_ink": 7.39
+      }
+    },
+    {
+      "bbox": [
+        1059,
+        221,
+        1598,
+        348
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-487-4400</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1062,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3950,
+        "area_px": 56769,
+        "density": 0.06958,
+        "chars": 69,
+        "chars_per_1k_ink": 17.47
+      }
+    },
+    {
+      "bbox": [
+        1059,
+        384,
+        1598,
+        512
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-487-4197</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3191,
+        "area_px": 57216,
+        "density": 0.05577,
+        "chars": 67,
+        "chars_per_1k_ink": 21.0
+      }
+    },
+    {
+      "bbox": [
+        211,
+        666,
+        523,
+        700
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4121,
+        "area_px": 11025,
+        "density": 0.37379,
+        "chars": 14,
+        "chars_per_1k_ink": 3.4
+      }
+    },
+    {
+      "bbox": [
+        197,
+        747,
+        993,
+        973
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Alfred Curtis</td></tr><tr><td>Director of Computer Service</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10150,
+        "area_px": 180011,
+        "density": 0.05639,
+        "chars": 92,
+        "chars_per_1k_ink": 9.06
+      }
+    },
+    {
+      "bbox": [
+        1055,
+        747,
+        1596,
+        875
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-487-4384</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3890,
+        "area_px": 58179,
+        "density": 0.06686,
+        "chars": 69,
+        "chars_per_1k_ink": 17.74
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1085,
+        621,
+        1118
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5718,
+        "area_px": 14178,
+        "density": 0.4033,
+        "chars": 17,
+        "chars_per_1k_ink": 2.97
+      }
+    },
+    {
+      "bbox": [
+        191,
+        1146,
+        1492,
+        1879
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Consumer Affairs enforces the Consumer Protection Law, City and State weights and measures statutes, and licenses 82 types of businesses and activities as part of its responsibility to protect consumers. The Department also conducts research on and educates the public about consumer issues and resolves consumer complaints.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": -0.0018,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 37485,
+        "area_px": 945914,
+        "density": 0.03963,
+        "chars": 375,
+        "chars_per_1k_ink": 10.0
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 593,
+    "content": {
+      "n_tokens": 278,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 589,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.0704,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 328,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 226,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 318,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 491,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 138,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 215,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 293,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 497,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.375,
+          "text": "Caption"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 593,
+      "mean": -0.0219,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.02,
+    "std": 50.5,
+    "dark_fraction": 0.04325
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 100867,
+    "rule_px": 9546,
+    "covered_px": 90522,
+    "covered_fraction": 0.99125,
+    "uncovered_px": 799,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

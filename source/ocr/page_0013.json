@@ -1,0 +1,472 @@
+{
+  "page": 13,
+  "source_image": "page_0013.png",
+  "elements": [
+    {
+      "bbox": [
+        639,
+        181,
+        1064,
+        206
+      ],
+      "category": "Title",
+      "text": "SAMPLE APPEALS LETTER",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4259,
+        "area_px": 11024,
+        "density": 0.38634,
+        "chars": 21,
+        "chars_per_1k_ink": 4.93
+      }
+    },
+    {
+      "bbox": [
+        192,
+        381,
+        801,
+        544
+      ],
+      "category": "Text",
+      "text": "Name of Agency Appeals Officer\nName of Agency\nAgency Address",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": -0.0312,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 8642,
+        "area_px": 96596,
+        "density": 0.08947,
+        "chars": 60,
+        "chars_per_1k_ink": 6.94
+      }
+    },
+    {
+      "bbox": [
+        392,
+        646,
+        1059,
+        675
+      ],
+      "category": "Text",
+      "text": "Re: Appeal of FOIL Determination",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5664,
+        "area_px": 19920,
+        "density": 0.28434,
+        "chars": 32,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        190,
+        783,
+        448,
+        814
+      ],
+      "category": "Text",
+      "text": "Dear ______:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 938,
+        "area_px": 7648,
+        "density": 0.12265,
+        "chars": 12,
+        "chars_per_1k_ink": 12.79
+      }
+    },
+    {
+      "bbox": [
+        188,
+        847,
+        1501,
+        1008
+      ],
+      "category": "Text",
+      "text": "I hereby appeal the denial of access regarding my request, which was made on ________ (date) and sent to ________ (name of records access officer).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": -0.0117,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 19104,
+        "area_px": 208170,
+        "density": 0.09177,
+        "chars": 147,
+        "chars_per_1k_ink": 7.69
+      }
+    },
+    {
+      "bbox": [
+        188,
+        1044,
+        1501,
+        1142
+      ],
+      "category": "Text",
+      "text": "The records that were denied include: ________ (enumerate the records that were denied).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0074,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12011,
+        "area_px": 125930,
+        "density": 0.09538,
+        "chars": 88,
+        "chars_per_1k_ink": 7.33
+      }
+    },
+    {
+      "bbox": [
+        185,
+        1180,
+        1501,
+        1475
+      ],
+      "category": "Text",
+      "text": "As required by the Freedom of Information Law, the person or body designated to determine appeals is required to respond within 10 business days of the receipt of an appeal. If the records are denied on appeal, the law requires that I be provided with a written explanation of the reasons for further denial.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 42634,
+        "area_px": 380360,
+        "density": 0.11209,
+        "chars": 308,
+        "chars_per_1k_ink": 7.22
+      }
+    },
+    {
+      "bbox": [
+        591,
+        1512,
+        1015,
+        1878
+      ],
+      "category": "Picture",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": null
+      },
+      "ink": {
+        "ink_px": 7976,
+        "area_px": 154874,
+        "density": 0.0515,
+        "chars": 0,
+        "chars_per_1k_ink": 0.0
+      }
+    },
+    {
+      "bbox": [
+        812,
+        1948,
+        872,
+        1974
+      ],
+      "category": "Page-footer",
+      "text": "xii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 433,
+        "area_px": 1647,
+        "density": 0.2629,
+        "chars": 3,
+        "chars_per_1k_ink": 6.93
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 459,
+    "content": {
+      "n_tokens": 139,
+      "mean": -0.009,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 80,
+          "token_id": 675,
+          "logprob": -0.375,
+          "text": "Name"
+        },
+        {
+          "index": 218,
+          "token_id": 563,
+          "logprob": -0.375,
+          "text": "__"
+        },
+        {
+          "index": 165,
+          "token_id": 2974,
+          "logprob": -0.25,
+          "text": ":\""
+        },
+        {
+          "index": 164,
+          "token_id": 32671,
+          "logprob": -0.125,
+          "text": " ______"
+        },
+        {
+          "index": 281,
+          "token_id": 76569,
+          "logprob": -0.125,
+          "text": "enumerate"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 187,
+      "mean": -0.0602,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 24,
+          "logprob": -0.75,
+          "text": "9"
+        },
+        {
+          "index": 151,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 313,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 93,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 103,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 146,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 18,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 190,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 6,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 47,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 98,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 459,
+      "mean": -0.0275,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.11,
+    "std": 50.68,
+    "dark_fraction": 0.04461
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 104063,
+    "rule_px": 2252,
+    "covered_px": 101661,
+    "covered_fraction": 0.99853,
+    "uncovered_px": 150,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

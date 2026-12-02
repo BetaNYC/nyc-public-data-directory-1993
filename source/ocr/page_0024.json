@@ -1,0 +1,737 @@
+{
+  "page": 24,
+  "source_image": "page_0024.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        207,
+        881,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1597,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5422,
+        "area_px": 19840,
+        "density": 0.27329,
+        "chars": 31,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        207,
+        269,
+        1096,
+        358
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: BIS-Permit Issuance Module\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0272,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 11671,
+        "area_px": 80730,
+        "density": 0.14457,
+        "chars": 65,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        207,
+        395,
+        663,
+        420
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 4612,
+        "area_px": 11986,
+        "density": 0.38478,
+        "chars": 23,
+        "chars_per_1k_ink": 4.99
+      }
+    },
+    {
+      "bbox": [
+        247,
+        425,
+        1489,
+        518
+      ],
+      "category": "Text",
+      "text": "Permits for new construction, alterations, demolitions, equipment use, foundations and signs are issued in this module. All remaining fees and civil penalties are collected here.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28999,
+        "area_px": 117782,
+        "density": 0.24621,
+        "chars": 178,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        207,
+        552,
+        542,
+        576
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3610,
+        "area_px": 8475,
+        "density": 0.42596,
+        "chars": 17,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        245,
+        581,
+        1492,
+        706
+      ],
+      "category": "Text",
+      "text": "Building modifications/repairs, building licenses, building demolitions, building constructions, building code inspections/ violations, building applications/certificates/permits, finance licenses/permits, fee collections/accounting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": -0.0089,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 39647,
+        "area_px": 158508,
+        "density": 0.25013,
+        "chars": 233,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        204,
+        768,
+        1133,
+        856
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: BIS-Plan Examinations Module\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11843,
+        "area_px": 83304,
+        "density": 0.14217,
+        "chars": 67,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        204,
+        894,
+        659,
+        918
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4622,
+        "area_px": 11475,
+        "density": 0.40279,
+        "chars": 23,
+        "chars_per_1k_ink": 4.98
+      }
+    },
+    {
+      "bbox": [
+        243,
+        924,
+        1471,
+        1043
+      ],
+      "category": "Text",
+      "text": "In this module, items required to satisfy the plan examination are tracked and recorded. Applications can be approved for permit(s) at this time, or rejected until all necessary documentation is in order.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 38,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 32750,
+        "area_px": 148680,
+        "density": 0.22027,
+        "chars": 204,
+        "chars_per_1k_ink": 6.23
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1081,
+        538,
+        1105
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3496,
+        "area_px": 8425,
+        "density": 0.41496,
+        "chars": 17,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1110,
+        1427,
+        1296
+      ],
+      "category": "Text",
+      "text": "Building applications/certificates/permits, building demolitions, building constructions, building modifications/ repairs, city planning licenses/permits, city streets/ addresses/zoning/election districts/political subdivisions/ community boards, land use, landmark sites, landmark structures, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 52108,
+        "area_px": 223652,
+        "density": 0.23299,
+        "chars": 315,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1360,
+        1289,
+        1449
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: BIS-Property Profile Tracking Module\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13287,
+        "area_px": 98370,
+        "density": 0.13507,
+        "chars": 75,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1487,
+        655,
+        1511
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4447,
+        "area_px": 11350,
+        "density": 0.39181,
+        "chars": 23,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1516,
+        1487,
+        1641
+      ],
+      "category": "Text",
+      "text": "This module tracks a wide variety of information for every building in the five boroughs, including geographical data, all applications processed and permits received, violations, ownership data, landmarks designations, land use and finance data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": -0.0029,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 38704,
+        "area_px": 158760,
+        "density": 0.24379,
+        "chars": 246,
+        "chars_per_1k_ink": 6.36
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1675,
+        535,
+        1698
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3479,
+        "area_px": 8016,
+        "density": 0.43401,
+        "chars": 17,
+        "chars_per_1k_ink": 4.89
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1703,
+        1485,
+        1893
+      ],
+      "category": "Text",
+      "text": "Building applications/certificates/permits, building constructions, building code inspections/violations, building demolitions, building modifications/repairs, address directory, geographics/maps, land use, landmark sites, landmark structures, management reporting, city owned properties, property owners.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": -0.0045,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 50785,
+        "area_px": 239020,
+        "density": 0.21247,
+        "chars": 305,
+        "chars_per_1k_ink": 6.01
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 931,
+    "content": {
+      "n_tokens": 354,
+      "mean": -0.006,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 134,
+          "token_id": 72092,
+          "logprob": -0.75,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 89,
+          "token_id": 87201,
+          "logprob": -0.625,
+          "text": "YEAR"
+        },
+        {
+          "index": 297,
+          "token_id": 26557,
+          "logprob": -0.25,
+          "text": " violations"
+        },
+        {
+          "index": 316,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        },
+        {
+          "index": 784,
+          "token_id": 15278,
+          "logprob": -0.125,
+          "text": " ownership"
+        },
+        {
+          "index": 907,
+          "token_id": 44145,
+          "logprob": -0.125,
+          "text": "ographics"
+        },
+        {
+          "index": 908,
+          "token_id": 36793,
+          "logprob": -0.125,
+          "text": "/maps"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 335,
+      "mean": -0.0567,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 22,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 48,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 494,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 625,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 260,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 431,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 511,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 696,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 931,
+      "mean": -0.0228,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 217.34,
+    "std": 85.6,
+    "dark_fraction": 0.13869
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 321879,
+    "rule_px": 0,
+    "covered_px": 309482,
+    "covered_fraction": 0.96149,
+    "uncovered_px": 12397,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          222,
+          180,
+          1500,
+          288
+        ],
+        "ink_px": 12096
+      }
+    ],
+    "cell_px": 24
+  }
+}

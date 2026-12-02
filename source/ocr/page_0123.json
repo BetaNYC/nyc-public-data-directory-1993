@@ -1,0 +1,394 @@
+{
+  "page": 123,
+  "source_image": "page_0123.png",
+  "elements": [
+    {
+      "bbox": [
+        243,
+        206,
+        1039,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of Management and Budget",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7136,
+        "area_px": 24893,
+        "density": 0.28667,
+        "chars": 39,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        203,
+        364,
+        681,
+        452
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: CAPIS\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": -0.0078,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 8659,
+        "area_px": 42328,
+        "density": 0.20457,
+        "chars": 44,
+        "chars_per_1k_ink": 5.08
+      }
+    },
+    {
+      "bbox": [
+        203,
+        491,
+        1094,
+        515
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION and DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": -0.0208,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 9369,
+        "area_px": 22425,
+        "density": 0.41779,
+        "chars": 45,
+        "chars_per_1k_ink": 4.8
+      }
+    },
+    {
+      "bbox": [
+        241,
+        520,
+        1473,
+        706
+      ],
+      "category": "Text",
+      "text": "The Capital Information Systems, CAPIS, is software for developing and maintaining the City's Capital Commitment Plan, the Request, Executive and Adopted Budgets and the three-year Capital Program. Bi-annually CAPIS produces the City's Ten Year Capital Plan which sets forth the City's programmatic goals for capital improvement.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": -0.0019,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 58705,
+        "area_px": 232441,
+        "density": 0.25256,
+        "chars": 329,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        238,
+        738,
+        1492,
+        1018
+      ],
+      "category": "Text",
+      "text": "CAPIS is a CICS (Customer Information and Control System) online system. Application programs are written in command level COBOL, and many call modules or routines are assembler macros. Within CAPIS there are two subsystems, the Design, Award and Construction System (DACS) and the Ten Year Plan. CAPIS includes approximately 100 on-line screens and associated programs, which provide inquiry and update functions to users. In addition to the online system there are 25 to 30 batch programs which support CAPIS and DACS.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 112,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 89718,
+        "area_px": 355465,
+        "density": 0.2524,
+        "chars": 520,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        234,
+        1049,
+        1490,
+        1671
+      ],
+      "category": "Text",
+      "text": "In CAPIS the basic entity is the CAPIS project which contain location, scope, and schedule information along with forecasts of capital commitments from all funding sources. Within each CAPIS project commitment forecast are details called occurrences which represent either a complete capital contract with amount and commitment date or a part of a capital contract. Each detail consists of codes which describe the type of work, the funding (budget line), a date, and the funded amount (City Exempt, Non-exempt, Federal, State or Private. Each CAPIS project has an approval status or Financial Status Code (FSC). A project has approved status if OMB changes the four character FSC to an \"approved\" FSC starting with \"EX\" or \"PL\". When a project is approved CAPIS generates an approved detail equal to the agency's forecast, OMB may elect to change the timing or the amount of the approved detail, thus a CAPIS project may have a variance between the agency's estimates and OMB's approved estimates. CAPIS contains approximately 10,800 approved projects of which 4,500 are active in the current four year program. These active projects contain about 9,000 details or occurrences.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 249,
+          "mean": -0.0035,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 199706,
+        "area_px": 786807,
+        "density": 0.25382,
+        "chars": 1178,
+        "chars_per_1k_ink": 5.9
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 672,
+    "content": {
+      "n_tokens": 456,
+      "mean": -0.0027,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 522,
+          "token_id": 13,
+          "logprob": -0.625,
+          "text": "."
+        },
+        {
+          "index": 433,
+          "token_id": 6644,
+          "logprob": -0.25,
+          "text": " contain"
+        },
+        {
+          "index": 84,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 130,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 182,
+          "token_id": 11220,
+          "logprob": -0.125,
+          "text": " developing"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 124,
+      "mean": -0.0766,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 66,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 101,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 106,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 403,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 23,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 112,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 148,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 391,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 51,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 672,
+      "mean": -0.0166,
+      "min": -1.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 209.94,
+    "std": 92.29,
+    "dark_fraction": 0.16699
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 386389,
+    "rule_px": 0,
+    "covered_px": 373293,
+    "covered_fraction": 0.96611,
+    "uncovered_px": 13096,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          217,
+          179,
+          1502,
+          264
+        ],
+        "ink_px": 12333
+      },
+      {
+        "bbox": [
+          822,
+          1959,
+          876,
+          1979
+        ],
+        "ink_px": 549
+      }
+    ],
+    "cell_px": 24
+  }
+}

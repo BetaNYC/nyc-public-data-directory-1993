@@ -1,0 +1,463 @@
+{
+  "page": 149,
+  "source_image": "page_0149.png",
+  "elements": [
+    {
+      "bbox": [
+        218,
+        177,
+        382,
+        209
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2138,
+        "area_px": 5478,
+        "density": 0.39029,
+        "chars": 6,
+        "chars_per_1k_ink": 2.81
+      }
+    },
+    {
+      "bbox": [
+        205,
+        220,
+        1003,
+        624
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>OFFICE OF THE CITY SHERIFF</td></tr><tr><td>31 Chambers Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20799,
+        "area_px": 325220,
+        "density": 0.06395,
+        "chars": 150,
+        "chars_per_1k_ink": 7.21
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        222,
+        1598,
+        349
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-8730</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4498,
+        "area_px": 56832,
+        "density": 0.07915,
+        "chars": 69,
+        "chars_per_1k_ink": 15.34
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        383,
+        1598,
+        511
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-766-9666</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3441,
+        "area_px": 57276,
+        "density": 0.06008,
+        "chars": 67,
+        "chars_per_1k_ink": 19.47
+      }
+    },
+    {
+      "bbox": [
+        215,
+        666,
+        526,
+        699
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4220,
+        "area_px": 10710,
+        "density": 0.39402,
+        "chars": 14,
+        "chars_per_1k_ink": 3.32
+      }
+    },
+    {
+      "bbox": [
+        201,
+        746,
+        996,
+        972
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Jeannette McNulty</td></tr><tr><td>Executive Assistant to the Sheriff</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11596,
+        "area_px": 181146,
+        "density": 0.06401,
+        "chars": 102,
+        "chars_per_1k_ink": 8.8
+      }
+    },
+    {
+      "bbox": [
+        1057,
+        746,
+        1596,
+        874
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-8734</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4290,
+        "area_px": 57921,
+        "density": 0.07407,
+        "chars": 69,
+        "chars_per_1k_ink": 16.08
+      }
+    },
+    {
+      "bbox": [
+        212,
+        1082,
+        625,
+        1115
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5735,
+        "area_px": 13761,
+        "density": 0.41676,
+        "chars": 17,
+        "chars_per_1k_ink": 2.96
+      }
+    },
+    {
+      "bbox": [
+        196,
+        1144,
+        1493,
+        1876
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Sheriff is authorized to make collections resulting from Civil and Supreme Court proceedings and governmental agency actions. The primary function of the office is to serve as the chief collection entity for the City of New York in order to recover significant public sector debt.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": -0.0042,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 32306,
+        "area_px": 949569,
+        "density": 0.03402,
+        "chars": 317,
+        "chars_per_1k_ink": 9.81
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 587,
+    "content": {
+      "n_tokens": 272,
+      "mean": -0.0009,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 583,
+          "token_id": 29,
+          "logprob": -0.25,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.0656,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 140,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 145,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 329,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 386,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 54,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 291,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 456,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.375,
+          "text": "Caption"
+        },
+        {
+          "index": 43,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 151,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 587,
+      "mean": -0.0209,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.4,
+    "std": 49.76,
+    "dark_fraction": 0.04146
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 97477,
+    "rule_px": 7494,
+    "covered_px": 89023,
+    "covered_fraction": 0.98933,
+    "uncovered_px": 960,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          824,
+          1959,
+          878,
+          1980
+        ],
+        "ink_px": 400
+      }
+    ],
+    "cell_px": 24
+  }
+}

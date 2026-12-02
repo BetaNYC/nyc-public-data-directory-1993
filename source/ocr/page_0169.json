@@ -1,0 +1,376 @@
+{
+  "page": 169,
+  "source_image": "page_0169.png",
+  "elements": [
+    {
+      "bbox": [
+        262,
+        209,
+        1006,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Youth Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6555,
+        "area_px": 22260,
+        "density": 0.29447,
+        "chars": 36,
+        "chars_per_1k_ink": 5.49
+      }
+    },
+    {
+      "bbox": [
+        220,
+        333,
+        1422,
+        421
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Youth Services Integrated Database (YBID)\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0163,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 15157,
+        "area_px": 106622,
+        "density": 0.14216,
+        "chars": 80,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        220,
+        459,
+        684,
+        483
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5130,
+        "area_px": 11575,
+        "density": 0.4432,
+        "chars": 23,
+        "chars_per_1k_ink": 4.48
+      }
+    },
+    {
+      "bbox": [
+        260,
+        489,
+        1466,
+        700
+      ],
+      "category": "Text",
+      "text": "The Department of Youth Services Integrated Database is a series of interconnected systems that track approximately 700 contracts from the RFP process through negotiation and registration, and continues throughout the life of the document. All information both fiscal and programmatic is stored. The system tracks both in-house and contract agency fiscal affairs.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 63384,
+        "area_px": 255036,
+        "density": 0.24853,
+        "chars": 363,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        218,
+        739,
+        559,
+        763
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3834,
+        "area_px": 8500,
+        "density": 0.45106,
+        "chars": 17,
+        "chars_per_1k_ink": 4.43
+      }
+    },
+    {
+      "bbox": [
+        256,
+        768,
+        1502,
+        923
+      ],
+      "category": "Text",
+      "text": "Financial accounting, management reporting, service contracts, demographic statistics, funding statistics, adolescent programs, child care programs, computer hardware inventory, computer software inventory, education programs, federal/state grants, federal/state reimbursements,",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 49000,
+        "area_px": 193752,
+        "density": 0.2529,
+        "chars": 278,
+        "chars_per_1k_ink": 5.67
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 352,
+    "content": {
+      "n_tokens": 139,
+      "mean": -0.0063,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 136,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 91,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 121,
+      "mean": -0.0692,
+      "min": -0.625,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 50,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 55,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 246,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 107,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 161,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 23,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 112,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 144,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.25,
+          "text": "Page"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 352,
+      "mean": -0.0266,
+      "min": -0.625,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.21,
+    "std": 60.39,
+    "dark_fraction": 0.0618
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 156303,
+    "rule_px": 0,
+    "covered_px": 143060,
+    "covered_fraction": 0.91527,
+    "uncovered_px": 13243,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          232,
+          182,
+          1518,
+          271
+        ],
+        "ink_px": 12633
+      },
+      {
+        "bbox": [
+          836,
+          1959,
+          889,
+          1979
+        ],
+        "ink_px": 548
+      }
+    ],
+    "cell_px": 24
+  }
+}

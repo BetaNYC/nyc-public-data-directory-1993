@@ -1,0 +1,459 @@
+{
+  "page": 151,
+  "source_image": "page_0151.png",
+  "elements": [
+    {
+      "bbox": [
+        217,
+        178,
+        381,
+        211
+      ],
+      "category": "Section-header",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 2156,
+        "area_px": 5644,
+        "density": 0.382,
+        "chars": 6,
+        "chars_per_1k_ink": 2.78
+      }
+    },
+    {
+      "bbox": [
+        205,
+        221,
+        1002,
+        624
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>TAXI AND LIMOUSINE COMMISSION</td></tr><tr><td>221 W. 41st Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10036</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 69,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20557,
+        "area_px": 324012,
+        "density": 0.06345,
+        "chars": 153,
+        "chars_per_1k_ink": 7.44
+      }
+    },
+    {
+      "bbox": [
+        1061,
+        221,
+        1598,
+        350
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-840-4520</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1062,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4741,
+        "area_px": 57850,
+        "density": 0.08195,
+        "chars": 69,
+        "chars_per_1k_ink": 14.55
+      }
+    },
+    {
+      "bbox": [
+        1061,
+        383,
+        1598,
+        511
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-840-5322</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3832,
+        "area_px": 57405,
+        "density": 0.06675,
+        "chars": 67,
+        "chars_per_1k_ink": 17.48
+      }
+    },
+    {
+      "bbox": [
+        214,
+        666,
+        526,
+        701
+      ],
+      "category": "Section-header",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4165,
+        "area_px": 11376,
+        "density": 0.36612,
+        "chars": 14,
+        "chars_per_1k_ink": 3.36
+      }
+    },
+    {
+      "bbox": [
+        201,
+        746,
+        997,
+        973
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Manuel Bu</td></tr><tr><td>Director - Management Information Systems</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11332,
+        "area_px": 182172,
+        "density": 0.0622,
+        "chars": 101,
+        "chars_per_1k_ink": 8.91
+      }
+    },
+    {
+      "bbox": [
+        1057,
+        746,
+        1598,
+        874
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-840-4194</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4441,
+        "area_px": 57921,
+        "density": 0.07667,
+        "chars": 69,
+        "chars_per_1k_ink": 15.54
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1084,
+        625,
+        1117
+      ],
+      "category": "Section-header",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5783,
+        "area_px": 13794,
+        "density": 0.41924,
+        "chars": 17,
+        "chars_per_1k_ink": 2.94
+      }
+    },
+    {
+      "bbox": [
+        196,
+        1145,
+        1493,
+        1877
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The New York City Taxi and Limousine Commission licenses and regulates medallion taxicabs, for-hire vehicles and companies (bases), wheelchair-accessible vans, and the drivers of these vehicles. The Commission makes and enforces rules and regulations that govern these industries to safeguard the riding public from dishonest or unprofessional conduct by drivers, and to promote safe, clean, readily available, and reputable transportation services.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 95,
+          "mean": -0.0026,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 48597,
+        "area_px": 949569,
+        "density": 0.05118,
+        "chars": 482,
+        "chars_per_1k_ink": 9.92
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 630,
+    "content": {
+      "n_tokens": 312,
+      "mean": -0.002,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 35,
+          "token_id": 1890,
+          "logprob": -0.375,
+          "text": "AG"
+        },
+        {
+          "index": 626,
+          "token_id": 29,
+          "logprob": -0.25,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 186,
+      "mean": -0.0692,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 49,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 44,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 153,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 289,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 294,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 328,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 338,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 28,
+          "token_id": 9620,
+          "logprob": -0.5,
+          "text": "Section"
+        },
+        {
+          "index": 148,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 159,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 299,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 630,
+      "mean": -0.0214,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 241.16,
+    "std": 54.07,
+    "dark_fraction": 0.04949
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 114926,
+    "rule_px": 8328,
+    "covered_px": 105604,
+    "covered_fraction": 0.99068,
+    "uncovered_px": 994,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

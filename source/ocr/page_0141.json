@@ -1,0 +1,682 @@
+{
+  "page": 141,
+  "source_image": "page_0141.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        217,
+        897,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Probation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5652,
+        "area_px": 18618,
+        "density": 0.30358,
+        "chars": 31,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        215,
+        341,
+        1240,
+        429
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Differential Supervision Program\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 13523,
+        "area_px": 91136,
+        "density": 0.14838,
+        "chars": 71,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        213,
+        468,
+        677,
+        491
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5066,
+        "area_px": 11136,
+        "density": 0.45492,
+        "chars": 23,
+        "chars_per_1k_ink": 4.54
+      }
+    },
+    {
+      "bbox": [
+        253,
+        498,
+        1498,
+        616
+      ],
+      "category": "Text",
+      "text": "This is a case tracking system for sixty thousand probationers under supervision by the Department. The system tracks probationer demographics data, risks assessment, rearrests, violations and outcome data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 36775,
+        "area_px": 148036,
+        "density": 0.24842,
+        "chars": 206,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        213,
+        655,
+        554,
+        678
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3898,
+        "area_px": 8208,
+        "density": 0.4749,
+        "chars": 17,
+        "chars_per_1k_ink": 4.36
+      }
+    },
+    {
+      "bbox": [
+        253,
+        685,
+        1508,
+        777
+      ],
+      "category": "Text",
+      "text": "Case tracking of probationers under supervision, probationer demographics data, rearrest data, violation data, outcome data, risk assessment, drug usage, early discharge data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 30517,
+        "area_px": 116622,
+        "density": 0.26167,
+        "chars": 175,
+        "chars_per_1k_ink": 5.73
+      }
+    },
+    {
+      "bbox": [
+        211,
+        810,
+        671,
+        833
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIAL PROVISIONS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4691,
+        "area_px": 11040,
+        "density": 0.42491,
+        "chars": 23,
+        "chars_per_1k_ink": 4.9
+      }
+    },
+    {
+      "bbox": [
+        253,
+        841,
+        1106,
+        865
+      ],
+      "category": "Text",
+      "text": "9 NYCRR Sec. 350.11 and 9 NYCRR Sec. 351.8.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6672,
+        "area_px": 21325,
+        "density": 0.31287,
+        "chars": 43,
+        "chars_per_1k_ink": 6.44
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1025,
+        1032,
+        1113
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Central Placement Unit\nYEAR ACTIVATED: 1991",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11315,
+        "area_px": 73336,
+        "density": 0.15429,
+        "chars": 61,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1152,
+        671,
+        1175
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4737,
+        "area_px": 11112,
+        "density": 0.4263,
+        "chars": 23,
+        "chars_per_1k_ink": 4.86
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1182,
+        1506,
+        1273
+      ],
+      "category": "Text",
+      "text": "This system administers the utilization of drug treatment slots by automatically matching probationer needs profile against available treatment slots that correspond to those needs.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31747,
+        "area_px": 115736,
+        "density": 0.27431,
+        "chars": 181,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1307,
+        547,
+        1330
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3831,
+        "area_px": 8500,
+        "density": 0.45071,
+        "chars": 17,
+        "chars_per_1k_ink": 4.44
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1337,
+        1472,
+        1429
+      ],
+      "category": "Text",
+      "text": "Probationer drug treatment needs profile, drug treatment slot availability, automated matching of needs profile to slot availability, treatment provider services profile.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 29889,
+        "area_px": 114018,
+        "density": 0.26214,
+        "chars": 170,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1463,
+        666,
+        1486
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIAL PROVISIONS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4908,
+        "area_px": 10992,
+        "density": 0.44651,
+        "chars": 23,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1495,
+        461,
+        1518
+      ],
+      "category": "Text",
+      "text": "42 CFR 2.1.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1586,
+        "area_px": 5208,
+        "density": 0.30453,
+        "chars": 11,
+        "chars_per_1k_ink": 6.94
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 762,
+    "content": {
+      "n_tokens": 222,
+      "mean": -0.0039,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 130,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 85,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 313,
+      "mean": -0.0511,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 49,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 117,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 221,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 616,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 112,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 139,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 150,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 260,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 762,
+      "mean": -0.0231,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.02,
+    "std": 69.61,
+    "dark_fraction": 0.08541
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 207894,
+    "rule_px": 0,
+    "covered_px": 194807,
+    "covered_fraction": 0.93705,
+    "uncovered_px": 13087,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          192,
+          1512,
+          280
+        ],
+        "ink_px": 12330
+      },
+      {
+        "bbox": [
+          828,
+          1970,
+          882,
+          1991
+        ],
+        "ink_px": 536
+      }
+    ],
+    "cell_px": 24
+  }
+}

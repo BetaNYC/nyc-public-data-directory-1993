@@ -1,0 +1,446 @@
+{
+  "page": 18,
+  "source_image": "page_0018.png",
+  "elements": [
+    {
+      "bbox": [
+        236,
+        189,
+        401,
+        221
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2150,
+        "area_px": 5478,
+        "density": 0.39248,
+        "chars": 6,
+        "chars_per_1k_ink": 2.79
+      }
+    },
+    {
+      "bbox": [
+        223,
+        232,
+        1022,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT FOR THE AGING</td></tr><tr><td>2 Lafayette Street, 7th Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 64,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21092,
+        "area_px": 322803,
+        "density": 0.06534,
+        "chars": 159,
+        "chars_per_1k_ink": 7.54
+      }
+    },
+    {
+      "bbox": [
+        1081,
+        232,
+        1621,
+        358
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-442-1322</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4159,
+        "area_px": 57216,
+        "density": 0.07269,
+        "chars": 69,
+        "chars_per_1k_ink": 16.59
+      }
+    },
+    {
+      "bbox": [
+        1081,
+        392,
+        1621,
+        520
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-442-1096</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3401,
+        "area_px": 57663,
+        "density": 0.05898,
+        "chars": 67,
+        "chars_per_1k_ink": 19.7
+      }
+    },
+    {
+      "bbox": [
+        233,
+        673,
+        544,
+        707
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4160,
+        "area_px": 10920,
+        "density": 0.38095,
+        "chars": 14,
+        "chars_per_1k_ink": 3.37
+      }
+    },
+    {
+      "bbox": [
+        219,
+        753,
+        1018,
+        977
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Helene Wolff</td></tr><tr><td>Director of Public Affairs</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10812,
+        "area_px": 181026,
+        "density": 0.05973,
+        "chars": 89,
+        "chars_per_1k_ink": 8.23
+      }
+    },
+    {
+      "bbox": [
+        1077,
+        753,
+        1615,
+        879
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-442-1111</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4413,
+        "area_px": 57728,
+        "density": 0.07644,
+        "chars": 69,
+        "chars_per_1k_ink": 15.64
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1086,
+        642,
+        1120
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5976,
+        "area_px": 14904,
+        "density": 0.40097,
+        "chars": 17,
+        "chars_per_1k_ink": 2.84
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1148,
+        1509,
+        1874
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department for the Aging helps improve the quality of life for older residents of New York City. Under the Federal Older Americans Act, the State Community Services for the Elderly Program, and with significant City support, the Department promotes and coordinates the development and provision of accessible services for older persons, and serves as their advocate. Both directly and through contracts with community agencies, the Department supports a broad range of services to help maintain the independence and participation of older people. These services include nutrition, home care, care management, transportation, legal services, employment services, assistance to crime victims, information and referral, and health promotion. The Department monitors the quality, cost, and volume of services to older persons.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 152,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 85944,
+        "area_px": 946242,
+        "density": 0.09083,
+        "chars": 859,
+        "chars_per_1k_ink": 9.99
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 679,
+    "content": {
+      "n_tokens": 363,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0598,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 153,
+          "token_id": 16,
+          "logprob": -0.875,
+          "text": "1"
+        },
+        {
+          "index": 218,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 397,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 22,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 142,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 283,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 288,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        },
+        {
+          "index": 43,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 54,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 293,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 679,
+      "mean": -0.0162,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.42,
+    "std": 60.3,
+    "dark_fraction": 0.06549
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 151238,
+    "rule_px": 8478,
+    "covered_px": 142107,
+    "covered_fraction": 0.99543,
+    "uncovered_px": 653,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

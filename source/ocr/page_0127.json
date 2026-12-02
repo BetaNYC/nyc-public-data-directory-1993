@@ -1,0 +1,348 @@
+{
+  "page": 127,
+  "source_image": "page_0127.png",
+  "elements": [
+    {
+      "bbox": [
+        264,
+        212,
+        1303,
+        240
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Dept. of M. Health, M. Retard. & Alco. Ser.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7708,
+        "area_px": 30102,
+        "density": 0.25606,
+        "chars": 51,
+        "chars_per_1k_ink": 6.62
+      }
+    },
+    {
+      "bbox": [
+        223,
+        337,
+        1264,
+        799
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Expenditure by Contract\n\n**YEAR ACTIVATED:** Fiscal 1988\n\n**APPLICATION DESCRIPTION**\nTracks monthly expenditures of contract agencies.\n\n**DATABASE CONTENTS**\nFinancial accounting, Expense budget/expenditures.\n\n**APPLICATION NAME:** Mental Hygiene Service Directory\n\n**YEAR ACTIVATED:** Fiscal 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1776,
+          "min": -1.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 81,
+          "mean": -0.0108,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 54830,
+        "area_px": 482560,
+        "density": 0.11362,
+        "chars": 320,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        219,
+        837,
+        1520,
+        1019
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nProfiles service providers by listing type of service rendered, service location, and client demographics.\n\n**DATABASE CONTENTS**\nAddress directory, demographic statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 38,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 34303,
+        "area_px": 239200,
+        "density": 0.14341,
+        "chars": 200,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1113,
+        1497,
+        1394
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Levels of Service by Contract\n\n**YEAR ACTIVATED:** Fiscal 1987\n\n**APPLICATION DESCRIPTION**\nTracks monthly units of service rendered by contract agencies.\n\n**DATABASE CONTENTS**\nAdministrative reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 54,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37454,
+        "area_px": 362240,
+        "density": 0.1034,
+        "chars": 223,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1489,
+        1320,
+        1795
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Budget by Contract\n\n**YEAR ACTIVATED:** Fiscal 1986\n\n**APPLICATION DESCRIPTION**\nItemizes dollar amounts from each funding source that contributes to a contract.\n\n**DATABASE CONTENTS**\nService contracts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37355,
+        "area_px": 340340,
+        "density": 0.10976,
+        "chars": 225,
+        "chars_per_1k_ink": 6.02
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 428,
+    "content": {
+      "n_tokens": 249,
+      "mean": -0.0035,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 101,
+          "token_id": 1699,
+          "logprob": -0.5,
+          "text": "\\n"
+        },
+        {
+          "index": 91,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 114,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 106,
+      "mean": -0.0896,
+      "min": -1.25,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 19,
+          "logprob": -1.25,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 23,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.625,
+          "text": "Page"
+        },
+        {
+          "index": 73,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 80,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 190,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 264,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 178,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 270,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 428,
+      "mean": -0.0254,
+      "min": -1.25,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.91,
+    "std": 65.48,
+    "dark_fraction": 0.07462
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 184807,
+    "rule_px": 0,
+    "covered_px": 171650,
+    "covered_fraction": 0.92881,
+    "uncovered_px": 13157,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          235,
+          185,
+          1521,
+          304
+        ],
+        "ink_px": 12568
+      },
+      {
+        "bbox": [
+          841,
+          1966,
+          895,
+          1986
+        ],
+        "ink_px": 534
+      }
+    ],
+    "cell_px": 24
+  }
+}

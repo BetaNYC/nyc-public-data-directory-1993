@@ -1,0 +1,617 @@
+{
+  "page": 41,
+  "source_image": "page_0041.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        207,
+        966,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1528,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6055,
+        "area_px": 23104,
+        "density": 0.26208,
+        "chars": 35,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        347,
+        330,
+        1488,
+        425
+      ],
+      "category": "Text",
+      "text": "800 feet. Symbols depict properties by use codes defined in the legend with an abbreviated description of the property.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20020,
+        "area_px": 110112,
+        "density": 0.18181,
+        "chars": 119,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        347,
+        457,
+        1486,
+        609
+      ],
+      "category": "Text",
+      "text": "Tax Block and Lot Maps are available as a booklet for each community district (except Staten Island). These publications contain detailed maps at a scale of 1 inch = 250 feet showing block outlines and number, and tax lot outlines and numbers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 50,
+          "mean": -0.0025,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 40764,
+        "area_px": 174040,
+        "density": 0.23422,
+        "chars": 243,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        248,
+        646,
+        1381,
+        708
+      ],
+      "category": "Section-header",
+      "text": "3. Cartographic Files on Floppy Disks--Bytes of the Big Apple (TM)*",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 11252,
+        "area_px": 71757,
+        "density": 0.15681,
+        "chars": 67,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        344,
+        738,
+        1460,
+        890
+      ],
+      "category": "Text",
+      "text": "Tax Block Files in DXF (TM) format for use with microcomputers running DOS. These have tax block outlines, tax block numbers and street names. They can be used with any CAD or mapping software that can import DXF files.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37568,
+        "area_px": 171666,
+        "density": 0.21884,
+        "chars": 219,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        344,
+        927,
+        1500,
+        1050
+      ],
+      "category": "Text",
+      "text": "Tax Block files in Illustrator 88 (TM) format for use on Apple Macintosh (R) computers. These files have tax block outlines, tax block numbers and street names. They can only be used with Adobe Illustrator 88 (TM)** software.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 53,
+          "mean": -0.0071,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 38268,
+        "area_px": 143049,
+        "density": 0.26752,
+        "chars": 225,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        342,
+        1083,
+        1435,
+        1300
+      ],
+      "category": "Text",
+      "text": "LION Single Line Street Base Map Files in MapInfo (R) format for use with DOS operating system. These files have the city's street geography on seven floppy disks. The files contain street names, address ranges and geographic locations expressed in New York East State Plane Coordinates. These files can only be used with MapInfo (R)*** software.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 60697,
+        "area_px": 238483,
+        "density": 0.25451,
+        "chars": 346,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        342,
+        1333,
+        1482,
+        1395
+      ],
+      "category": "List-item",
+      "text": "* Bytes of the Big Apple is a trademark of the Department of City Planning.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12294,
+        "area_px": 72198,
+        "density": 0.17028,
+        "chars": 75,
+        "chars_per_1k_ink": 6.1
+      }
+    },
+    {
+      "bbox": [
+        342,
+        1395,
+        1414,
+        1425
+      ],
+      "category": "List-item",
+      "text": "** Illustrator 88 is a trademark of Adobe System, Inc.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8673,
+        "area_px": 33418,
+        "density": 0.25953,
+        "chars": 54,
+        "chars_per_1k_ink": 6.23
+      }
+    },
+    {
+      "bbox": [
+        342,
+        1427,
+        1377,
+        1490
+      ],
+      "category": "List-item",
+      "text": "*** MapInfo is a registered trademark of the MapInfo Corporation.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10783,
+        "area_px": 65583,
+        "density": 0.16442,
+        "chars": 65,
+        "chars_per_1k_ink": 6.03
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1585,
+        1491,
+        1674
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: LAND USE MANAGEMENT INFORMATION SYSTEM (LUMIS)\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": -0.0104,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 16255,
+        "area_px": 116370,
+        "density": 0.13968,
+        "chars": 85,
+        "chars_per_1k_ink": 5.23
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1713,
+        675,
+        1737
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4661,
+        "area_px": 11376,
+        "density": 0.40972,
+        "chars": 24,
+        "chars_per_1k_ink": 5.15
+      }
+    },
+    {
+      "bbox": [
+        239,
+        1742,
+        1482,
+        1835
+      ],
+      "category": "Text",
+      "text": "LUMIS tracks ULURP and non-ULURP applications from receipt by the Department of City Planning through final review by the City Planning Commission, City Council and the Mayor.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28793,
+        "area_px": 117406,
+        "density": 0.24524,
+        "chars": 175,
+        "chars_per_1k_ink": 6.08
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 851,
+    "content": {
+      "n_tokens": 378,
+      "mean": -0.0036,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 221,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 377,
+          "token_id": 61594,
+          "logprob": -0.375,
+          "text": "intosh"
+        },
+        {
+          "index": 725,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 176,
+          "token_id": 1372,
+          "logprob": -0.125,
+          "text": " number"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 279,
+      "mean": -0.0533,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 17,
+          "token_id": 21,
+          "logprob": -1.0,
+          "text": "6"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 551,
+          "token_id": 852,
+          "logprob": -0.75,
+          "text": "List"
+        },
+        {
+          "index": 420,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 699,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 123,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 247,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 592,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 22,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 49,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 60,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 851,
+      "mean": -0.0192,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 219.23,
+    "std": 83.99,
+    "dark_fraction": 0.13281
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 308728,
+    "rule_px": 0,
+    "covered_px": 296067,
+    "covered_fraction": 0.95899,
+    "uncovered_px": 12661,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          222,
+          179,
+          1506,
+          269
+        ],
+        "ink_px": 12148
+      }
+    ],
+    "cell_px": 24
+  }
+}

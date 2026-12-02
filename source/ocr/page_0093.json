@@ -1,0 +1,775 @@
+{
+  "page": 93,
+  "source_image": "page_0093.png",
+  "elements": [
+    {
+      "bbox": [
+        251,
+        215,
+        834,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5274,
+        "area_px": 17490,
+        "density": 0.30154,
+        "chars": 28,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        211,
+        339,
+        1193,
+        427
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: PC Network To Link Field Sites\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 12598,
+        "area_px": 87309,
+        "density": 0.14429,
+        "chars": 69,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        209,
+        465,
+        673,
+        489
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5136,
+        "area_px": 11600,
+        "density": 0.44276,
+        "chars": 23,
+        "chars_per_1k_ink": 4.48
+      }
+    },
+    {
+      "bbox": [
+        249,
+        495,
+        1429,
+        556
+      ],
+      "category": "Text",
+      "text": "A system used to capture information on women being served in the department's infant mortality prevention activities.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20958,
+        "area_px": 73098,
+        "density": 0.28671,
+        "chars": 118,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        209,
+        590,
+        550,
+        614
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3971,
+        "area_px": 8550,
+        "density": 0.46444,
+        "chars": 17,
+        "chars_per_1k_ink": 4.28
+      }
+    },
+    {
+      "bbox": [
+        247,
+        620,
+        1494,
+        801
+      ],
+      "category": "Text",
+      "text": "Miscellaneous statistics, housing/population statistics, economic/financial statistics, demographic statistics, program reports, preventable diseases, other, management reporting, health records/reports/statistics, health/confidential, education programs, children/confidential, child care, birth records.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 53,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 55103,
+        "area_px": 226772,
+        "density": 0.24299,
+        "chars": 305,
+        "chars_per_1k_ink": 5.54
+      }
+    },
+    {
+      "bbox": [
+        207,
+        838,
+        766,
+        864
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6194,
+        "area_px": 15066,
+        "density": 0.41112,
+        "chars": 28,
+        "chars_per_1k_ink": 4.52
+      }
+    },
+    {
+      "bbox": [
+        247,
+        868,
+        1124,
+        957
+      ],
+      "category": "Text",
+      "text": "Public Health Law Sec. 2805-g(3)\n10 New York Code Rules & Reg. Sec. 751.9(m).\nCivil Practices Law and Rules Sec. 4504(a).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19035,
+        "area_px": 79807,
+        "density": 0.23851,
+        "chars": 121,
+        "chars_per_1k_ink": 6.36
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1087,
+        1246,
+        1173
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: BPC Code Enforcement - On-Line MF\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12811,
+        "area_px": 90219,
+        "density": 0.142,
+        "chars": 72,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1211,
+        666,
+        1235
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4752,
+        "area_px": 11450,
+        "density": 0.41502,
+        "chars": 23,
+        "chars_per_1k_ink": 4.84
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1241,
+        1427,
+        1301
+      ],
+      "category": "Text",
+      "text": "A system which accesses ownership data at the Department of Finance for Pest Control Billing purposes.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17385,
+        "area_px": 72224,
+        "density": 0.24071,
+        "chars": 102,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1335,
+        544,
+        1358
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3818,
+        "area_px": 8088,
+        "density": 0.47206,
+        "chars": 17,
+        "chars_per_1k_ink": 4.45
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1365,
+        1522,
+        1396
+      ],
+      "category": "Text",
+      "text": "City owned properties, real property ownership, property owners.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11406,
+        "area_px": 40928,
+        "density": 0.27868,
+        "chars": 64,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1522,
+        964,
+        1611
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Daycare Master File\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10754,
+        "area_px": 68040,
+        "density": 0.15805,
+        "chars": 58,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1648,
+        664,
+        1672
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4654,
+        "area_px": 11400,
+        "density": 0.40825,
+        "chars": 23,
+        "chars_per_1k_ink": 4.94
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1676,
+        1427,
+        1739
+      ],
+      "category": "Text",
+      "text": "Includes information regarding day-care centers used in the inspection and regulation of day care centers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17884,
+        "area_px": 75776,
+        "density": 0.23601,
+        "chars": 106,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1773,
+        542,
+        1796
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3645,
+        "area_px": 8040,
+        "density": 0.45336,
+        "chars": 17,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        240,
+        1802,
+        1219,
+        1833
+      ],
+      "category": "Text",
+      "text": "Child care programs, child care, daycare centers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8116,
+        "area_px": 31296,
+        "density": 0.25933,
+        "chars": 49,
+        "chars_per_1k_ink": 6.04
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 914,
+    "content": {
+      "n_tokens": 263,
+      "mean": -0.0029,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 379,
+      "mean": -0.0491,
+      "min": -0.625,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 199,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 204,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 330,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 614,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 838,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 884,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 59,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 377,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 457,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 543,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 914,
+      "mean": -0.0216,
+      "min": -0.625,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 228.55,
+    "std": 74.03,
+    "dark_fraction": 0.09847
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 237215,
+    "rule_px": 0,
+    "covered_px": 223494,
+    "covered_fraction": 0.94216,
+    "uncovered_px": 13721,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          223,
+          192,
+          1507,
+          279
+        ],
+        "ink_px": 12942
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "page": 15,
+  "source_image": "page_0015.png",
+  "elements": [
+    {
+      "bbox": [
+        212,
+        181,
+        1508,
+        274
+      ],
+      "category": "Text",
+      "text": "4. Has the Public Data Directory been useful to you as a research or reference tool? Please describe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12669,
+        "area_px": 123690,
+        "density": 0.10243,
+        "chars": 101,
+        "chars_per_1k_ink": 7.97
+      }
+    },
+    {
+      "bbox": [
+        207,
+        578,
+        1506,
+        671
+      ],
+      "category": "Text",
+      "text": "5. What improvements in the Public Data Directory would you recommend for future editions?",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12672,
+        "area_px": 123785,
+        "density": 0.10237,
+        "chars": 90,
+        "chars_per_1k_ink": 7.1
+      }
+    },
+    {
+      "bbox": [
+        204,
+        975,
+        1504,
+        1204
+      ],
+      "category": "Text",
+      "text": "6. If you have used the Public Data Directory to make requests to City agencies for electronic data, please provide the following information regarding each such request (use extra sheets if necessary):",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 27386,
+        "area_px": 300531,
+        "density": 0.09113,
+        "chars": 202,
+        "chars_per_1k_ink": 7.38
+      }
+    },
+    {
+      "bbox": [
+        403,
+        1240,
+        762,
+        1270
+      ],
+      "category": "List-item",
+      "text": "a. Name of agency",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2337,
+        "area_px": 11191,
+        "density": 0.20883,
+        "chars": 17,
+        "chars_per_1k_ink": 7.27
+      }
+    },
+    {
+      "bbox": [
+        401,
+        1374,
+        805,
+        1399
+      ],
+      "category": "List-item",
+      "text": "b. Name of database",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2791,
+        "area_px": 10556,
+        "density": 0.2644,
+        "chars": 19,
+        "chars_per_1k_ink": 6.81
+      }
+    },
+    {
+      "bbox": [
+        401,
+        1506,
+        962,
+        1535
+      ],
+      "category": "List-item",
+      "text": "c. Nature of data requested",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3735,
+        "area_px": 16920,
+        "density": 0.22074,
+        "chars": 27,
+        "chars_per_1k_ink": 7.23
+      }
+    },
+    {
+      "bbox": [
+        401,
+        1637,
+        1135,
+        1667
+      ],
+      "category": "List-item",
+      "text": "d. Form in which data was requested.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4898,
+        "area_px": 22847,
+        "density": 0.21438,
+        "chars": 36,
+        "chars_per_1k_ink": 7.35
+      }
+    },
+    {
+      "bbox": [
+        486,
+        1704,
+        1282,
+        1800
+      ],
+      "category": "Text",
+      "text": "(i.e., computer tape, disk, printout, or other)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6144,
+        "area_px": 77600,
+        "density": 0.07918,
+        "chars": 47,
+        "chars_per_1k_ink": 7.65
+      }
+    },
+    {
+      "bbox": [
+        821,
+        1938,
+        882,
+        1963
+      ],
+      "category": "Page-footer",
+      "text": "xiv",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 433,
+        "area_px": 1638,
+        "density": 0.26435,
+        "chars": 3,
+        "chars_per_1k_ink": 6.93
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 445,
+    "content": {
+      "n_tokens": 114,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 194,
+      "mean": -0.0528,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 376,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 411,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 186,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 228,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 360,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 29,
+          "token_id": 1178,
+          "logprob": -0.375,
+          "text": "Text"
+        },
+        {
+          "index": 63,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 79,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 445,
+      "mean": -0.023,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 247.28,
+    "std": 41.17,
+    "dark_fraction": 0.02782
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 73189,
+    "rule_px": 0,
+    "covered_px": 73065,
+    "covered_fraction": 0.99831,
+    "uncovered_px": 124,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

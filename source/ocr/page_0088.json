@@ -1,0 +1,446 @@
+{
+  "page": 88,
+  "source_image": "page_0088.png",
+  "elements": [
+    {
+      "bbox": [
+        225,
+        187,
+        389,
+        219
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2066,
+        "area_px": 5412,
+        "density": 0.38174,
+        "chars": 6,
+        "chars_per_1k_ink": 2.9
+      }
+    },
+    {
+      "bbox": [
+        211,
+        229,
+        1015,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF GENERAL SERVICES</td></tr><tr><td>1 Centre Street, Room 1700</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21107,
+        "area_px": 323604,
+        "density": 0.06522,
+        "chars": 162,
+        "chars_per_1k_ink": 7.68
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        229,
+        1614,
+        357
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-7000</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1062,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4069,
+        "area_px": 58308,
+        "density": 0.06978,
+        "chars": 69,
+        "chars_per_1k_ink": 16.96
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        390,
+        1614,
+        520
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-669-4664</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3230,
+        "area_px": 59212,
+        "density": 0.05455,
+        "chars": 67,
+        "chars_per_1k_ink": 20.74
+      }
+    },
+    {
+      "bbox": [
+        222,
+        673,
+        535,
+        706
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3997,
+        "area_px": 10608,
+        "density": 0.37679,
+        "chars": 14,
+        "chars_per_1k_ink": 3.5
+      }
+    },
+    {
+      "bbox": [
+        207,
+        752,
+        1011,
+        979
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Fred Winters</td></tr><tr><td>Director of Communications</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9637,
+        "area_px": 182400,
+        "density": 0.05283,
+        "chars": 89,
+        "chars_per_1k_ink": 9.24
+      }
+    },
+    {
+      "bbox": [
+        1069,
+        752,
+        1608,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-7140</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3657,
+        "area_px": 58953,
+        "density": 0.06203,
+        "chars": 69,
+        "chars_per_1k_ink": 18.87
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1088,
+        633,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5551,
+        "area_px": 14076,
+        "density": 0.39436,
+        "chars": 17,
+        "chars_per_1k_ink": 3.06
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1149,
+        1504,
+        1878
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of General Services purchases supplies and equipment for the City, provides architectural, engineering, and construction services to 14 City agencies, manages agency telephone services, and plans and manages citywide energy conservation efforts. In addition, the Department operates and maintains 41 public buildings, including court facilities; acquires, manages, sells, and leases all City owned non-residential real property; operates the WNYC radio and television stations, and publishes the City Record and Green Book.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 110,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54105,
+        "area_px": 942430,
+        "density": 0.05741,
+        "chars": 571,
+        "chars_per_1k_ink": 10.55
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 637,
+    "content": {
+      "n_tokens": 321,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.074,
+      "min": -0.875,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 154,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 43,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 230,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 385,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 397,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 16,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 143,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 219,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 284,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 322,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 495,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 637,
+      "mean": -0.0214,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 240.68,
+    "std": 54.74,
+    "dark_fraction": 0.05048
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 117083,
+    "rule_px": 8894,
+    "covered_px": 107419,
+    "covered_fraction": 0.99288,
+    "uncovered_px": 770,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

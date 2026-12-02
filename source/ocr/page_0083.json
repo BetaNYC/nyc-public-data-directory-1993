@@ -1,0 +1,543 @@
+{
+  "page": 83,
+  "source_image": "page_0083.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        204,
+        1165,
+        235
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Financial Information Services Agency",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1645,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7964,
+        "area_px": 29472,
+        "density": 0.27022,
+        "chars": 45,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        207,
+        328,
+        1347,
+        416
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Integrated Financial Management System\nYEAR ACTIVATED: 1978",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 14546,
+        "area_px": 100672,
+        "density": 0.14449,
+        "chars": 77,
+        "chars_per_1k_ink": 5.29
+      }
+    },
+    {
+      "bbox": [
+        207,
+        456,
+        667,
+        480
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.4375,
+          "min": -0.875
+        }
+      },
+      "ink": {
+        "ink_px": 5083,
+        "area_px": 11550,
+        "density": 0.44009,
+        "chars": 23,
+        "chars_per_1k_ink": 4.52
+      }
+    },
+    {
+      "bbox": [
+        245,
+        486,
+        1503,
+        704
+      ],
+      "category": "Text",
+      "text": "IFMS monitors the budget and performs all accounting functions for all City of New York agencies; it is the backbone of the City's financial infrastructure. IFMS processes all of the data concerning the City's budgets, accounting and vendor payments, and furnishes the Comptroller with pertinent financial data. Simply described, it is a central computerized general ledger for all City agencies.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 67641,
+        "area_px": 274898,
+        "density": 0.24606,
+        "chars": 396,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        204,
+        738,
+        543,
+        761
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3636,
+        "area_px": 8160,
+        "density": 0.44559,
+        "chars": 17,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        243,
+        767,
+        1501,
+        923
+      ],
+      "category": "Text",
+      "text": "Financial accounting, accounts receivable, accounts payable, capital budget/expenditures, city vendors, capital construction contracts, purchase contracts, service contracts, financial reporting, vendor payments, purchase requisitions/orders, economic/financial statistics, vendor history.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": -0.0026,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 49747,
+        "area_px": 196872,
+        "density": 0.25269,
+        "chars": 289,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1048,
+        1079,
+        1137
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Payroll Management System\nYEAR ACTIVATED: 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12292,
+        "area_px": 78053,
+        "density": 0.15748,
+        "chars": 64,
+        "chars_per_1k_ink": 5.21
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1176,
+        661,
+        1199
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4851,
+        "area_px": 10992,
+        "density": 0.44132,
+        "chars": 23,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1206,
+        1481,
+        1393
+      ],
+      "category": "Text",
+      "text": "PMS is a computerized system that prepares the payroll for all City of New York municipal employees; it provides prompt payment of overtime, other premium and retroactive pay and allows accurate and up-to-date City personnel record keeping. PMS is a central and integrated payroll, timekeeping and personnel system for the entire City of New York.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 67,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 59437,
+        "area_px": 233189,
+        "density": 0.25489,
+        "chars": 347,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1428,
+        538,
+        1451
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3872,
+        "area_px": 8040,
+        "density": 0.48159,
+        "chars": 17,
+        "chars_per_1k_ink": 4.39
+      }
+    },
+    {
+      "bbox": [
+        236,
+        1457,
+        1493,
+        1581
+      ],
+      "category": "Text",
+      "text": "Wage reporting, municipal employees salaries, personnel record, pension payroll, employee transactions, employee overtime, employee attendance, city employee payroll, city employee absence/leave/statistics, address directory, employee absences.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 42612,
+        "area_px": 156364,
+        "density": 0.27252,
+        "chars": 244,
+        "chars_per_1k_ink": 5.73
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 684,
+    "content": {
+      "n_tokens": 286,
+      "mean": -0.0052,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.875,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.5,
+          "text": "YEAR"
+        },
+        {
+          "index": 354,
+          "token_id": 14,
+          "logprob": -0.125,
+          "text": "/"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 231,
+      "mean": -0.0655,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -1.0,
+          "text": "5"
+        },
+        {
+          "index": 140,
+          "token_id": 20,
+          "logprob": -1.0,
+          "text": "5"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 66,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 151,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 299,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 378,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 472,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 61,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 156,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 684,
+      "mean": -0.0254,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 222.42,
+    "std": 80.95,
+    "dark_fraction": 0.12141
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 284782,
+    "rule_px": 0,
+    "covered_px": 271681,
+    "covered_fraction": 0.954,
+    "uncovered_px": 13101,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          220,
+          176,
+          1504,
+          264
+        ],
+        "ink_px": 12258
+      }
+    ],
+    "cell_px": 24
+  }
+}

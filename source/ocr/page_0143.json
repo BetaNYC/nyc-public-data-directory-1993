@@ -1,0 +1,626 @@
+{
+  "page": 143,
+  "source_image": "page_0143.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        214,
+        1040,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Deputy Mayor for Public Safety",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1316,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6911,
+        "area_px": 25088,
+        "density": 0.27547,
+        "chars": 38,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        211,
+        339,
+        1423,
+        460
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Arrest to Arraignment Computer Simulation Model\n\n**YEAR ACTIVATED:** 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": -0.02,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 16480,
+        "area_px": 147010,
+        "density": 0.1121,
+        "chars": 95,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        211,
+        498,
+        676,
+        522
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.1667,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5115,
+        "area_px": 11575,
+        "density": 0.4419,
+        "chars": 27,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        250,
+        527,
+        1485,
+        682
+      ],
+      "category": "Text",
+      "text": "This module is a simulation model of the City's arrest to arraignment process. It utilized 1989 data to assist agencies in this process with budgeting and resource allocation decisions. As the database has not been updated, it is presently obsolete.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 52,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 43298,
+        "area_px": 191568,
+        "density": 0.22602,
+        "chars": 249,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        209,
+        716,
+        552,
+        740
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4001,
+        "area_px": 8550,
+        "density": 0.46795,
+        "chars": 21,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        248,
+        746,
+        789,
+        776
+      ],
+      "category": "Text",
+      "text": "Arrests, criminal bookings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4858,
+        "area_px": 16709,
+        "density": 0.29074,
+        "chars": 27,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        206,
+        902,
+        1399,
+        989
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Corporation Counsel Case Tracking System\n\n**YEAR ACTIVATED:** 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14848,
+        "area_px": 104192,
+        "density": 0.14251,
+        "chars": 88,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1026,
+        671,
+        1050
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4967,
+        "area_px": 11500,
+        "density": 0.43191,
+        "chars": 27,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1055,
+        1398,
+        1148
+      ],
+      "category": "Text",
+      "text": "A unified case tracking and management information system of juvenile Family Court cases processed by the City's Law Department, Family Court Division.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.1131,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 27383,
+        "area_px": 106764,
+        "density": 0.25648,
+        "chars": 151,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1183,
+        548,
+        1207
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3934,
+        "area_px": 8450,
+        "density": 0.46556,
+        "chars": 21,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1213,
+        1514,
+        1368
+      ],
+      "category": "Text",
+      "text": "Children/confidential, juvenile delinquent, juvenile delinquent reports/statistics, investigations/confidential, crimes, arrests, management reporting, manpower reports/statistics, petitions, probation clients, research/planning, crime/fire/ public hazard statistics, other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 51,
+          "mean": -0.0025,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 49635,
+        "area_px": 197028,
+        "density": 0.25192,
+        "chars": 274,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1402,
+        766,
+        1430
+      ],
+      "category": "Section-header",
+      "text": "### CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6403,
+        "area_px": 16095,
+        "density": 0.39783,
+        "chars": 32,
+        "chars_per_1k_ink": 5.0
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1434,
+        925,
+        1462
+      ],
+      "category": "Text",
+      "text": "NYS Family Court Act, Section 166.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5763,
+        "area_px": 19720,
+        "density": 0.29224,
+        "chars": 34,
+        "chars_per_1k_ink": 5.9
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 689,
+    "content": {
+      "n_tokens": 223,
+      "mean": -0.005,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 138,
+          "token_id": 14374,
+          "logprob": -0.5,
+          "text": "###"
+        },
+        {
+          "index": 78,
+          "token_id": 67961,
+          "logprob": -0.375,
+          "text": " \"**"
+        },
+        {
+          "index": 91,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 588,
+          "token_id": 14,
+          "logprob": -0.125,
+          "text": "/"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 271,
+      "mean": -0.0604,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 411,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 159,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 417,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 429,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 602,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 652,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 55,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 153,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 382,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 689,
+      "mean": -0.0265,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.67,
+    "std": 68.75,
+    "dark_fraction": 0.08492
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 206973,
+    "rule_px": 0,
+    "covered_px": 193596,
+    "covered_fraction": 0.93537,
+    "uncovered_px": 13377,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          222,
+          186,
+          1509,
+          277
+        ],
+        "ink_px": 12660
+      },
+      {
+        "bbox": [
+          826,
+          1968,
+          881,
+          1988
+        ],
+        "ink_px": 552
+      }
+    ],
+    "cell_px": 24
+  }
+}

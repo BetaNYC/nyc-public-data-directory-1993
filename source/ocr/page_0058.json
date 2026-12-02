@@ -1,0 +1,447 @@
+{
+  "page": 58,
+  "source_image": "page_0058.png",
+  "elements": [
+    {
+      "bbox": [
+        268,
+        221,
+        1044,
+        249
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Consumer Affairs",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6544,
+        "area_px": 22504,
+        "density": 0.29079,
+        "chars": 38,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        227,
+        344,
+        1525,
+        431
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Consumer Affairs Management Information System\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 15572,
+        "area_px": 114136,
+        "density": 0.13643,
+        "chars": 85,
+        "chars_per_1k_ink": 5.46
+      }
+    },
+    {
+      "bbox": [
+        227,
+        471,
+        687,
+        494
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 4859,
+        "area_px": 11040,
+        "density": 0.44013,
+        "chars": 23,
+        "chars_per_1k_ink": 4.73
+      }
+    },
+    {
+      "bbox": [
+        266,
+        500,
+        1424,
+        652
+      ],
+      "category": "Text",
+      "text": "CAMIS is the agency's informational centerpiece. It is an on-line and batch system which captures all major agency activities: Licensing Functions; Enforcement Functions; Complaint Functions; Case Processing Functions; Collection Functions; System Maintenance and Control Functions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 46,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 46815,
+        "area_px": 177021,
+        "density": 0.26446,
+        "chars": 282,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        264,
+        685,
+        1497,
+        803
+      ],
+      "category": "Text",
+      "text": "The system allows the agency to collect data in all the areas. The batch portion of the system allows the user to obtain reports on demand that are general MIS reports of agency functions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 30614,
+        "area_px": 146608,
+        "density": 0.20882,
+        "chars": 188,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        264,
+        841,
+        1500,
+        931
+      ],
+      "category": "Text",
+      "text": "The agency has the ability through the system to determine its position in the areas of revenue, licenses issued, cases adjudicated, and collection/account receivables.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": -0.0059,
+          "min": -0.1875
+        }
+      },
+      "ink": {
+        "ink_px": 27527,
+        "area_px": 113620,
+        "density": 0.24227,
+        "chars": 168,
+        "chars_per_1k_ink": 6.1
+      }
+    },
+    {
+      "bbox": [
+        223,
+        965,
+        562,
+        988
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3680,
+        "area_px": 8160,
+        "density": 0.45098,
+        "chars": 17,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        262,
+        994,
+        1499,
+        1179
+      ],
+      "category": "Text",
+      "text": "Licenses/Permits, Inspections/Violations, Weights & Measures, Public Non-Compliance Summons, Vendor Payments, Revenue Collection, Local Law Compliance Inspection, Fine Collections/Accounting, Sidewalk Cafe Franchise Holders, Sidewalk Cafe Franchise Payment, Freedom of Information, Tracking and Processing Public Complaints, Business/Commercial Listings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": -0.0017,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 59305,
+        "area_px": 229896,
+        "density": 0.25796,
+        "chars": 354,
+        "chars_per_1k_ink": 5.97
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 504,
+    "content": {
+      "n_tokens": 220,
+      "mean": -0.0077,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 132,
+          "token_id": 72092,
+          "logprob": -0.75,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.625,
+          "text": "YEAR"
+        },
+        {
+          "index": 348,
+          "token_id": 47920,
+          "logprob": -0.1875,
+          "text": "/account"
+        },
+        {
+          "index": 466,
+          "token_id": 7365,
+          "logprob": -0.125,
+          "text": "Account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 162,
+      "mean": -0.054,
+      "min": -0.75,
+      "p05": -0.3687,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 18,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 50,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 222,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 66,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 407,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 141,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 414,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 19,
+          "logprob": -0.25,
+          "text": "4"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.25,
+          "text": "Page"
+        },
+        {
+          "index": 55,
+          "token_id": 19,
+          "logprob": -0.25,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 504,
+      "mean": -0.0207,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.67,
+    "std": 69.92,
+    "dark_fraction": 0.0864
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 207366,
+    "rule_px": 0,
+    "covered_px": 194916,
+    "covered_fraction": 0.93996,
+    "uncovered_px": 12450,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          239,
+          193,
+          1516,
+          283
+        ],
+        "ink_px": 11919
+      }
+    ],
+    "cell_px": 24
+  }
+}

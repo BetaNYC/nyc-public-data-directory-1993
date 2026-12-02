@@ -1,0 +1,401 @@
+{
+  "page": 133,
+  "source_image": "page_0133.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        210,
+        1124,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Parks and Recreation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.2105,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7750,
+        "area_px": 25980,
+        "density": 0.29831,
+        "chars": 42,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        218,
+        335,
+        1255,
+        423
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Work Order Tracking System (WOTS)\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.017,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 13639,
+        "area_px": 92204,
+        "density": 0.14792,
+        "chars": 72,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        218,
+        462,
+        681,
+        485
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4962,
+        "area_px": 11112,
+        "density": 0.44654,
+        "chars": 23,
+        "chars_per_1k_ink": 4.64
+      }
+    },
+    {
+      "bbox": [
+        257,
+        492,
+        1486,
+        614
+      ],
+      "category": "Text",
+      "text": "WOTS tracks all work requests made to the technical shops and generates reports of completed and outstanding work orders. It provides detailed reports for district operations staff, borough managers and executives.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 38358,
+        "area_px": 151044,
+        "density": 0.25395,
+        "chars": 214,
+        "chars_per_1k_ink": 5.58
+      }
+    },
+    {
+      "bbox": [
+        218,
+        648,
+        558,
+        671
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3879,
+        "area_px": 8184,
+        "density": 0.47397,
+        "chars": 17,
+        "chars_per_1k_ink": 4.38
+      }
+    },
+    {
+      "bbox": [
+        257,
+        677,
+        1460,
+        830
+      ],
+      "category": "Text",
+      "text": "Building modifications/repairs, inspection reports, infrastructure (other than bridges) inventory, building/structure inspections, public facilities inspections, parklands, crime/fire/public hazard statistics, tree inspections/work orders, other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 44259,
+        "area_px": 185108,
+        "density": 0.2391,
+        "chars": 246,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        832,
+        1957,
+        889,
+        1978
+      ],
+      "category": "Page-footer",
+      "text": "116",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 486,
+        "area_px": 1276,
+        "density": 0.38088,
+        "chars": 3,
+        "chars_per_1k_ink": 6.17
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 366,
+    "content": {
+      "n_tokens": 115,
+      "mean": -0.0065,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 91,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 136,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 143,
+      "mean": -0.0638,
+      "min": -1.0,
+      "p05": -0.4875,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 19,
+          "logprob": -1.0,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 11,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 145,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 6,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 150,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 263,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 62,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 15,
+          "logprob": -0.25,
+          "text": "0"
+        },
+        {
+          "index": 51,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 67,
+          "token_id": 18,
+          "logprob": -0.25,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 366,
+      "mean": -0.0294,
+      "min": -1.0,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 242.27,
+    "std": 53.1,
+    "dark_fraction": 0.04741
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 126521,
+    "rule_px": 0,
+    "covered_px": 113333,
+    "covered_fraction": 0.89576,
+    "uncovered_px": 13188,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          230,
+          183,
+          1516,
+          274
+        ],
+        "ink_px": 13045
+      }
+    ],
+    "cell_px": 24
+  }
+}

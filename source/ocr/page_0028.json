@@ -1,0 +1,707 @@
+{
+  "page": 28,
+  "source_image": "page_0028.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        208,
+        882,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5359,
+        "area_px": 20448,
+        "density": 0.26208,
+        "chars": 31,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        207,
+        333,
+        1197,
+        422
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: On-line Elevator Billing System\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 12401,
+        "area_px": 89640,
+        "density": 0.13834,
+        "chars": 70,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        207,
+        460,
+        663,
+        485
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4739,
+        "area_px": 11960,
+        "density": 0.39624,
+        "chars": 23,
+        "chars_per_1k_ink": 4.85
+      }
+    },
+    {
+      "bbox": [
+        247,
+        490,
+        1455,
+        582
+      ],
+      "category": "Text",
+      "text": "Routes and monitors inspection dispositions associated with the inspection of elevator devices. Provides for the billing of periodic inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23818,
+        "area_px": 111688,
+        "density": 0.21325,
+        "chars": 145,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        207,
+        616,
+        542,
+        640
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3611,
+        "area_px": 8450,
+        "density": 0.42734,
+        "chars": 17,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        247,
+        646,
+        1255,
+        707
+      ],
+      "category": "Text",
+      "text": "Building code inspections/violations, public safety inspections, miscellaneous billings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15014,
+        "area_px": 62806,
+        "density": 0.23905,
+        "chars": 88,
+        "chars_per_1k_ink": 5.86
+      }
+    },
+    {
+      "bbox": [
+        204,
+        866,
+        1212,
+        955
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Law 5 - Low Rise Buildings\nYEAR ACTIVATED: 4/84",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11589,
+        "area_px": 91170,
+        "density": 0.12711,
+        "chars": 71,
+        "chars_per_1k_ink": 6.13
+      }
+    },
+    {
+      "bbox": [
+        204,
+        989,
+        659,
+        1013
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0197,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4483,
+        "area_px": 11450,
+        "density": 0.39153,
+        "chars": 23,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        243,
+        1019,
+        1393,
+        1080
+      ],
+      "category": "Text",
+      "text": "Tracking of all buildings below 100 ft. that had to comply with sprinkler requirements set forth in Local Law 5.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17275,
+        "area_px": 71672,
+        "density": 0.24103,
+        "chars": 112,
+        "chars_per_1k_ink": 6.48
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1114,
+        539,
+        1138
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3633,
+        "area_px": 8425,
+        "density": 0.43122,
+        "chars": 17,
+        "chars_per_1k_ink": 4.68
+      }
+    },
+    {
+      "bbox": [
+        243,
+        1144,
+        1352,
+        1207
+      ],
+      "category": "Text",
+      "text": "Inspection reports, public safety inspections, local law compliance inspections, city managed properties.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17721,
+        "area_px": 71360,
+        "density": 0.24833,
+        "chars": 105,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1364,
+        1349,
+        1452
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Law 5 of 73 - High Rise Buildings\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12623,
+        "area_px": 102439,
+        "density": 0.12322,
+        "chars": 78,
+        "chars_per_1k_ink": 6.18
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1491,
+        657,
+        1515
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4427,
+        "area_px": 11400,
+        "density": 0.38833,
+        "chars": 23,
+        "chars_per_1k_ink": 5.2
+      }
+    },
+    {
+      "bbox": [
+        240,
+        1520,
+        1372,
+        1582
+      ],
+      "category": "Text",
+      "text": "Tracking of all buildings over 100 ft. that had to comply with sprinkler requirements set forth in Local Law 5.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17023,
+        "area_px": 71694,
+        "density": 0.23744,
+        "chars": 111,
+        "chars_per_1k_ink": 6.52
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1616,
+        537,
+        1640
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3487,
+        "area_px": 8375,
+        "density": 0.41636,
+        "chars": 17,
+        "chars_per_1k_ink": 4.88
+      }
+    },
+    {
+      "bbox": [
+        240,
+        1645,
+        1489,
+        1707
+      ],
+      "category": "Text",
+      "text": "Safety non-compliance summons, public safety inspections, local law compliance inspections, inspection reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18190,
+        "area_px": 79065,
+        "density": 0.23006,
+        "chars": 111,
+        "chars_per_1k_ink": 6.1
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 794,
+    "content": {
+      "n_tokens": 215,
+      "mean": -0.0023,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 337,
+      "mean": -0.0404,
+      "min": -0.625,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 48,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 57,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 301,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 549,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 612,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 59,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 151,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 658,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 108,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 794,
+      "mean": -0.0186,
+      "min": -0.625,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.93,
+    "std": 66.7,
+    "dark_fraction": 0.07795
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 188278,
+    "rule_px": 0,
+    "covered_px": 175393,
+    "covered_fraction": 0.93156,
+    "uncovered_px": 12885,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          221,
+          180,
+          1498,
+          270
+        ],
+        "ink_px": 12354
+      }
+    ],
+    "cell_px": 24
+  }
+}

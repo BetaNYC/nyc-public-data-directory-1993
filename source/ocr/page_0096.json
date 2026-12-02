@@ -1,0 +1,623 @@
+{
+  "page": 96,
+  "source_image": "page_0096.png",
+  "elements": [
+    {
+      "bbox": [
+        252,
+        207,
+        828,
+        236
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5231,
+        "area_px": 17370,
+        "density": 0.30115,
+        "chars": 28,
+        "chars_per_1k_ink": 5.35
+      }
+    },
+    {
+      "bbox": [
+        211,
+        333,
+        1363,
+        421
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Radioactive Materials License Data Base\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 14580,
+        "area_px": 103151,
+        "density": 0.14135,
+        "chars": 78,
+        "chars_per_1k_ink": 5.35
+      }
+    },
+    {
+      "bbox": [
+        211,
+        459,
+        668,
+        483
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 5022,
+        "area_px": 11525,
+        "density": 0.43575,
+        "chars": 23,
+        "chars_per_1k_ink": 4.58
+      }
+    },
+    {
+      "bbox": [
+        250,
+        488,
+        1343,
+        545
+      ],
+      "category": "Text",
+      "text": "Licensing Process-Tracking database of requirements for Radiation Licenses.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0385,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 13514,
+        "area_px": 62643,
+        "density": 0.21573,
+        "chars": 75,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        211,
+        583,
+        546,
+        607
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0278,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3997,
+        "area_px": 8450,
+        "density": 0.47302,
+        "chars": 17,
+        "chars_per_1k_ink": 4.25
+      }
+    },
+    {
+      "bbox": [
+        248,
+        612,
+        1482,
+        765
+      ],
+      "category": "Text",
+      "text": "Address directory, other complaints, administrative reports, environmental inspections/violations, health code inspections/ violations, health licenses/permits, inspection reports, health inspections, public safety inspections, miscellaneous statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 40,
+          "mean": -0.0063,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 44994,
+        "area_px": 189720,
+        "density": 0.23716,
+        "chars": 253,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        207,
+        895,
+        1315,
+        983
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Tuberculosis Control System - Central\nYEAR ACTIVATED: 1981",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13387,
+        "area_px": 99235,
+        "density": 0.1349,
+        "chars": 76,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1019,
+        663,
+        1043
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4727,
+        "area_px": 11500,
+        "density": 0.41104,
+        "chars": 23,
+        "chars_per_1k_ink": 4.87
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1049,
+        1455,
+        1175
+      ],
+      "category": "Text",
+      "text": "CICS System that allows user to add, update, display, delete and search TB patients and their contacts by name. This is a case management system that contains demographic, medical, bacteriology, susceptibility history.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 37058,
+        "area_px": 154432,
+        "density": 0.23996,
+        "chars": 218,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1208,
+        543,
+        1232
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3790,
+        "area_px": 8136,
+        "density": 0.46583,
+        "chars": 17,
+        "chars_per_1k_ink": 4.49
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1239,
+        520,
+        1268
+      ],
+      "category": "Text",
+      "text": "Registrations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2620,
+        "area_px": 8310,
+        "density": 0.31528,
+        "chars": 14,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1302,
+        759,
+        1328
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5944,
+        "area_px": 15066,
+        "density": 0.39453,
+        "chars": 28,
+        "chars_per_1k_ink": 4.71
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1333,
+        1190,
+        1487
+      ],
+      "category": "Text",
+      "text": "Public Health Law Sec. 2805-g(3), Sec. 2221.\n10 New York Codes Rules and Regs. Sec. 751.9(m).\nCivil Practice Law and Rules Sec. 4504(a).\n10 NYCRR Section 2.17.\nNew York City Health Code Sec. 11.07.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 85,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 30370,
+        "area_px": 146300,
+        "density": 0.20759,
+        "chars": 197,
+        "chars_per_1k_ink": 6.49
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 713,
+    "content": {
+      "n_tokens": 245,
+      "mean": -0.0056,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 177,
+          "token_id": 89226,
+          "logprob": -0.5,
+          "text": " Radiation"
+        },
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 265,
+          "token_id": 5457,
+          "logprob": -0.125,
+          "text": "/v"
+        },
+        {
+          "index": 273,
+          "token_id": 26557,
+          "logprob": -0.125,
+          "text": " violations"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 271,
+      "mean": -0.0646,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 140,
+          "token_id": 15,
+          "logprob": -0.875,
+          "text": "0"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 226,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 306,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 356,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 608,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 237,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 485,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 53,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 713,
+      "mean": -0.0273,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.8,
+    "std": 68.51,
+    "dark_fraction": 0.08253
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 198609,
+    "rule_px": 0,
+    "covered_px": 185234,
+    "covered_fraction": 0.93266,
+    "uncovered_px": 13375,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          179,
+          1503,
+          268
+        ],
+        "ink_px": 12577
+      }
+    ],
+    "cell_px": 24
+  }
+}

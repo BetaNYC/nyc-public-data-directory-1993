@@ -1,0 +1,317 @@
+{
+  "page": 5,
+  "source_image": "page_0005.png",
+  "elements": [
+    {
+      "bbox": [
+        194,
+        175,
+        1504,
+        474
+      ],
+      "category": "Text",
+      "text": "information, and developing strategies for the use of new communications technologies to improve access to and distribution of City data. In June 1991, the Commission presented the City Council with a comprehensive proposal for cablecasting the proceedings of the Council and the City Planning Commission.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 54,
+          "mean": -0.0023,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 40453,
+        "area_px": 387300,
+        "density": 0.10445,
+        "chars": 305,
+        "chars_per_1k_ink": 7.54
+      }
+    },
+    {
+      "bbox": [
+        190,
+        575,
+        1501,
+        872
+      ],
+      "category": "Text",
+      "text": "This Public Data Directory represents the joint efforts of the members of the Commission and, in particular, the staff of the Mayor's Office of Operations and the Law Department. The Commission also wishes to acknowledge the valuable assistance provided by the agencies themselves in preparing the Directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 52,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 42080,
+        "area_px": 383824,
+        "density": 0.10963,
+        "chars": 308,
+        "chars_per_1k_ink": 7.32
+      }
+    },
+    {
+      "bbox": [
+        187,
+        972,
+        1499,
+        1399
+      ],
+      "category": "Text",
+      "text": "For each agency, the Directory provides a brief description of the agency's mission, the name and phone number of a \"Public Liaison\" available to assist members of the public, and brief descriptions of the contents of the databases. The \"Users Notes\" which follow this Introduction contain important information on methods of access, legal restrictions on access to certain records, and other information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54831,
+        "area_px": 550408,
+        "density": 0.09962,
+        "chars": 405,
+        "chars_per_1k_ink": 7.39
+      }
+    },
+    {
+      "bbox": [
+        185,
+        1505,
+        1499,
+        1873
+      ],
+      "category": "Text",
+      "text": "We hope that the Directory will assist you in locating sources of information and in formulating records requests to City agencies. At present, only a few agencies offer members of the public \"on-line\" access to electronic data. For that reason, in most instances it will be necessary for you to make a Freedom of Information Law request to the agency in order to obtain the",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 73,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 49485,
+        "area_px": 474534,
+        "density": 0.10428,
+        "chars": 374,
+        "chars_per_1k_ink": 7.56
+      }
+    },
+    {
+      "bbox": [
+        823,
+        1941,
+        861,
+        1966
+      ],
+      "category": "Page-footer",
+      "text": "iv",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 261,
+        "area_px": 1014,
+        "density": 0.2574,
+        "chars": 2,
+        "chars_per_1k_ink": 7.66
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 438,
+    "content": {
+      "n_tokens": 255,
+      "mean": -0.0005,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 45,
+          "token_id": 16893,
+          "logprob": -0.125,
+          "text": " communications"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 105,
+      "mean": -0.0893,
+      "min": -0.875,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 96,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 421,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 107,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 312,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 415,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 112,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 183,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 188,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 404,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 438,
+      "mean": -0.0217,
+      "min": -0.875,
+      "p05": -0.0187,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.27,
+    "std": 66.82,
+    "dark_fraction": 0.07816
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 187207,
+    "rule_px": 0,
+    "covered_px": 187110,
+    "covered_fraction": 0.99948,
+    "uncovered_px": 97,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

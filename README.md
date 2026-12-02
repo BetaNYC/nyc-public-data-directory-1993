@@ -4,7 +4,7 @@ In April 1993, New York City published its first inventory of the computerized d
 
 Nearly two decades before the City's open data law (Local Law 11 of 2012) and the launch of the NYC Open Data portal, this typewritten directory told researchers, community groups, and the public what electronic data the City kept, which agency held it, and who to call about it. It is the direct ancestor of today's open data catalog.
 
-This repository makes that document machine readable for the first time: **37 agencies and 269 database ("application") records**, parsed from the original scan into JSON and CSV.
+This repository makes that document machine readable for the first time: **37 agencies and 273 database ("application") records**, parsed from the original scan into JSON and CSV.
 
 **Search it online: [betanyc.github.io/nyc-public-data-directory-1993](https://betanyc.github.io/nyc-public-data-directory-1993/)**
 
@@ -12,9 +12,9 @@ This repository makes that document machine readable for the first time: **37 ag
 
 The site at **https://betanyc.github.io/nyc-public-data-directory-1993/** (`index.html`, published with GitHub Pages by a workflow on every push to `main`) is a small search site styled after early-1990s desktop software. It reads this repository's own files when it loads, so it always shows what is in `data/` and `source/`:
 
-- **Find a Database** searches the 269 records by the directory's own fields (application name, description, database contents, user bureau, status, confidentiality, method of access), by agency, and by year activated. Switch between the clean and verbatim editions, save the results as CSV, and share a search by its URL.
+- **Find a Database** searches the 273 records by the directory's own fields (application name, description, database contents, user bureau, status, confidentiality, method of access), by agency, and by year activated. Switch between the clean edition and the reading as-is, save the results as CSV, and share a search by its URL.
 - **Agency Cardfile** shows each of the 37 agency profiles: address, public liaison, phones, mission and its databases.
-- **Full Text** searches the scan's raw OCR text (`source/extracted-text.txt`), including the introduction, users notes and sample FOIL letters.
+- **Full Text** searches the text of every page (`source/ocr-text.txt`), including the introduction, users notes and sample FOIL letters.
 - **Original Scan** shows the 1993 PDF, and **Data Files** lists every file in this repository to open or download.
 - **About 1993** explains the document and how we used AI to build this. **About BetaNYC** introduces BetaNYC, with links to become a BetaBuilder and to subscribe to the newsletter.
 
@@ -44,23 +44,40 @@ Every record and agency has its own link, like `…/rec/256/` or `…/agency/3/`
 
 | Path | Contents |
 |---|---|
-| `data/public-data-directory-1993.json` | Full structured record, **verbatim OCR values**: document metadata, plus each agency's address, public liaison, phone numbers, mission statement, and nested application entries |
-| `data/public-data-directory-1993-applications.csv` | Flat table of all 269 application records (verbatim), one row per database |
-| `data/public-data-directory-1993-clean.json` | **Spell-normalized edition** of the JSON (see "Two editions" below) |
-| `data/public-data-directory-1993-applications-clean.csv` | Spell-normalized edition of the applications table |
+| `data/public-data-directory-1993.json` | Full structured record, **values as read from the scan**: document metadata, plus each agency's address, public liaison, phone numbers, mission statement, and nested application entries |
+| `data/public-data-directory-1993-applications.csv` | Flat table of all 273 application records (as read), one row per database |
+| `data/public-data-directory-1993-clean.json` | **Clean edition** of the JSON: the reading plus reviewed corrections (see "Two editions" below) |
+| `data/public-data-directory-1993-applications-clean.csv` | Clean edition of the applications table |
 | `data/agencies-1993.csv` | One row per agency: durable slug, normalized name, verbatim name, address, public liaison, phones, application count |
 | `data/agency-name-registry.csv` | Longitudinal agency-name registry, seeded with the 37 names observed in 1993 (see "Agency name registry" below) |
 | `index.html`, `site/` | The browser search site (see above) |
 | `source/1993-NYC-Public-Data-Directory.pdf` | The original scan (169 pages) |
-| `source/extracted-text.txt` | Raw OCR text layer, page by page, for full-text search |
-| `scripts/parse_directory.py` | The parser that produced the verbatim data files from the PDF |
-| `scripts/normalize_text.py` | Produces the clean edition from the verbatim JSON |
+| `source/ocr/` | The scan read page by page by dots.ocr (`page_XXXX.json`), plus Tesseract's reading of pages 6 and 13 (`tesseract/`) |
+| `source/ocr-text.txt` | Plain text of every page, for full-text search (`scripts/build_ocr_text.py`) |
+| `source/extracted-text.txt` | The PDF's original text layer, kept for comparison; it has many misreadings |
+| `data/record-ids.csv` | Each record's fixed number (`#rec=N`), so links keep working when records are added |
+| `scripts/build_ocr_text.py` | Turns `source/ocr/` into page text |
+| `scripts/parse_directory.py` | The parser that produces the data files from the page text |
+| `scripts/normalize_text.py` | Produces the clean edition: the reading plus `data/corrections.csv` |
 | `scripts/build_agency_tables.py` | Produces the agency table and the name registry |
+| `scripts/build_wordlists.py` | Builds civic word lists (`data/wordlists/`) from the Charter, Code and Rules, the Green Book and the City's agency list |
+| `scripts/check_ocr_words.py` | Lists clean-edition words that still look like scan errors (`data/review/ocr-review.csv`) |
+| `data/corrections.csv` | Fixes a person checked against the scan; `normalize_text.py` applies them |
 | `scripts/build_share_pages.py` | Writes the share pages (`rec/`, `agency/`) at publish time |
 
-## Two editions: verbatim and clean
+## Two editions
 
-The **verbatim** files preserve the scan's OCR errors exactly as extracted and are the citation-grade source of truth. The **clean** files repair the typescript's known OCR substitutions (`q`→`g`, `z`/`x`→`i`, `k`/`h`→`m`, digit-for-letter, `~`) using a deterministic, dictionary-checked pass: a token is only changed when applying a known substitution yields a real word, plus a short hand-verified fix list for glued or double-error tokens. About 600 of roughly 17,000 tokens were repaired; anything that could not be confidently fixed remains verbatim. If a value matters, verify it against the PDF page in `pdf_page`.
+`public-data-directory-1993.json` holds the values exactly as dots.ocr read them from the scan (see "How the scan was read"). The **clean** edition is that reading plus fixes a person checked against the scan (`data/corrections.csv`), and nothing else. If a value matters, verify it against the PDF page in `pdf_page`.
+
+## Reviewing the clean edition
+
+The new reading still has a few mistakes. To find and fix them:
+
+1. `python3 scripts/check_ocr_words.py` lists every clean-edition word that is not in the system dictionary or in the civic word lists in `data/wordlists/` (built by `scripts/build_wordlists.py` from the NYC Charter, Administrative Code and Rules, the Green Book `mdcw-n682`, and the City's agency list `t3jq-9nkf`; sources and dates in `data/wordlists/SOURCES.json`). The list, `data/review/ocr-review.csv`, gives each word's pages and a snippet. Words that mix letters with digits or `~` come first.
+2. Open the scan page and decide. A real word goes in `data/wordlists/reviewed-keep.txt`. A scan error gets a row in `data/corrections.csv` (`scan_text,fix,pages,reviewer,date,note`).
+3. `python3 scripts/normalize_text.py` rebuilds the clean edition with the corrections, then rerun the check.
+
+The word lists only answer "is this a real word?" They never change a 1993 name into a modern one. Every correction is made by a person.
 
 ## Agency name registry
 
@@ -96,19 +113,20 @@ Three agencies (the Police Department, Housing Preservation and Development, and
 
 ## Caveats
 
-The data was extracted from the scan's embedded OCR text layer, and field values preserve its errors verbatim. Common substitutions in the 1993 typescript include `q` for `g` ("aqency"), `Z` or `X` for `I` ("APPLZCATZON"), and `K` or `H` for `M` ("Kanaqement"). Field labels were fuzzy-matched during parsing so records were not lost, but the values themselves are uncorrected. Use `pdf_page` to verify anything you plan to cite.
+The values were read from a 1993 typescript scan by a vision-language model (see "How the scan was read"). It reads far better than the PDF's old text layer, but it can still misread a word or number, and a misreading that makes a real word cannot be caught by a dictionary. Use `pdf_page` to verify anything you plan to cite.
 
 Corrections are welcome. If you spot an OCR error against the scan, open an issue or a pull request.
 
 ## Reproducing the extraction
 
 ```bash
-uv run --with pypdf scripts/parse_directory.py   # PDF -> verbatim JSON + CSV
-python3 scripts/normalize_text.py                # verbatim JSON -> clean JSON + CSV
-python3 scripts/build_agency_tables.py           # verbatim JSON -> agency tables
+python3 scripts/build_ocr_text.py       # source/ocr/ -> source/ocr-text.txt
+python3 scripts/parse_directory.py      # page text -> JSON + CSV (as read)
+cd scripts && python3 normalize_text.py # + data/corrections.csv -> clean JSON + CSV
+python3 scripts/build_agency_tables.py  # -> agency tables
 ```
 
-The pipeline reads `source/1993-NYC-Public-Data-Directory.pdf` and rewrites everything in `data/`.
+These steps need only Python and rewrite everything in `data/`. Reading the scan again (`source/ocr/`) is a separate, slower step; see "How the scan was read".
 
 ## How this was built, and our use of AI
 
@@ -116,15 +134,36 @@ BetaNYC used an AI coding assistant (Anthropic's Claude, via Claude Code) to wri
 
 Two points matter for anyone relying on this data:
 
-- **The data pipeline itself is deterministic — there is no AI/LLM inference in it.** AI helped author the code; the code then does the work by fixed rules. The scans's text is read with [pypdf](https://pypdf.readthedocs.io/), OCR field labels are repaired by an explicit substitution table, and the "clean" edition is normalized by a dictionary-checked pass that only changes a token when a known OCR substitution yields a real word (about 600 of ~17,000 tokens). No language model rewrote, guessed at, or invented any value. Re-running the scripts on the same PDF reproduces the same output.
-- **A human verified the output.** Every record carries a `pdf_page` so values can be checked against the scan; the record counts, structure, and a sample of values were verified against the source; and the **verbatim edition is preserved as the citation-grade ground truth** alongside the normalized one. Where the source is genuinely ambiguous, we left it verbatim rather than have a model resolve it.
+- **An AI model read the scan.** The PDF's own text layer was full of misreadings ("aqency", "APPLZCATZON"). In December 2026 we read the scan again with [dots.ocr](https://github.com/rednote-hilab/dots.ocr), a vision-language model that turns page images into text, run entirely on our own computer (see "How the scan was read"). The model only transcribed what is on each page. No model rewrote, summarized or filled in any value. Everything after that step is plain code with fixed rules, and re-running it on `source/ocr/` reproduces the same files.
+- **People check it.** We compared the model's reading with the old text layer and with a second reading by Tesseract (a standard, non-AI OCR program). Where they disagreed on a number, the scan sided with the model. Every record carries a `pdf_page` so values can be checked against the scan, and every correction in the clean edition is made by a person (`data/corrections.csv`).
 
 ### Methodology
 
-1. **Extract** — read the PDF's embedded OCR text layer with pypdf (`parse_directory.py`).
-2. **Parse** — segment the typescript into agency profiles and 269 application records, fuzzy-matching OCR-garbled field labels so no record is lost.
-3. **Normalize** — produce a "clean" edition (`normalize_text.py`) via deterministic, dictionary-checked repair of the known 1993-typescript OCR substitutions; the verbatim edition is kept untouched.
+1. **Read** — dots.ocr reads each page image (`source/ocr/`); `build_ocr_text.py` turns that into page text.
+2. **Parse** — segment the typescript into agency profiles and 273 application records, matching field labels (`parse_directory.py`). Record numbers are fixed in `data/record-ids.csv`.
+3. **Correct** — produce the clean edition from reviewed corrections only (`normalize_text.py`).
 4. **Structure** — emit JSON + CSV and build the agency-name registry with durable `agency_slug` keys (`build_agency_tables.py`).
+
+## How the scan was read
+
+Each page was read by dots.ocr, a vision-language model, with the pipeline from BetaNYC's [nyc-executive-orders](https://github.com/BetaNYC/nyc-executive-orders) (`src/nyc_executive_orders/vlm_ocr.py`, commit `16278867`): model `mlx-community/dots.mocr-8bit` on Apple Silicon, pages rendered at 200 DPI, temperature 0 (no sampling), no network. Command, run from that repository:
+
+```bash
+uv run --extra vlm python -m nyc_executive_orders.vlm_ocr \
+  <path>/source/1993-NYC-Public-Data-Directory.pdf --output-dir <dir>
+```
+
+The page records (`<dir>/json/page_XXXX.json`) are copied to `source/ocr/`. On pages 6 and 13 the model treated the signature blocks as pictures and left out their text, so those two pages use Tesseract's reading (`source/ocr/tesseract/`).
+
+How it compared on all 169 pages, counting words that are not in a dictionary or the civic word lists:
+
+| Reading | Unknown words |
+|---|---|
+| The PDF's text layer | 1,178 of 20,895 (5.6%) |
+| Tesseract | 268 of 20,931 (1.3%) |
+| dots.ocr | 235 of 20,393 (1.2%) |
+
+What remains is mostly real system names (CAPIS, CDCSA, FAIRTAX). The new reading also found **four records the old text hid**, because their labels were garbled ("APPL:ICATION NAME", "APPLICATION NAKE"): FBI Index Crimes (City Planning), Patient Information and Billing System/Data Line (Health), Citywide Equal Employment Database System (Personnel) and Car Inventory System (Transportation). They are records 269–272; every earlier record kept its number.
 
 ## Why this matters
 
@@ -143,13 +182,14 @@ Get involved:
 
 ## Acknowledgments
 
-- **[pypdf](https://pypdf.readthedocs.io/)** — the pure-Python PDF library used to read the scan's text layer. The only third-party dependency; the rest of the pipeline is the Python standard library.
-- **[uv](https://docs.astral.sh/uv/)** (Astral) — the runner used to execute the scripts with pypdf.
-- The Unix **`words`** dictionary (`/usr/share/dict/words`) — the wordlist the normalizer checks OCR repairs against.
+- **[dots.ocr](https://github.com/rednote-hilab/dots.ocr)** (rednote-hilab), run through [MLX](https://github.com/ml-explore/mlx) with `mlx-community/dots.mocr-8bit` — the model that read the scan.
+- **[Tesseract](https://github.com/tesseract-ocr/tesseract)** — the second reading used to check it, and the text of pages 6 and 13.
+- **[pypdf](https://pypdf.readthedocs.io/)** — read the PDF's original text layer (`source/extracted-text.txt`).
+- The Unix **`words`** dictionary (`/usr/share/dict/words`) — the wordlist the review check uses.
 - **Anthropic's Claude** (via Claude Code) — the AI coding assistant used to author the scripts, disclosed above under [How this was built](#how-this-was-built-and-our-use-of-ai).
 - The original 1993 directory, per its own acknowledgements: produced by the **New York City Commission on Public Information and Communication (COPIC)**; its design and preparation funded by a grant from the **New York Times Foundation**; with valuable assistance from the **Community Service Society** and the **Fund for the City of New York**.
 
-Consistent with BetaNYC's civic-tech ethos and [AI Policy](https://beta.nyc/about/ai-policy), the tooling favors open-source and deterministic methods: an open-source PDF library and a rule-based normalizer, rather than a model, do the actual work on the data.
+Consistent with BetaNYC's civic-tech ethos and [AI Policy](https://beta.nyc/about/ai-policy), the tooling is open source and runs locally: the model that read the scan ran on our own computer, and every step after it is plain code.
 
 ## License and provenance
 

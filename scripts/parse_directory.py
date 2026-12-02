@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Parse the 1993 NYC Public Data Directory (OCR text layer) into structured records.
+"""Parse the 1993 NYC Public Data Directory into structured records.
 
-Input: source/1993-NYC-Public-Data-Directory.pdf (embedded OCR text layer)
+Input: the page-by-page OCR in source/ocr/ (scripts/build_ocr_text.py)
 Output: data/public-data-directory-1993.json + data/public-data-directory-1993-applications.csv
 
-Usage: uv run --with pypdf scripts/parse_directory.py   (from the repo root)
+Usage: python3 scripts/parse_directory.py
 """
 import csv
 import json
@@ -34,9 +34,8 @@ PHONE_ARTIFACT = re.compile(r"^[I1l|\"'\s]*(PHONE|FAX)\s*:?\s*$", re.I)
 
 
 def load_pages():
-    from pypdf import PdfReader
-    reader = PdfReader(PDF)
-    return [(i, p.extract_text() or "") for i, p in enumerate(reader.pages)]
+    from build_ocr_text import pages
+    return pages()
 
 
 def classify(text):
@@ -205,6 +204,19 @@ def parse_applications(lines_with_pages):
     return records
 
 
+def assign_ids(agencies):
+    """Pin each record's number (the site's #rec=N) from data/record-ids.csv, so
+    shared links keep pointing at the same record when a re-read finds more."""
+    with (DATA_DIR / "record-ids.csv").open(newline="") as f:
+        ids = [(int(r["record_id"]), int(r["pdf_page"]), r["application_name"]) for r in csv.DictReader(f)]
+    recs = [r for a in agencies for r in a["applications"]]
+    got = [(r["pdf_page"], r["application_name"]) for r in recs]
+    assert got == [(p, n) for _, p, n in ids], (
+        "records changed: update data/record-ids.csv, keeping every existing number")
+    for r, (rid, _, _) in zip(recs, ids):
+        r["record_id"] = rid
+
+
 def main():
     pages = load_pages()
     agencies = []
@@ -227,6 +239,7 @@ def main():
             for l in clean_app_page(text):
                 app_buffer.append((idx, l))
     close_agency()
+    assign_ids(agencies)
 
     n_apps = sum(len(a["applications"]) for a in agencies)
     doc = {
@@ -235,7 +248,7 @@ def main():
         "published": "1993-04",
         "authority": "NYC Charter § 1062",
         "source_pdf": "18121479-1993-NYC-Public-Data-Directory.pdf (Google Drive ID 0B98QOZfGax93SU1VcFNaUUhKVnM)",
-        "extraction_note": "Parsed from the PDF's embedded OCR text layer (pypdf). OCR errors from the 1993 typescript scan are preserved as-is in field values; labels were fuzzy-matched. Verify critical values against the PDF page cited in pdf_page.",
+        "extraction_note": "Parsed from a fresh reading of the scan by dots.ocr, a vision-language model run locally (source/ocr/). Field values are as the model read them, unedited; labels were fuzzy-matched. Verify critical values against the PDF page cited in pdf_page.",
         "agency_count": len(agencies),
         "application_count": n_apps,
         "agencies": agencies,
@@ -250,12 +263,12 @@ def main():
     csv_path = DATA_DIR / "public-data-directory-1993-applications.csv"
     with csv_path.open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["agency", "user_bureau", "application_name", "year_activated",
+        w.writerow(["record_id", "agency", "user_bureau", "application_name", "year_activated",
                     "application_description", "database_contents", "status",
                     "confidentiality", "method_of_access", "pdf_page"])
         for a in agencies:
             for r in a["applications"]:
-                w.writerow([a["agency_name"], r["user_bureau"], r["application_name"],
+                w.writerow([r["record_id"], a["agency_name"], r["user_bureau"], r["application_name"],
                             r["year_activated"], r["application_description"],
                             r["database_contents"], r["status"], r["confidentiality"],
                             r["method_of_access"], r["pdf_page"]])

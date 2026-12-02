@@ -1,0 +1,471 @@
+{
+  "page": 138,
+  "source_image": "page_0138.png",
+  "elements": [
+    {
+      "bbox": [
+        218,
+        184,
+        382,
+        216
+      ],
+      "category": "Section-header",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 2124,
+        "area_px": 5280,
+        "density": 0.40227,
+        "chars": 6,
+        "chars_per_1k_ink": 2.82
+      }
+    },
+    {
+      "bbox": [
+        206,
+        227,
+        1002,
+        630
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>POLICE DEPARTMENT</td></tr><tr><td>One Police Plaza</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10036</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 57,
+          "mean": -0.0022,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 19013,
+        "area_px": 321198,
+        "density": 0.05919,
+        "chars": 139,
+        "chars_per_1k_ink": 7.31
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        227,
+        1598,
+        355
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-374-5336</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4126,
+        "area_px": 57018,
+        "density": 0.07236,
+        "chars": 69,
+        "chars_per_1k_ink": 16.72
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        390,
+        1598,
+        518
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-571-5164</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3786,
+        "area_px": 57018,
+        "density": 0.0664,
+        "chars": 67,
+        "chars_per_1k_ink": 17.7
+      }
+    },
+    {
+      "bbox": [
+        216,
+        672,
+        527,
+        706
+      ],
+      "category": "Section-header",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4134,
+        "area_px": 10955,
+        "density": 0.37736,
+        "chars": 14,
+        "chars_per_1k_ink": 3.39
+      }
+    },
+    {
+      "bbox": [
+        202,
+        753,
+        998,
+        980
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Susan Rosenberg</td></tr><tr><td>Assistant Commissioner, Civil Matters</td></tr><tr><td>Office of Deputy Commissioner</td></tr><tr><td>Legal Matters</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 54,
+          "mean": -0.0116,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 16856,
+        "area_px": 180692,
+        "density": 0.09329,
+        "chars": 181,
+        "chars_per_1k_ink": 10.74
+      }
+    },
+    {
+      "bbox": [
+        1059,
+        753,
+        1598,
+        881
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-374-5336</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4152,
+        "area_px": 57405,
+        "density": 0.07233,
+        "chars": 69,
+        "chars_per_1k_ink": 16.62
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1090,
+        626,
+        1123
+      ],
+      "category": "Section-header",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5688,
+        "area_px": 13695,
+        "density": 0.41533,
+        "chars": 17,
+        "chars_per_1k_ink": 2.99
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1152,
+        1493,
+        1885
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The mission of the New York City Police Department is to enhance the quality of life in our City by working in partnership with the community and in accordance with constitutional rights to enforce the laws, preserve the peace, reduce fear, and provide for a safe environment.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0952,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": -0.004,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 31298,
+        "area_px": 943160,
+        "density": 0.03318,
+        "chars": 309,
+        "chars_per_1k_ink": 9.87
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 609,
+    "content": {
+      "n_tokens": 291,
+      "mean": -0.0052,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 351,
+          "token_id": 522,
+          "logprob": -0.625,
+          "text": "</"
+        },
+        {
+          "index": 35,
+          "token_id": 1890,
+          "logprob": -0.5,
+          "text": "AG"
+        },
+        {
+          "index": 605,
+          "token_id": 29,
+          "logprob": -0.25,
+          "text": ">"
+        },
+        {
+          "index": 77,
+          "token_id": 29478,
+          "logprob": -0.125,
+          "text": ">P"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 186,
+      "mean": -0.0632,
+      "min": -0.625,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 28,
+          "token_id": 9620,
+          "logprob": -0.625,
+          "text": "Section"
+        },
+        {
+          "index": 136,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 404,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 526,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 147,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 485,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 514,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 520,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 44,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 609,
+      "mean": -0.0218,
+      "min": -0.625,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.07,
+    "std": 50.43,
+    "dark_fraction": 0.04371
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 101084,
+    "rule_px": 9184,
+    "covered_px": 91177,
+    "covered_fraction": 0.99213,
+    "uncovered_px": 723,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

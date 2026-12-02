@@ -1,0 +1,605 @@
+{
+  "page": 72,
+  "source_image": "page_0072.png",
+  "elements": [
+    {
+      "bbox": [
+        278,
+        217,
+        874,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5103,
+        "area_px": 17400,
+        "density": 0.29328,
+        "chars": 29,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        239,
+        340,
+        1145,
+        370
+      ],
+      "category": "Text",
+      "text": "The following details major mainframe systems.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8020,
+        "area_px": 28210,
+        "density": 0.2843,
+        "chars": 46,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        237,
+        433,
+        1126,
+        463
+      ],
+      "category": "Section-header",
+      "text": "The following status codes apply to the data:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7340,
+        "area_px": 27683,
+        "density": 0.26514,
+        "chars": 45,
+        "chars_per_1k_ink": 6.13
+      }
+    },
+    {
+      "bbox": [
+        257,
+        495,
+        808,
+        520
+      ],
+      "category": "Text",
+      "text": "P = Available to the Public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4286,
+        "area_px": 14404,
+        "density": 0.29756,
+        "chars": 28,
+        "chars_per_1k_ink": 6.53
+      }
+    },
+    {
+      "bbox": [
+        257,
+        525,
+        1529,
+        585
+      ],
+      "category": "Text",
+      "text": "R = Available to the Public with restrictions, e.g., EIN and SSN data will be claimed as exempt from disclosure under FOIL.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": -0.0043,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 19156,
+        "area_px": 77775,
+        "density": 0.2463,
+        "chars": 123,
+        "chars_per_1k_ink": 6.42
+      }
+    },
+    {
+      "bbox": [
+        257,
+        588,
+        1184,
+        613
+      ],
+      "category": "Text",
+      "text": "S = Tax Secret and not available to the Public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7265,
+        "area_px": 25164,
+        "density": 0.28871,
+        "chars": 47,
+        "chars_per_1k_ink": 6.47
+      }
+    },
+    {
+      "bbox": [
+        235,
+        681,
+        1518,
+        1112
+      ],
+      "category": "Text",
+      "text": "It is important to note that the Department of Finance computer systems are currently in transition from systems developed over the last 15 - 20 years to a centralized fully integrated FAIRTAX system. Because the new systems will be fully integrated they will, in general, contain data that is both tax secret and available to the public. For example, the current systems contain separate names and address for each tax (i.e. Unincorporated Business Tax (UBT) and Property Tax). Currently, UBT data is Tax Secret and Property tax data is available to the Public. In the new FAIRTAX system there will be only one name and address \"file\" or data base having both UBT and Property Tax Names and Addresses. This database will receive a \"R\" status code. The restriction will relate to public access to UBT names. Property names will remain available to the public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 181,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 135536,
+        "area_px": 559426,
+        "density": 0.24228,
+        "chars": 859,
+        "chars_per_1k_ink": 6.34
+      }
+    },
+    {
+      "bbox": [
+        231,
+        1237,
+        1224,
+        1323
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FAIRTAX Taxpayer Identification\nYEAR ACTIVATED: 1991",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12444,
+        "area_px": 86826,
+        "density": 0.14332,
+        "chars": 70,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1361,
+        689,
+        1385
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4529,
+        "area_px": 11575,
+        "density": 0.39127,
+        "chars": 23,
+        "chars_per_1k_ink": 5.08
+      }
+    },
+    {
+      "bbox": [
+        270,
+        1391,
+        1484,
+        1447
+      ],
+      "category": "Text",
+      "text": "Central repository of identification information for entities related to NYC taxes.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13333,
+        "area_px": 70760,
+        "density": 0.18843,
+        "chars": 83,
+        "chars_per_1k_ink": 6.23
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1487,
+        566,
+        1510
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3559,
+        "area_px": 8136,
+        "density": 0.43744,
+        "chars": 17,
+        "chars_per_1k_ink": 4.78
+      }
+    },
+    {
+      "bbox": [
+        268,
+        1517,
+        1459,
+        1608
+      ],
+      "category": "Text",
+      "text": "Names, Addresses, SSN/EIN, Tax Account. (Note: All old Department of Finance systems containing names and addresses will be incorporated into this database.)",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25345,
+        "area_px": 110124,
+        "density": 0.23015,
+        "chars": 157,
+        "chars_per_1k_ink": 6.19
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1642,
+        427,
+        1665
+      ],
+      "category": "Text",
+      "text": "STATUS: R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1609,
+        "area_px": 4800,
+        "density": 0.33521,
+        "chars": 9,
+        "chars_per_1k_ink": 5.59
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 793,
+    "content": {
+      "n_tokens": 323,
+      "mean": -0.0008,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 222,
+          "token_id": 821,
+          "logprob": -0.125,
+          "text": " data"
+        },
+        {
+          "index": 544,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 272,
+      "mean": -0.0579,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 298,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 660,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 618,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 59,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 102,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 107,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 136,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 257,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 304,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 793,
+      "mean": -0.0202,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 225.28,
+    "std": 77.61,
+    "dark_fraction": 0.1087
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 260471,
+    "rule_px": 0,
+    "covered_px": 247525,
+    "covered_fraction": 0.9503,
+    "uncovered_px": 12946,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          251,
+          192,
+          1529,
+          280
+        ],
+        "ink_px": 12464
+      }
+    ],
+    "cell_px": 24
+  }
+}

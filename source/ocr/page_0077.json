@@ -1,0 +1,299 @@
+{
+  "page": 77,
+  "source_image": "page_0077.png",
+  "elements": [
+    {
+      "bbox": [
+        256,
+        215,
+        858,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5138,
+        "area_px": 18090,
+        "density": 0.28402,
+        "chars": 29,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        215,
+        370,
+        1111,
+        708
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Rent Stabilization Charge\n\n**YEAR ACTIVATED:** 1989\n\n**APPLICATION DESCRIPTION**\nProcesses charges on rent controlled units.\n\n**DATABASE CONTENTS**\nNames, addresses, change data.\n\n**STATUS:** P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0127,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 36401,
+        "area_px": 305320,
+        "density": 0.11922,
+        "chars": 215,
+        "chars_per_1k_ink": 5.91
+      }
+    },
+    {
+      "bbox": [
+        211,
+        867,
+        1475,
+        1265
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** FAIRTAX - Accounts Receivable\n\n**YEAR ACTIVATED:** 1991\n\n**APPLICATION DESCRIPTION**\nCentral repository of all debits and credits relating to NYC taxes.\n\n**DATABASE CONTENTS**\nFinancial information and account periods. All taxes will be incorporated into this database.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 50787,
+        "area_px": 506400,
+        "density": 0.10029,
+        "chars": 306,
+        "chars_per_1k_ink": 6.03
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1427,
+        1390,
+        1794
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** No Good Check Processing\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nProcesses data on payment checks to NYC that could not be cashed due to insufficient funds.\n\n**DATABASE CONTENTS**\nNames, address, dollar amounts.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 43714,
+        "area_px": 436896,
+        "density": 0.10006,
+        "chars": 266,
+        "chars_per_1k_ink": 6.09
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 348,
+    "content": {
+      "n_tokens": 205,
+      "mean": -0.0037,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        },
+        {
+          "index": 85,
+          "token_id": 1699,
+          "logprob": -0.25,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.0919,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 152,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 59,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 146,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 141,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 257,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 263,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.25,
+          "text": "Page"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 348,
+      "mean": -0.0244,
+      "min": -0.75,
+      "p05": -0.2062,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.51,
+    "std": 58.15,
+    "dark_fraction": 0.05878
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 149104,
+    "rule_px": 0,
+    "covered_px": 136040,
+    "covered_fraction": 0.91238,
+    "uncovered_px": 13064,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          228,
+          192,
+          1514,
+          278
+        ],
+        "ink_px": 12603
+      }
+    ],
+    "cell_px": 24
+  }
+}

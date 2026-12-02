@@ -1,0 +1,276 @@
+{
+  "page": 12,
+  "source_image": "page_0012.png",
+  "elements": [
+    {
+      "bbox": [
+        202,
+        178,
+        693,
+        209
+      ],
+      "category": "Text",
+      "text": "hearing from you shortly.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3163,
+        "area_px": 15744,
+        "density": 0.2009,
+        "chars": 25,
+        "chars_per_1k_ink": 7.9
+      }
+    },
+    {
+      "bbox": [
+        199,
+        245,
+        1491,
+        470
+      ],
+      "category": "Text",
+      "text": "If for any reason any portion of my request is denied, please inform me of the reasons for the denial in writing and provide the name and address of the person to whom an appeal should be directed.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 40,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24341,
+        "area_px": 290925,
+        "density": 0.08367,
+        "chars": 197,
+        "chars_per_1k_ink": 8.09
+      }
+    },
+    {
+      "bbox": [
+        594,
+        511,
+        1049,
+        742
+      ],
+      "category": "Text",
+      "text": "Sincerely,\n\nName\n\nAddress, City, Zip Code",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.75,
+          "min": -0.75
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5197,
+        "area_px": 105798,
+        "density": 0.04912,
+        "chars": 41,
+        "chars_per_1k_ink": 7.89
+      }
+    },
+    {
+      "bbox": [
+        815,
+        1948,
+        854,
+        1973
+      ],
+      "category": "Page-footer",
+      "text": "xi",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 293,
+        "area_px": 1000,
+        "density": 0.293,
+        "chars": 2,
+        "chars_per_1k_ink": 6.83
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 205,
+    "content": {
+      "n_tokens": 61,
+      "mean": 0.0,
+      "min": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": []
+    },
+    "layout": {
+      "n_tokens": 81,
+      "mean": -0.0864,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 21,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 122,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 144,
+          "token_id": 1178,
+          "logprob": -0.75,
+          "text": "Text"
+        },
+        {
+          "index": 182,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 45,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 127,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 132,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 171,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 58,
+          "token_id": 16,
+          "logprob": -0.25,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 205,
+      "mean": -0.0341,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 251.83,
+    "std": 26.57,
+    "dark_fraction": 0.01139
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 33040,
+    "rule_px": 0,
+    "covered_px": 32994,
+    "covered_fraction": 0.99861,
+    "uncovered_px": 46,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

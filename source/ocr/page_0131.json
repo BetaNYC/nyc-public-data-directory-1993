@@ -1,0 +1,552 @@
+{
+  "page": 131,
+  "source_image": "page_0131.png",
+  "elements": [
+    {
+      "bbox": [
+        253,
+        211,
+        1110,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Parks and Recreation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7799,
+        "area_px": 26815,
+        "density": 0.29084,
+        "chars": 42,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        213,
+        335,
+        1086,
+        423
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Concession Billing System\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 12236,
+        "area_px": 77528,
+        "density": 0.15783,
+        "chars": 64,
+        "chars_per_1k_ink": 5.23
+      }
+    },
+    {
+      "bbox": [
+        213,
+        462,
+        671,
+        486
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 4935,
+        "area_px": 11575,
+        "density": 0.42635,
+        "chars": 23,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        253,
+        492,
+        1500,
+        647
+      ],
+      "category": "Text",
+      "text": "CBS tracks contract information, leasing, gross receipts, and payment records for all concession contracts. Report categories include Concessions Information, Permit Information, Property/Location Reports, Billing, Payments Reports, and Revenue Reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45520,
+        "area_px": 196248,
+        "density": 0.23195,
+        "chars": 253,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        211,
+        681,
+        548,
+        704
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3909,
+        "area_px": 8184,
+        "density": 0.47764,
+        "chars": 17,
+        "chars_per_1k_ink": 4.35
+      }
+    },
+    {
+      "bbox": [
+        251,
+        710,
+        1500,
+        835
+      ],
+      "category": "Text",
+      "text": "Property amenities/concessions, parklands, insurance certificates, parks & recreation licenses, financial reporting, revenue collection, revenue/expenditure statistics, vendor licenses/permits, fee collections/accounting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 40,
+          "mean": -0.0031,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 38414,
+        "area_px": 157500,
+        "density": 0.2439,
+        "chars": 221,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        207,
+        960,
+        1303,
+        1046
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Forestry Contractual Tracking System\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14037,
+        "area_px": 96135,
+        "density": 0.14601,
+        "chars": 75,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1085,
+        665,
+        1108
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4771,
+        "area_px": 10649,
+        "density": 0.44802,
+        "chars": 23,
+        "chars_per_1k_ink": 4.82
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1115,
+        1500,
+        1334
+      ],
+      "category": "Text",
+      "text": "This system consists of two modules. The Tree Inventory Management System (TRIMS) maintains the tree inventory, records complaints, schedules work orders, and records completed work for the street trees in New York City. Due to staffing cuts, TRIMS is currently used on a limited basis. The Contractual Tracking module maintains the records of all maintenance performed through tree maintenance contracts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 73,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 69860,
+        "area_px": 278520,
+        "density": 0.25083,
+        "chars": 405,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1368,
+        543,
+        1392
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3882,
+        "area_px": 8550,
+        "density": 0.45404,
+        "chars": 17,
+        "chars_per_1k_ink": 4.38
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1398,
+        1453,
+        1459
+      ],
+      "category": "Text",
+      "text": "Contractor directory, service contracts, service contractors, inventory, tree inspections/work orders.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17057,
+        "area_px": 75578,
+        "density": 0.22569,
+        "chars": 102,
+        "chars_per_1k_ink": 5.98
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 626,
+    "content": {
+      "n_tokens": 229,
+      "mean": -0.0049,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 132,
+          "token_id": 72092,
+          "logprob": -0.625,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 322,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 230,
+      "mean": -0.0582,
+      "min": -1.0,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 141,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 343,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 589,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 266,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 337,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 437,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 67,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 150,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 626,
+      "mean": -0.0246,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 228.53,
+    "std": 74.08,
+    "dark_fraction": 0.09792
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 236221,
+    "rule_px": 0,
+    "covered_px": 222420,
+    "covered_fraction": 0.94158,
+    "uncovered_px": 13801,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          227,
+          183,
+          1513,
+          273
+        ],
+        "ink_px": 13095
+      },
+      {
+        "bbox": [
+          830,
+          1962,
+          885,
+          1982
+        ],
+        "ink_px": 524
+      }
+    ],
+    "cell_px": 24
+  }
+}

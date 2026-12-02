@@ -1,0 +1,601 @@
+{
+  "page": 25,
+  "source_image": "page_0025.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        207,
+        893,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1458,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5653,
+        "area_px": 19933,
+        "density": 0.2836,
+        "chars": 31,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        207,
+        298,
+        1456,
+        517
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Boiler and Elevator Periodic Reinspection\n\n**YEAR ACTIVATED:** 3/85\n\n**APPLICATION DESCRIPTION**\nReinspection of Boilers and Elevators that were in violation of the building codes. These reinspections are billed.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 57,
+          "mean": -0.0285,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 39403,
+        "area_px": 272800,
+        "density": 0.14444,
+        "chars": 234,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        207,
+        551,
+        1312,
+        642
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nPublic safety inspections, building code inspections/ violations, miscellaneous billings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 19857,
+        "area_px": 100924,
+        "density": 0.19675,
+        "chars": 111,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        204,
+        735,
+        1234,
+        826
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Boiler Inspection Billing System\n\n**YEAR ACTIVATED:** 12/82",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13114,
+        "area_px": 93840,
+        "density": 0.13975,
+        "chars": 81,
+        "chars_per_1k_ink": 6.18
+      }
+    },
+    {
+      "bbox": [
+        204,
+        862,
+        1286,
+        922
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nTracks the annual inspection and billing of boilers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13532,
+        "area_px": 65331,
+        "density": 0.20713,
+        "chars": 80,
+        "chars_per_1k_ink": 5.91
+      }
+    },
+    {
+      "bbox": [
+        204,
+        955,
+        1434,
+        1046
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nMiscellaneous billings, public safety inspections, building code inspections/violations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": -0.0163,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 19520,
+        "area_px": 112056,
+        "density": 0.1742,
+        "chars": 110,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1140,
+        1434,
+        1231
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Boiler Inspection Routing and Query System\n\n**YEAR ACTIVATED:** 2/85",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14831,
+        "area_px": 112056,
+        "density": 0.13235,
+        "chars": 90,
+        "chars_per_1k_ink": 6.07
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1265,
+        1449,
+        1358
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nThis is an on-line system which produces routing of periodic boiler inspections and monitors inspection dispositions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24795,
+        "area_px": 115902,
+        "density": 0.21393,
+        "chars": 145,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1392,
+        1431,
+        1484
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nPublic safety inspections, miscellaneous billings, building code inspections/violations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18893,
+        "area_px": 112995,
+        "density": 0.1672,
+        "chars": 110,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1578,
+        1206,
+        1669
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Construction Site Safety System\n\n**YEAR ACTIVATED:** 6/85",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12372,
+        "area_px": 91264,
+        "density": 0.13556,
+        "chars": 79,
+        "chars_per_1k_ink": 6.39
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1705,
+        1227,
+        1795
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nTracks compliance with safety codes for high rise construction of new buildings within the city.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20510,
+        "area_px": 92183,
+        "density": 0.22249,
+        "chars": 124,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        197,
+        1831,
+        1282,
+        1891
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nBuilding constructions, noise complaints/violations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12136,
+        "area_px": 65087,
+        "density": 0.18646,
+        "chars": 74,
+        "chars_per_1k_ink": 6.1
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 697,
+    "content": {
+      "n_tokens": 273,
+      "mean": -0.0082,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 126,
+          "token_id": 312,
+          "logprob": -0.75,
+          "text": " re"
+        },
+        {
+          "index": 88,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        },
+        {
+          "index": 346,
+          "token_id": 5457,
+          "logprob": -0.375,
+          "text": "/v"
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 108,
+          "token_id": 693,
+          "logprob": -0.25,
+          "text": "Re"
+        },
+        {
+          "index": 180,
+          "token_id": 14,
+          "logprob": -0.125,
+          "text": "/"
+        },
+        {
+          "index": 181,
+          "token_id": 26557,
+          "logprob": -0.125,
+          "text": " violations"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 253,
+      "mean": -0.0613,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 310,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 316,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 475,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 150,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 205,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 266,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 489,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 697,
+      "mean": -0.0255,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 229.88,
+    "std": 72.24,
+    "dark_fraction": 0.09503
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 227844,
+    "rule_px": 0,
+    "covered_px": 214616,
+    "covered_fraction": 0.94194,
+    "uncovered_px": 13228,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          218,
+          181,
+          1503,
+          269
+        ],
+        "ink_px": 12759
+      }
+    ],
+    "cell_px": 24
+  }
+}

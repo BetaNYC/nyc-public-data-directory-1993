@@ -1,0 +1,617 @@
+{
+  "page": 81,
+  "source_image": "page_0081.png",
+  "elements": [
+    {
+      "bbox": [
+        262,
+        215,
+        861,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1667,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5343,
+        "area_px": 18662,
+        "density": 0.2863,
+        "chars": 29,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        222,
+        371,
+        1021,
+        460
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FAIRTAX - Collections\nYEAR ACTIVATED: 1992",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0066,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 11238,
+        "area_px": 73073,
+        "density": 0.15379,
+        "chars": 60,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        222,
+        498,
+        683,
+        521
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4877,
+        "area_px": 11136,
+        "density": 0.43795,
+        "chars": 23,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        262,
+        525,
+        1484,
+        583
+      ],
+      "category": "Text",
+      "text": "Central processing billing a collection of all taxes not paid when due.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0481,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 11967,
+        "area_px": 72452,
+        "density": 0.16517,
+        "chars": 71,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        222,
+        621,
+        560,
+        645
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3817,
+        "area_px": 8500,
+        "density": 0.44906,
+        "chars": 17,
+        "chars_per_1k_ink": 4.45
+      }
+    },
+    {
+      "bbox": [
+        260,
+        650,
+        1013,
+        680
+      ],
+      "category": "Text",
+      "text": "Warrants information, account periods.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6791,
+        "area_px": 23467,
+        "density": 0.28939,
+        "chars": 38,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        222,
+        714,
+        420,
+        738
+      ],
+      "category": "Text",
+      "text": "STATUS: R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1752,
+        "area_px": 5000,
+        "density": 0.3504,
+        "chars": 9,
+        "chars_per_1k_ink": 5.14
+      }
+    },
+    {
+      "bbox": [
+        218,
+        869,
+        897,
+        955
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Property System\nYEAR ACTIVATED: Unknown",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10837,
+        "area_px": 59421,
+        "density": 0.18238,
+        "chars": 57,
+        "chars_per_1k_ink": 5.26
+      }
+    },
+    {
+      "bbox": [
+        218,
+        993,
+        679,
+        1017
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4964,
+        "area_px": 12064,
+        "density": 0.41147,
+        "chars": 23,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1022,
+        1392,
+        1080
+      ],
+      "category": "Text",
+      "text": "Records information on property descriptions, exemptions, abatements, assessments, remissions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0368,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 16697,
+        "area_px": 67201,
+        "density": 0.24846,
+        "chars": 94,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1116,
+        557,
+        1140
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3794,
+        "area_px": 8525,
+        "density": 0.44504,
+        "chars": 17,
+        "chars_per_1k_ink": 4.48
+      }
+    },
+    {
+      "bbox": [
+        256,
+        1146,
+        1453,
+        1205
+      ],
+      "category": "Text",
+      "text": "Abatements, exemptions, revisions, property type, assessment values, names, addresses, EIN/SSN.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17097,
+        "area_px": 72180,
+        "density": 0.23687,
+        "chars": 95,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1241,
+        416,
+        1265
+      ],
+      "category": "Text",
+      "text": "STATUS: R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1706,
+        "area_px": 5000,
+        "density": 0.3412,
+        "chars": 9,
+        "chars_per_1k_ink": 5.28
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 578,
+    "content": {
+      "n_tokens": 114,
+      "mean": -0.0132,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 169,
+          "token_id": 33531,
+          "logprob": -0.625,
+          "text": " billing"
+        },
+        {
+          "index": 429,
+          "token_id": 11,
+          "logprob": -0.625,
+          "text": ","
+        },
+        {
+          "index": 85,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 130,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 266,
+      "mean": -0.0644,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -1.0,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 144,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 57,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 63,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 272,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 500,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 139,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 192,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 202,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 578,
+      "mean": -0.0329,
+      "min": -1.0,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 243.37,
+    "std": 50.81,
+    "dark_fraction": 0.0428
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 114260,
+    "rule_px": 0,
+    "covered_px": 100880,
+    "covered_fraction": 0.8829,
+    "uncovered_px": 13380,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          235,
+          192,
+          1521,
+          279
+        ],
+        "ink_px": 12902
+      }
+    ],
+    "cell_px": 24
+  }
+}

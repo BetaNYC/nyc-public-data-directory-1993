@@ -1,0 +1,361 @@
+{
+  "page": 34,
+  "source_image": "page_0034.png",
+  "elements": [
+    {
+      "bbox": [
+        275,
+        222,
+        1069,
+        249
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Business Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6513,
+        "area_px": 22344,
+        "density": 0.29149,
+        "chars": 39,
+        "chars_per_1k_ink": 5.99
+      }
+    },
+    {
+      "bbox": [
+        235,
+        283,
+        1504,
+        622
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Energy Cost Savings Program\n\nYEAR ACTIVATED: 1991\n\nAPPLICATION DESCRIPTION\nThis is a tracking system of businesses that are receiving the benefits that this program provides.\n\nDATABASE CONTENTS\nBusiness listing, financial/demographic statistics, client tracking.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0021,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 47062,
+        "area_px": 436050,
+        "density": 0.10793,
+        "chars": 280,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        231,
+        717,
+        1462,
+        1054
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Economic Development Zones\n\nYEAR ACTIVATED: 1991\n\nAPPLICATION DESCRIPTION\nA listing of businesses in the 4 currently defined EDZs that are eligible for services administered by this agency.\n\nDATABASE CONTENTS\nBusiness listing, demographic/financial statistics, client tracking.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 48246,
+        "area_px": 420580,
+        "density": 0.11471,
+        "chars": 295,
+        "chars_per_1k_ink": 6.11
+      }
+    },
+    {
+      "bbox": [
+        228,
+        1148,
+        1401,
+        1457
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Local Development Corporations\n\nYEAR ACTIVATED: 1988\n\nAPPLICATION DESCRIPTION\nThis is a listing of the LDCs throughout the city and the boundaries for the areas that they administer.\n\nDATABASE CONTENTS\nBusiness listing.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 38840,
+        "area_px": 367536,
+        "density": 0.10568,
+        "chars": 237,
+        "chars_per_1k_ink": 6.1
+      }
+    },
+    {
+      "bbox": [
+        226,
+        1551,
+        1441,
+        1767
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Contractor Workforce Analysis\n\nYEAR ACTIVATED:\n\nAPPLICATION DESCRIPTION\nThis is a database of demographic data concerning the labor force of the companies that do business with the City.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 40,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33176,
+        "area_px": 265960,
+        "density": 0.12474,
+        "chars": 204,
+        "chars_per_1k_ink": 6.15
+      }
+    },
+    {
+      "bbox": [
+        226,
+        1801,
+        1517,
+        1892
+      ],
+      "category": "Text",
+      "text": "DATABASE CONTENTS\nDemographic statistics, population statistics, equal employment opportunity records/statistics, contractor directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22366,
+        "area_px": 120621,
+        "density": 0.18542,
+        "chars": 135,
+        "chars_per_1k_ink": 6.04
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 465,
+    "content": {
+      "n_tokens": 245,
+      "mean": -0.0005,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 86,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 128,
+      "mean": -0.0918,
+      "min": -0.75,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 144,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 22,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 50,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 61,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 345,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 351,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 418,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 424,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 255,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 341,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 465,
+      "mean": -0.0272,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 231.18,
+    "std": 70.39,
+    "dark_fraction": 0.08694
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 208622,
+    "rule_px": 0,
+    "covered_px": 196203,
+    "covered_fraction": 0.94047,
+    "uncovered_px": 12419,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          248,
+          196,
+          1525,
+          284
+        ],
+        "ink_px": 12037
+      }
+    ],
+    "cell_px": 24
+  }
+}

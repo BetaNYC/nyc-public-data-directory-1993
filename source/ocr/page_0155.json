@@ -1,0 +1,540 @@
+{
+  "page": 155,
+  "source_image": "page_0155.png",
+  "elements": [
+    {
+      "bbox": [
+        265,
+        213,
+        1308,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Telecommunications and Energy",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1579,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9478,
+        "area_px": 33344,
+        "density": 0.28425,
+        "chars": 51,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        224,
+        370,
+        1330,
+        458
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Cable Television Construction Status\nYEAR ACTIVATED: Unknown",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": -0.0089,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 14864,
+        "area_px": 99450,
+        "density": 0.14946,
+        "chars": 78,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        224,
+        497,
+        687,
+        521
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5148,
+        "area_px": 11575,
+        "density": 0.44475,
+        "chars": 23,
+        "chars_per_1k_ink": 4.47
+      }
+    },
+    {
+      "bbox": [
+        265,
+        526,
+        1062,
+        552
+      ],
+      "category": "Text",
+      "text": "Status of cable television construction.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6935,
+        "area_px": 21519,
+        "density": 0.32227,
+        "chars": 40,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        224,
+        590,
+        564,
+        614
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3955,
+        "area_px": 8525,
+        "density": 0.46393,
+        "chars": 17,
+        "chars_per_1k_ink": 4.3
+      }
+    },
+    {
+      "bbox": [
+        263,
+        620,
+        1386,
+        707
+      ],
+      "category": "Text",
+      "text": "Cable television system construction statistics (updated quarterly), including miles of plant, homes passed, and subscribers.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 22029,
+        "area_px": 98736,
+        "density": 0.22311,
+        "chars": 125,
+        "chars_per_1k_ink": 5.67
+      }
+    },
+    {
+      "bbox": [
+        220,
+        837,
+        1467,
+        925
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Cable Television Consumer Complaint Summary\nYEAR ACTIVATED: Unknown",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15992,
+        "area_px": 112140,
+        "density": 0.14261,
+        "chars": 85,
+        "chars_per_1k_ink": 5.32
+      }
+    },
+    {
+      "bbox": [
+        220,
+        963,
+        684,
+        987
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4939,
+        "area_px": 11600,
+        "density": 0.42578,
+        "chars": 23,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        259,
+        993,
+        1488,
+        1052
+      ],
+      "category": "Text",
+      "text": "Number and type of consumer complaints received by the agency regarding cable television service.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16963,
+        "area_px": 73680,
+        "density": 0.23023,
+        "chars": 97,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1086,
+        560,
+        1110
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3886,
+        "area_px": 8575,
+        "density": 0.45318,
+        "chars": 17,
+        "chars_per_1k_ink": 4.37
+      }
+    },
+    {
+      "bbox": [
+        259,
+        1116,
+        1424,
+        1177
+      ],
+      "category": "Text",
+      "text": "Consumer complaint statistics (updated monthly), including service, billing and other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14975,
+        "area_px": 72168,
+        "density": 0.2075,
+        "chars": 86,
+        "chars_per_1k_ink": 5.74
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 497,
+    "content": {
+      "n_tokens": 104,
+      "mean": -0.0012,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 88,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 226,
+      "mean": -0.0686,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 273,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 68,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 149,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 184,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 284,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 410,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        },
+        {
+          "index": 52,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 497,
+      "mean": -0.0332,
+      "min": -0.875,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 241.51,
+    "std": 54.53,
+    "dark_fraction": 0.05019
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 132469,
+    "rule_px": 0,
+    "covered_px": 119164,
+    "covered_fraction": 0.89956,
+    "uncovered_px": 13305,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          236,
+          188,
+          1522,
+          307
+        ],
+        "ink_px": 12665
+      },
+      {
+        "bbox": [
+          841,
+          1969,
+          896,
+          1989
+        ],
+        "ink_px": 558
+      }
+    ],
+    "cell_px": 24
+  }
+}

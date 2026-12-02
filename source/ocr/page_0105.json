@@ -1,0 +1,268 @@
+{
+  "page": 105,
+  "source_image": "page_0105.png",
+  "elements": [
+    {
+      "bbox": [
+        245,
+        211,
+        1422,
+        242
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Housing Preservation and Development",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -1.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10494,
+        "area_px": 37856,
+        "density": 0.27721,
+        "chars": 58,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        204,
+        366,
+        1422,
+        491
+      ],
+      "category": "Text",
+      "text": "The NYC Department of Housing Preservation and Development is in the process of reviewing database applications in order to prepare entries for inclusion in future editions the Public Data Directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": -0.004,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 33702,
+        "area_px": 154224,
+        "density": 0.21853,
+        "chars": 199,
+        "chars_per_1k_ink": 5.9
+      }
+    },
+    {
+      "bbox": [
+        204,
+        522,
+        1460,
+        618
+      ],
+      "category": "Text",
+      "text": "Pending publication of this information in future editions, the public liaison listed on the agency cover sheet is available to answer questions regarding access to computerized data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31575,
+        "area_px": 122414,
+        "density": 0.25794,
+        "chars": 183,
+        "chars_per_1k_ink": 5.8
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 178,
+    "content": {
+      "n_tokens": 70,
+      "mean": -0.0018,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 106,
+          "token_id": 279,
+          "logprob": -0.125,
+          "text": " the"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 61,
+      "mean": -0.1025,
+      "min": -1.125,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -1.125,
+          "text": "5"
+        },
+        {
+          "index": 29,
+          "token_id": 2665,
+          "logprob": -0.75,
+          "text": "Page"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 128,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 57,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 68,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 23,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 52,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 129,
+          "token_id": 15,
+          "logprob": -0.25,
+          "text": "0"
+        },
+        {
+          "index": 6,
+          "token_id": 19,
+          "logprob": -0.125,
+          "text": "4"
+        },
+        {
+          "index": 50,
+          "token_id": 17,
+          "logprob": -0.125,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 178,
+      "mean": -0.0386,
+      "min": -1.125,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 246.72,
+    "std": 43.19,
+    "dark_fraction": 0.03063
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 88677,
+    "rule_px": 0,
+    "covered_px": 75771,
+    "covered_fraction": 0.85446,
+    "uncovered_px": 12906,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          218,
+          183,
+          1503,
+          303
+        ],
+        "ink_px": 12320
+      },
+      {
+        "bbox": [
+          821,
+          1963,
+          856,
+          1983
+        ],
+        "ink_px": 459
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,688 @@
+{
+  "page": 144,
+  "source_image": "page_0144.png",
+  "elements": [
+    {
+      "bbox": [
+        253,
+        208,
+        1033,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Deputy Mayor for Public Safety",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6683,
+        "area_px": 24273,
+        "density": 0.27533,
+        "chars": 38,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        212,
+        332,
+        1386,
+        453
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Dept. of Probation Family Court Services System\n\n**YEAR ACTIVATED:** 1979",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": -0.024,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 15706,
+        "area_px": 142538,
+        "density": 0.11019,
+        "chars": 95,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        212,
+        492,
+        671,
+        516
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.125,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5053,
+        "area_px": 11525,
+        "density": 0.43844,
+        "chars": 27,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        251,
+        521,
+        1406,
+        614
+      ],
+      "category": "Text",
+      "text": "Case tracking and management information data on juvenile delinquency and PINS (person in need of supervision) cases known to City Probation's Family Court Division.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 29000,
+        "area_px": 107787,
+        "density": 0.26905,
+        "chars": 165,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        212,
+        648,
+        549,
+        672
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3976,
+        "area_px": 8475,
+        "density": 0.46914,
+        "chars": 21,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        251,
+        677,
+        1502,
+        863
+      ],
+      "category": "Text",
+      "text": "Children/confidential, juvenile delinquent, juvenile delinquent reports/statistics, investigations/confidential, crimes, arrests, management reporting, manpower reports/statistics, petitions, probation client reports/statistics, probation clients, research/planning, crime/fire/public hazard statistics, other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54300,
+        "area_px": 233430,
+        "density": 0.23262,
+        "chars": 310,
+        "chars_per_1k_ink": 5.71
+      }
+    },
+    {
+      "bbox": [
+        212,
+        899,
+        764,
+        926
+      ],
+      "category": "Section-header",
+      "text": "### CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5996,
+        "area_px": 14958,
+        "density": 0.40086,
+        "chars": 32,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        249,
+        929,
+        922,
+        958
+      ],
+      "category": "Text",
+      "text": "NYS Family Court Act, Section 166.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5369,
+        "area_px": 20280,
+        "density": 0.26474,
+        "chars": 34,
+        "chars_per_1k_ink": 6.33
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1084,
+        1500,
+        1172
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Corporation Counsel System for the Handicapped\n\n**YEAR ACTIVATED:**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15078,
+        "area_px": 114136,
+        "density": 0.13211,
+        "chars": 89,
+        "chars_per_1k_ink": 5.9
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1211,
+        666,
+        1235
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4795,
+        "area_px": 11525,
+        "density": 0.41605,
+        "chars": 27,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1240,
+        1539,
+        1395
+      ],
+      "category": "Text",
+      "text": "This system is a case-related database consisting of cases of juveniles on whose behalf petitions have been filed in the Family Court, seeking provision of services available to children with handicapping conditions as defined in the New York State Education Law, Section 4401.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 53,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45845,
+        "area_px": 195300,
+        "density": 0.23474,
+        "chars": 277,
+        "chars_per_1k_ink": 6.04
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1432,
+        544,
+        1455
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3885,
+        "area_px": 8136,
+        "density": 0.47751,
+        "chars": 21,
+        "chars_per_1k_ink": 5.41
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1460,
+        1417,
+        1585
+      ],
+      "category": "Text",
+      "text": "Handicapped children, claims against City, financial accounting, administrative reports, miscellaneous billings, child care, education programs, grants/specific funded programs, management reporting, contractor payments, other.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 39,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39506,
+        "area_px": 146875,
+        "density": 0.26898,
+        "chars": 227,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1619,
+        761,
+        1646
+      ],
+      "category": "Section-header",
+      "text": "### CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5896,
+        "area_px": 15568,
+        "density": 0.37873,
+        "chars": 32,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1649,
+        922,
+        1678
+      ],
+      "category": "Text",
+      "text": "NYS Family Court Act, Section 166.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5336,
+        "area_px": 19691,
+        "density": 0.27099,
+        "chars": 34,
+        "chars_per_1k_ink": 6.37
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 824,
+    "content": {
+      "n_tokens": 286,
+      "mean": -0.0035,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 78,
+          "token_id": 67961,
+          "logprob": -0.5,
+          "text": " \"**"
+        },
+        {
+          "index": 139,
+          "token_id": 14374,
+          "logprob": -0.375,
+          "text": "###"
+        },
+        {
+          "index": 92,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 313,
+      "mean": -0.0479,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 149,
+          "token_id": 16,
+          "logprob": -0.875,
+          "text": "1"
+        },
+        {
+          "index": 51,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 446,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 631,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 154,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 392,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 754,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 67,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 160,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 346,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 792,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 824,
+      "mean": -0.0205,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 225.36,
+    "std": 77.74,
+    "dark_fraction": 0.11034
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 259306,
+    "rule_px": 0,
+    "covered_px": 246424,
+    "covered_fraction": 0.95032,
+    "uncovered_px": 12882,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          225,
+          177,
+          1505,
+          269
+        ],
+        "ink_px": 12025
+      },
+      {
+        "bbox": [
+          830,
+          1957,
+          883,
+          1977
+        ],
+        "ink_px": 501
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "page": 55,
+  "source_image": "page_0055.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        213,
+        1016,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of the NYC Comptroller",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1974,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6420,
+        "area_px": 23715,
+        "density": 0.27071,
+        "chars": 37,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        209,
+        338,
+        1357,
+        490
+      ],
+      "category": "Text",
+      "text": "User Bureau: Claims and Adjudications/Labor Law Div./BLA\n\nAPPLICATION NAME: Prevailing Wage Rates\n\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1447,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": -0.0068,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 22266,
+        "area_px": 175032,
+        "density": 0.12721,
+        "chars": 119,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        208,
+        527,
+        672,
+        551
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4982,
+        "area_px": 11575,
+        "density": 0.43041,
+        "chars": 23,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        250,
+        556,
+        1128,
+        587
+      ],
+      "category": "Text",
+      "text": "Prevailing wages rates for unionized trades.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": -0.0278,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 7697,
+        "area_px": 28032,
+        "density": 0.27458,
+        "chars": 44,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        208,
+        621,
+        550,
+        645
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3774,
+        "area_px": 8525,
+        "density": 0.4427,
+        "chars": 17,
+        "chars_per_1k_ink": 4.5
+      }
+    },
+    {
+      "bbox": [
+        248,
+        650,
+        1375,
+        708
+      ],
+      "category": "Text",
+      "text": "Names, SSNs and other data and statistics extracted from State U.I. database.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0221,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 13422,
+        "area_px": 66257,
+        "density": 0.20257,
+        "chars": 77,
+        "chars_per_1k_ink": 5.74
+      }
+    },
+    {
+      "bbox": [
+        206,
+        806,
+        1251,
+        958
+      ],
+      "category": "Text",
+      "text": "User Bureau: Administration\n\nAPPLICATION NAME: Directive 6 Reimbursement Account\n\nYEAR ACTIVATED: n/a",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19547,
+        "area_px": 158967,
+        "density": 0.12296,
+        "chars": 101,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        204,
+        994,
+        669,
+        1018
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0132,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4840,
+        "area_px": 11500,
+        "density": 0.42087,
+        "chars": 23,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1023,
+        1204,
+        1053
+      ],
+      "category": "Text",
+      "text": "Individual employee expense budget expenditures.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9018,
+        "area_px": 29605,
+        "density": 0.30461,
+        "chars": 48,
+        "chars_per_1k_ink": 5.32
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1087,
+        546,
+        1111
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3776,
+        "area_px": 8425,
+        "density": 0.44819,
+        "chars": 17,
+        "chars_per_1k_ink": 4.5
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1117,
+        1305,
+        1147
+      ],
+      "category": "Text",
+      "text": "Employee names, SSNs and expense amounts by category.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9859,
+        "area_px": 32767,
+        "density": 0.30088,
+        "chars": 53,
+        "chars_per_1k_ink": 5.38
+      }
+    },
+    {
+      "bbox": [
+        204,
+        1242,
+        1147,
+        1396
+      ],
+      "category": "Text",
+      "text": "User Bureau: Retirement Systems\n\nAPPLICATION NAME: Pension Related Applications\n\nYEAR ACTIVATED: n/a",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19158,
+        "area_px": 145080,
+        "density": 0.13205,
+        "chars": 100,
+        "chars_per_1k_ink": 5.22
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1432,
+        667,
+        1456
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4844,
+        "area_px": 11450,
+        "density": 0.42306,
+        "chars": 23,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1461,
+        1345,
+        1491
+      ],
+      "category": "Text",
+      "text": "All applications drawing upon pension payroll database.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9785,
+        "area_px": 34069,
+        "density": 0.28721,
+        "chars": 55,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1525,
+        544,
+        1549
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3701,
+        "area_px": 8375,
+        "density": 0.44191,
+        "chars": 17,
+        "chars_per_1k_ink": 4.59
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1554,
+        1432,
+        1646
+      ],
+      "category": "Text",
+      "text": "All pension payroll database-related applications including W4P, Welfare Benefits, Medicare, W2P and 1099R System, Pension On-Line Inquiry.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23674,
+        "area_px": 110298,
+        "density": 0.21464,
+        "chars": 139,
+        "chars_per_1k_ink": 5.87
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 773,
+    "content": {
+      "n_tokens": 193,
+      "mean": -0.0052,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 283,
+          "token_id": 3234,
+          "logprob": -0.375,
+          "text": " State"
+        },
+        {
+          "index": 98,
+          "token_id": 1699,
+          "logprob": -0.25,
+          "text": "\\n"
+        },
+        {
+          "index": 192,
+          "token_id": 23123,
+          "logprob": -0.25,
+          "text": " wages"
+        },
+        {
+          "index": 153,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 338,
+      "mean": -0.0592,
+      "min": -1.0,
+      "p05": -0.3937,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -1.0,
+          "text": "6"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 167,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 6,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 52,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 140,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 312,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 406,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 477,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 23,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 773,
+      "mean": -0.0277,
+      "min": -1.0,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.15,
+    "std": 65.07,
+    "dark_fraction": 0.07271
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 180168,
+    "rule_px": 0,
+    "covered_px": 166763,
+    "covered_fraction": 0.9256,
+    "uncovered_px": 13405,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          221,
+          192,
+          1506,
+          277
+        ],
+        "ink_px": 12690
+      }
+    ],
+    "cell_px": 24
+  }
+}

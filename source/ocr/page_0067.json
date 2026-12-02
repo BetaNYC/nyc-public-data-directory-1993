@@ -1,0 +1,725 @@
+{
+  "page": 67,
+  "source_image": "page_0067.png",
+  "elements": [
+    {
+      "bbox": [
+        277,
+        224,
+        1227,
+        253
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Environmental Protection",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8041,
+        "area_px": 27376,
+        "density": 0.29372,
+        "chars": 46,
+        "chars_per_1k_ink": 5.72
+      }
+    },
+    {
+      "bbox": [
+        237,
+        348,
+        1303,
+        437
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Material Safety Data System (MSDS)\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.0114,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 13535,
+        "area_px": 95310,
+        "density": 0.14201,
+        "chars": 73,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        237,
+        476,
+        701,
+        500
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4822,
+        "area_px": 11525,
+        "density": 0.41839,
+        "chars": 23,
+        "chars_per_1k_ink": 4.77
+      }
+    },
+    {
+      "bbox": [
+        277,
+        505,
+        1448,
+        594
+      ],
+      "category": "Text",
+      "text": "Contains information about New York City located companies that have on their premises hazardous materials above city and federal threshold amounts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25494,
+        "area_px": 104760,
+        "density": 0.24336,
+        "chars": 148,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        235,
+        633,
+        577,
+        657
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3725,
+        "area_px": 8500,
+        "density": 0.43824,
+        "chars": 17,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        275,
+        662,
+        1548,
+        754
+      ],
+      "category": "Text",
+      "text": "Facilities within NYC that use, store, or manufacture hazardous materials as per SARA/City reporting requirements. Detailed inventory of chemicals.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0197,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24984,
+        "area_px": 116380,
+        "density": 0.21468,
+        "chars": 147,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        233,
+        849,
+        1298,
+        937
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Hazardous Materials Response (SRR)\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13285,
+        "area_px": 93104,
+        "density": 0.14269,
+        "chars": 73,
+        "chars_per_1k_ink": 5.49
+      }
+    },
+    {
+      "bbox": [
+        233,
+        976,
+        698,
+        999
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4590,
+        "area_px": 11088,
+        "density": 0.41396,
+        "chars": 23,
+        "chars_per_1k_ink": 5.01
+      }
+    },
+    {
+      "bbox": [
+        273,
+        1005,
+        1445,
+        1092
+      ],
+      "category": "Text",
+      "text": "Contains information about hazardous materials incidents throughout New York City responded to by the Department of Environmental Protection.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23649,
+        "area_px": 102520,
+        "density": 0.23068,
+        "chars": 141,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        233,
+        1131,
+        574,
+        1155
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3698,
+        "area_px": 8475,
+        "density": 0.43634,
+        "chars": 17,
+        "chars_per_1k_ink": 4.6
+      }
+    },
+    {
+      "bbox": [
+        271,
+        1162,
+        1215,
+        1192
+      ],
+      "category": "Text",
+      "text": "Hazardous incidents responded to by DEP/HAZMAT.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8669,
+        "area_px": 29078,
+        "density": 0.29813,
+        "chars": 47,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1286,
+        1396,
+        1375
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Sewer Submission Tracking System (SSTS)\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14363,
+        "area_px": 103151,
+        "density": 0.13924,
+        "chars": 78,
+        "chars_per_1k_ink": 5.43
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1414,
+        696,
+        1438
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4717,
+        "area_px": 11600,
+        "density": 0.40664,
+        "chars": 23,
+        "chars_per_1k_ink": 4.88
+      }
+    },
+    {
+      "bbox": [
+        271,
+        1444,
+        1516,
+        1505
+      ],
+      "category": "Text",
+      "text": "Submissions by private companies of plans to connect to the City sewer system and/or to build private sewer installations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20028,
+        "area_px": 76632,
+        "density": 0.26135,
+        "chars": 122,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1539,
+        572,
+        1563
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3759,
+        "area_px": 8525,
+        "density": 0.44094,
+        "chars": 17,
+        "chars_per_1k_ink": 4.52
+      }
+    },
+    {
+      "bbox": [
+        268,
+        1569,
+        1516,
+        1877
+      ],
+      "category": "Text",
+      "text": "Address directory (consultants/applicants/public and public departments/agencies); administrative/management reports; correspondences (identifiable by street/location searches); fee collections/accounting (review fees for Water Board function); inspection reports (records of NYC/DOT inspections, private sewer, NYS/DOT, NYCTA, PDC/EDC); submission-site connection proposal, private drainage proposal, private sewer plans, contract design review: NYC/DOT, NYS/DOT, NYCTA, NYC PDC/EDC, etc. - identifiable by project number, street/ location.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 118,
+          "mean": -0.0053,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 90561,
+        "area_px": 381612,
+        "density": 0.23731,
+        "chars": 541,
+        "chars_per_1k_ink": 5.97
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 890,
+    "content": {
+      "n_tokens": 311,
+      "mean": -0.0036,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 885,
+          "token_id": 14,
+          "logprob": -0.375,
+          "text": "/"
+        },
+        {
+          "index": 90,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 135,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 781,
+          "token_id": 64031,
+          "logprob": -0.125,
+          "text": "/ag"
+        },
+        {
+          "index": 801,
+          "token_id": 47920,
+          "logprob": -0.125,
+          "text": "/account"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 337,
+      "mean": -0.0553,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -1.0,
+          "text": "7"
+        },
+        {
+          "index": 18,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 358,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 23,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 55,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 61,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 120,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 155,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 653,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 50,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 66,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 211,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 890,
+      "mean": -0.0236,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.21,
+    "std": 79.96,
+    "dark_fraction": 0.11734
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      630.18,
+      802.8
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      210,
+      0,
+      1540,
+      2230
+    ],
+    "ink_px": 280525,
+    "rule_px": 0,
+    "covered_px": 267920,
+    "covered_fraction": 0.95507,
+    "uncovered_px": 12605,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          247,
+          196,
+          1533,
+          285
+        ],
+        "ink_px": 12060
+      }
+    ],
+    "cell_px": 24
+  }
+}

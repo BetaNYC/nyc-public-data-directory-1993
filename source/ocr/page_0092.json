@@ -1,0 +1,453 @@
+{
+  "page": 92,
+  "source_image": "page_0092.png",
+  "elements": [
+    {
+      "bbox": [
+        217,
+        184,
+        381,
+        217
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2120,
+        "area_px": 5445,
+        "density": 0.38935,
+        "chars": 6,
+        "chars_per_1k_ink": 2.83
+      }
+    },
+    {
+      "bbox": [
+        204,
+        227,
+        1001,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF HEALTH</td></tr><tr><td>125 Worth Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19345,
+        "area_px": 322796,
+        "density": 0.05993,
+        "chars": 142,
+        "chars_per_1k_ink": 7.34
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        227,
+        1598,
+        355
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-566-0453</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4549,
+        "area_px": 57276,
+        "density": 0.07942,
+        "chars": 69,
+        "chars_per_1k_ink": 15.17
+      }
+    },
+    {
+      "bbox": [
+        1060,
+        389,
+        1598,
+        518
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0167,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 2476,
+        "area_px": 57720,
+        "density": 0.0429,
+        "chars": 37,
+        "chars_per_1k_ink": 14.94
+      }
+    },
+    {
+      "bbox": [
+        215,
+        674,
+        526,
+        707
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4064,
+        "area_px": 10642,
+        "density": 0.38188,
+        "chars": 14,
+        "chars_per_1k_ink": 3.44
+      }
+    },
+    {
+      "bbox": [
+        200,
+        753,
+        995,
+        980
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Charles Troob</td></tr><tr><td>Assistant Commissioner</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9736,
+        "area_px": 180011,
+        "density": 0.05409,
+        "chars": 86,
+        "chars_per_1k_ink": 8.83
+      }
+    },
+    {
+      "bbox": [
+        1056,
+        753,
+        1598,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-5180</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4439,
+        "area_px": 57344,
+        "density": 0.07741,
+        "chars": 69,
+        "chars_per_1k_ink": 15.54
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1092,
+        625,
+        1125
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5639,
+        "area_px": 13728,
+        "density": 0.41077,
+        "chars": 17,
+        "chars_per_1k_ink": 3.01
+      }
+    },
+    {
+      "bbox": [
+        196,
+        1153,
+        1492,
+        1885
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Health promotes and protects the health and quality of life of City residents by enforcing compliance with the City Health Code and administering a broad range of public health programs and services including, but not limited to: monitoring and controlling tuberculosis, gonorrhea, syphilis, and other communicable diseases; providing prevention and treatment programs for pregnant women, infants, children, homeless families, and inmates; investigating and eliminating environmental health hazards; inspecting restaurants and other facilities; and monitoring blood banks and clinical laboratories. The Department's services also include prevention of AIDS and HIV-related illnesses, and AIDS counseling, surveillance, testing, and research. The Department's Office of Chief Medical Examiner provides forensic medical services.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 152,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 82378,
+        "area_px": 941139,
+        "density": 0.08753,
+        "chars": 878,
+        "chars_per_1k_ink": 10.66
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 650,
+    "content": {
+      "n_tokens": 335,
+      "mean": -0.0007,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 247,
+          "token_id": 1472,
+          "logprob": -0.25,
+          "text": "></"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.069,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 137,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 213,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 224,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 267,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 368,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 54,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 151,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 153,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 295,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 650,
+      "mean": -0.0198,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.47,
+    "std": 60.15,
+    "dark_fraction": 0.06344
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 143802,
+    "rule_px": 8347,
+    "covered_px": 134746,
+    "covered_fraction": 0.99477,
+    "uncovered_px": 709,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

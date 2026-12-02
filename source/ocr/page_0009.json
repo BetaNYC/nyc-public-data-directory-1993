@@ -1,0 +1,351 @@
+{
+  "page": 9,
+  "source_image": "page_0009.png",
+  "elements": [
+    {
+      "bbox": [
+        192,
+        165,
+        1496,
+        733
+      ],
+      "category": "Text",
+      "text": "This situation can arise either where the information you request is not retrievable under existing programs or where it is intermingled with confidential or FOIL-sensitive data and cannot be extracted without reprogramming. Note, however, that where removal or screening of confidential or FOIL-sensitive data presents a problem, it may sometimes be more cost-effective for the agency to reprogram than to manually delete portions of a printout. Where these situations arise, possible solutions should be discussed with the agency.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 96,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 72959,
+        "area_px": 732970,
+        "density": 0.09954,
+        "chars": 532,
+        "chars_per_1k_ink": 7.29
+      }
+    },
+    {
+      "bbox": [
+        192,
+        835,
+        769,
+        865
+      ],
+      "category": "Section-header",
+      "text": "### 3. User Systems Requirements",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": -0.0536,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5724,
+        "area_px": 17546,
+        "density": 0.32623,
+        "chars": 32,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        186,
+        901,
+        1492,
+        1670
+      ],
+      "category": "Text",
+      "text": "In making requests to City agencies for electronic data, you should be aware that City agencies are not required to make data format or other changes in order to ensure hardware and/or software compatibility with your computer system. In many instances, agency databases reside in large mainframe systems and the data is not readily usable by personal computer systems. In other instances, special application software is required to view the data. The agency Public Liaisons listed in the Directory are available to provide you with access to further information regarding hardware and software compatibility. Discussion with agency personnel may suggest ways to accommodate your needs without imposing additional burdens upon the agency.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 123,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 103905,
+        "area_px": 987615,
+        "density": 0.10521,
+        "chars": 739,
+        "chars_per_1k_ink": 7.11
+      }
+    },
+    {
+      "bbox": [
+        186,
+        1774,
+        688,
+        1802
+      ],
+      "category": "Section-header",
+      "text": "### 4. Coverage of Directory",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3978,
+        "area_px": 14065,
+        "density": 0.28283,
+        "chars": 28,
+        "chars_per_1k_ink": 7.04
+      }
+    },
+    {
+      "bbox": [
+        285,
+        1840,
+        1490,
+        1872
+      ],
+      "category": "Text",
+      "text": "The Directory contains entries for most Mayoral agencies and",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8493,
+        "area_px": 38688,
+        "density": 0.21953,
+        "chars": 60,
+        "chars_per_1k_ink": 7.06
+      }
+    },
+    {
+      "bbox": [
+        797,
+        1940,
+        876,
+        1966
+      ],
+      "category": "Page-footer",
+      "text": "viii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 513,
+        "area_px": 2187,
+        "density": 0.23457,
+        "chars": 4,
+        "chars_per_1k_ink": 7.8
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 465,
+    "content": {
+      "n_tokens": 245,
+      "mean": -0.0015,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 166,
+          "token_id": 14374,
+          "logprob": -0.375,
+          "text": "###"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 127,
+      "mean": -0.064,
+      "min": -0.75,
+      "p05": -0.4625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 180,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 441,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 147,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 350,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 388,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 18,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 23,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 143,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 153,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 191,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 465,
+      "mean": -0.0183,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.51,
+    "std": 67.97,
+    "dark_fraction": 0.08244
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 195895,
+    "rule_px": 200,
+    "covered_px": 195572,
+    "covered_fraction": 0.99937,
+    "uncovered_px": 123,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

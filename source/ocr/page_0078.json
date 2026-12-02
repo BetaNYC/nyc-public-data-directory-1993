@@ -1,0 +1,305 @@
+{
+  "page": 78,
+  "source_image": "page_0078.png",
+  "elements": [
+    {
+      "bbox": [
+        271,
+        217,
+        868,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5104,
+        "area_px": 17342,
+        "density": 0.29431,
+        "chars": 29,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        229,
+        371,
+        1001,
+        707
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: FAIRTAX - Records\nYEAR ACTIVATED: 1992\nAPPLICATION DESCRIPTION\nWill replace the next two subsystems.\nDATABASE CONTENTS\nSee next two subsystems.\nSTATUS: P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1579,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 46,
+          "mean": -0.0082,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 32216,
+        "area_px": 261612,
+        "density": 0.12314,
+        "chars": 171,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        224,
+        837,
+        1482,
+        1233
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Mortgage Deed System\nYEAR ACTIVATED: Unknown\nAPPLICATION DESCRIPTION\nRecords dates on all legal instruments filed with the City Register including deeds, mortgages and liens.\nDATABASE CONTENTS\nNames, address, instrument type, instrument, instrument cross reference.\nSTATUS: P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0021,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 52735,
+        "area_px": 501480,
+        "density": 0.10516,
+        "chars": 293,
+        "chars_per_1k_ink": 5.56
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1362,
+        1336,
+        1731
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Uniform Commercial Code/Federal Lien\nYEAR ACTIVATED: 1989\nAPPLICATION DESCRIPTION\nRecords legal debts.\nDATABASE CONTENTS\nNames and addresses of debtors, secured parties, cross reference to filing location of documents.\nSTATUS: P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 43968,
+        "area_px": 416640,
+        "density": 0.10553,
+        "chars": 246,
+        "chars_per_1k_ink": 5.59
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 313,
+    "content": {
+      "n_tokens": 167,
+      "mean": -0.003,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 85,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 96,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 186,
+          "token_id": 8451,
+          "logprob": -0.125,
+          "text": " Register"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.1114,
+      "min": -0.75,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 47,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 140,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 59,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 236,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 53,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 129,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 138,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 146,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 313,
+      "mean": -0.0331,
+      "min": -0.75,
+      "p05": -0.3,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.69,
+    "std": 57.75,
+    "dark_fraction": 0.05792
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 146591,
+    "rule_px": 0,
+    "covered_px": 134023,
+    "covered_fraction": 0.91426,
+    "uncovered_px": 12568,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          243,
+          192,
+          1522,
+          279
+        ],
+        "ink_px": 12189
+      }
+    ],
+    "cell_px": 24
+  }
+}

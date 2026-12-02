@@ -1,0 +1,716 @@
+{
+  "page": 130,
+  "source_image": "page_0130.png",
+  "elements": [
+    {
+      "bbox": [
+        267,
+        215,
+        1128,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Parks and Recreation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7546,
+        "area_px": 25770,
+        "density": 0.29282,
+        "chars": 42,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        226,
+        338,
+        1067,
+        425
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: ABCD Site Rating System\nYEAR ACTIVATED: 1984",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0066,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 11400,
+        "area_px": 73744,
+        "density": 0.15459,
+        "chars": 62,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        226,
+        464,
+        687,
+        488
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": -0.2917,
+          "min": -0.875
+        }
+      },
+      "ink": {
+        "ink_px": 4835,
+        "area_px": 11500,
+        "density": 0.42043,
+        "chars": 27,
+        "chars_per_1k_ink": 5.58
+      }
+    },
+    {
+      "bbox": [
+        265,
+        494,
+        1503,
+        676
+      ],
+      "category": "Text",
+      "text": "The ABCD Site Rating System maintains all ratings data on properties and playgrounds undergoing ABCD, Neighborhood Parks Restoration (NPR), Audit, and Jointly Operated Playground inspections. The ratings are based upon the conditions found in the parks during inspection. Inspections were suspended in June 1991.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54248,
+        "area_px": 225822,
+        "density": 0.24022,
+        "chars": 312,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        224,
+        715,
+        563,
+        738
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3686,
+        "area_px": 8112,
+        "density": 0.45439,
+        "chars": 21,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        263,
+        743,
+        1361,
+        866
+      ],
+      "category": "Text",
+      "text": "Administrative reports, building/structure inspections, inspection reports, public facilities inspections, public safety inspections, quality control inspections, inventory, parklands.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31030,
+        "area_px": 135780,
+        "density": 0.22853,
+        "chars": 184,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        220,
+        960,
+        1242,
+        1047
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Capital Projects Tracking System\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12858,
+        "area_px": 89584,
+        "density": 0.14353,
+        "chars": 71,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        220,
+        1086,
+        683,
+        1109
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4645,
+        "area_px": 11088,
+        "density": 0.41892,
+        "chars": 27,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        260,
+        1115,
+        1519,
+        1236
+      ],
+      "category": "Text",
+      "text": "The Capital Projects Tracking System (CPTS) is a project management tool for all capital projects. The system comprises five modules: InterFund Agreement, Management Services, Design Status, Construction, and a Consultant/Contractor database.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 45,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 40287,
+        "area_px": 153110,
+        "density": 0.26312,
+        "chars": 242,
+        "chars_per_1k_ink": 6.01
+      }
+    },
+    {
+      "bbox": [
+        220,
+        1271,
+        560,
+        1294
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3637,
+        "area_px": 8136,
+        "density": 0.44703,
+        "chars": 21,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        260,
+        1301,
+        1485,
+        1395
+      ],
+      "category": "Text",
+      "text": "Capital construction contracts, capital budget/expenditures, address directory, contractor directory, capital construction contractors, capital projects, building constructions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 30371,
+        "area_px": 116090,
+        "density": 0.26162,
+        "chars": 177,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1490,
+        1279,
+        1577
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Computer Aided Drafting and Design\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13194,
+        "area_px": 93104,
+        "density": 0.14171,
+        "chars": 73,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1615,
+        681,
+        1638
+      ],
+      "category": "Section-header",
+      "text": "### APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4527,
+        "area_px": 11112,
+        "density": 0.4074,
+        "chars": 27,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1644,
+        1420,
+        1705
+      ],
+      "category": "Text",
+      "text": "The CADD system provides automation of drafting and design functions to the Parks Capital Projects Design unit.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18230,
+        "area_px": 71858,
+        "density": 0.25369,
+        "chars": 111,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1741,
+        558,
+        1764
+      ],
+      "category": "Section-header",
+      "text": "### DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3616,
+        "area_px": 8160,
+        "density": 0.44314,
+        "chars": 21,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1769,
+        1436,
+        1831
+      ],
+      "category": "Text",
+      "text": "Land use, capital projects, building modifications/repairs, building energy usage, building constructions.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17461,
+        "area_px": 74025,
+        "density": 0.23588,
+        "chars": 106,
+        "chars_per_1k_ink": 6.07
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 869,
+    "content": {
+      "n_tokens": 287,
+      "mean": -0.0035,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 133,
+          "token_id": 14374,
+          "logprob": -0.875,
+          "text": "###"
+        },
+        {
+          "index": 88,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 340,
+      "mean": -0.0507,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 62,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 525,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 536,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 51,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 67,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 154,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 255,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 279,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 698,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 869,
+      "mean": -0.022,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.57,
+    "std": 79.57,
+    "dark_fraction": 0.11517
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 275112,
+    "rule_px": 0,
+    "covered_px": 261571,
+    "covered_fraction": 0.95078,
+    "uncovered_px": 13541,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          237,
+          192,
+          1516,
+          277
+        ],
+        "ink_px": 12577
+      },
+      {
+        "bbox": [
+          840,
+          1963,
+          893,
+          1983
+        ],
+        "ink_px": 498
+      }
+    ],
+    "cell_px": 24
+  }
+}

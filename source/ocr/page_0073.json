@@ -1,0 +1,299 @@
+{
+  "page": 73,
+  "source_image": "page_0073.png",
+  "elements": [
+    {
+      "bbox": [
+        263,
+        216,
+        863,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5277,
+        "area_px": 18030,
+        "density": 0.29268,
+        "chars": 29,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        222,
+        341,
+        1522,
+        709
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Match Warrant and Vendor\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nMatches Department of Finance Warrant file to NYC DGS-Municipal Supplies file.\n\n**DATABASE CONTENTS**\nNYC vendors and related identification information.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1316,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": -0.0057,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 47054,
+        "area_px": 481740,
+        "density": 0.09768,
+        "chars": 273,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        218,
+        837,
+        1520,
+        1235
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Landlord Information Returns\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nSystem records all office and non-office building responses and changes to owners names and addresses.\n\n**DATABASE CONTENTS**\nNames and Addresses of landlords and Commercial Rent information related to same.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 57545,
+        "area_px": 521600,
+        "density": 0.11032,
+        "chars": 331,
+        "chars_per_1k_ink": 5.75
+      }
+    },
+    {
+      "bbox": [
+        214,
+        1364,
+        1497,
+        1827
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** FAIRTAX - Returns Processing\n\n**YEAR ACTIVATED:** 1991\n\n**APPLICATION DESCRIPTION**\nCentral system to process all Returns Based Taxes. Depending on tax, system records changes due to Federal and State Audit, processes annual and quarterly taxpayer liabilities, returns, payments, etc.\n\n**DATABASE CONTENTS**\nNon-Financial and Non-Taxpayer Identification data relating to returns based taxpayers.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 99,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 73529,
+        "area_px": 598810,
+        "density": 0.12279,
+        "chars": 432,
+        "chars_per_1k_ink": 5.88
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 384,
+    "content": {
+      "n_tokens": 241,
+      "mean": -0.0016,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 85,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.0919,
+      "min": -0.875,
+      "p05": -0.6125,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.875,
+          "text": "3"
+        },
+        {
+          "index": 265,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 48,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 64,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        },
+        {
+          "index": 53,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 259,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 22,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 59,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 148,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 384,
+      "mean": -0.0212,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.9,
+    "std": 66.99,
+    "dark_fraction": 0.07998
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 196913,
+    "rule_px": 0,
+    "covered_px": 183405,
+    "covered_fraction": 0.9314,
+    "uncovered_px": 13508,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          235,
+          192,
+          1520,
+          279
+        ],
+        "ink_px": 13090
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "page": 49,
+  "source_image": "page_0049.png",
+  "elements": [
+    {
+      "bbox": [
+        243,
+        190,
+        408,
+        222
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2123,
+        "area_px": 5678,
+        "density": 0.3739,
+        "chars": 6,
+        "chars_per_1k_ink": 2.83
+      }
+    },
+    {
+      "bbox": [
+        229,
+        232,
+        1033,
+        633
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>OFFICE OF THE COMPTROLLER</td></tr><tr><td>1 Centre Street, Room 530</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21692,
+        "area_px": 326432,
+        "density": 0.06645,
+        "chars": 156,
+        "chars_per_1k_ink": 7.19
+      }
+    },
+    {
+      "bbox": [
+        1090,
+        232,
+        1628,
+        358
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-2508</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3824,
+        "area_px": 55753,
+        "density": 0.06859,
+        "chars": 69,
+        "chars_per_1k_ink": 18.04
+      }
+    },
+    {
+      "bbox": [
+        1090,
+        393,
+        1628,
+        521
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0417,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 2491,
+        "area_px": 57070,
+        "density": 0.04365,
+        "chars": 37,
+        "chars_per_1k_ink": 14.85
+      }
+    },
+    {
+      "bbox": [
+        241,
+        675,
+        553,
+        708
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4076,
+        "area_px": 10676,
+        "density": 0.38179,
+        "chars": 14,
+        "chars_per_1k_ink": 3.43
+      }
+    },
+    {
+      "bbox": [
+        226,
+        754,
+        1028,
+        978
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Deena Ghaly</td></tr><tr><td>FOIL Officer</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9166,
+        "area_px": 182156,
+        "density": 0.05032,
+        "chars": 74,
+        "chars_per_1k_ink": 8.07
+      }
+    },
+    {
+      "bbox": [
+        1086,
+        754,
+        1626,
+        880
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-669-3857</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4257,
+        "area_px": 56704,
+        "density": 0.07507,
+        "chars": 69,
+        "chars_per_1k_ink": 16.21
+      }
+    },
+    {
+      "bbox": [
+        237,
+        1089,
+        650,
+        1122
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5724,
+        "area_px": 14144,
+        "density": 0.40469,
+        "chars": 17,
+        "chars_per_1k_ink": 2.97
+      }
+    },
+    {
+      "bbox": [
+        221,
+        1150,
+        1523,
+        1873
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>An independently elected official, the Comptroller advises the Mayor, the City Council, and the public of the City's financial condition, and makes recommendations on City operations, fiscal policies, and financial transactions. The Comptroller also investigates all matters relating to the City's finances, registers proposed contracts, verifies budget authorization and codes for contracts, determines credit needs, terms and conditions, prepares warrants for payment, and issues and sells City obligations. In addition, the Comptroller's office conducts performance analyses of City agencies and programs to eliminate waste and fraud; helps ensure the safeguarding of assets and the accuracy of accounting data, audits all City financial transactions, and settles and adjusts all claims for or against the City. The Comptroller also manages the sinking funds and all other City-held trust funds, including five pension funds, maintains the City's accounts and provides agencies with monthly statements; and publishes the City's annual financial statement.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0893,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 198,
+          "mean": -0.0006,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 101791,
+        "area_px": 952224,
+        "density": 0.1069,
+        "chars": 1091,
+        "chars_per_1k_ink": 10.72
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 706,
+    "content": {
+      "n_tokens": 390,
+      "mean": -0.0019,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 254,
+          "token_id": 1472,
+          "logprob": -0.625,
+          "text": "></"
+        },
+        {
+          "index": 702,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0625,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 42,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 231,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 367,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 476,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 494,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 11,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 48,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 54,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 144,
+          "token_id": 15,
+          "logprob": -0.375,
+          "text": "0"
+        },
+        {
+          "index": 155,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 706,
+      "mean": -0.0174,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.05,
+    "std": 63.77,
+    "dark_fraction": 0.07064
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      627.12,
+      800.28
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      209,
+      0,
+      1532,
+      2223
+    ],
+    "ink_px": 163441,
+    "rule_px": 6722,
+    "covered_px": 155144,
+    "covered_fraction": 0.98995,
+    "uncovered_px": 1575,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

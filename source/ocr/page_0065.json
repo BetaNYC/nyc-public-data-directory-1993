@@ -1,0 +1,586 @@
+{
+  "page": 65,
+  "source_image": "page_0065.png",
+  "elements": [
+    {
+      "bbox": [
+        264,
+        213,
+        928,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Employment",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6024,
+        "area_px": 20553,
+        "density": 0.2931,
+        "chars": 32,
+        "chars_per_1k_ink": 5.31
+      }
+    },
+    {
+      "bbox": [
+        223,
+        337,
+        1382,
+        398
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Job Training and Partnership Act (JTPA) Participants",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": -0.0089,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12662,
+        "area_px": 71610,
+        "density": 0.17682,
+        "chars": 70,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        223,
+        433,
+        685,
+        456
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED: 1968",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3866,
+        "area_px": 11064,
+        "density": 0.34942,
+        "chars": 20,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        223,
+        495,
+        687,
+        518
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4844,
+        "area_px": 11112,
+        "density": 0.43593,
+        "chars": 23,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        262,
+        523,
+        1288,
+        617
+      ],
+      "category": "Text",
+      "text": "This system maintains a database of DOE participant demographics and transactions for City, and State Reporting, audit, and DOE management.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 24371,
+        "area_px": 97185,
+        "density": 0.25077,
+        "chars": 139,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        223,
+        652,
+        563,
+        675
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3729,
+        "area_px": 8136,
+        "density": 0.45833,
+        "chars": 17,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        262,
+        680,
+        1524,
+        802
+      ],
+      "category": "Text",
+      "text": "Job Training and Partnership Act Participant demographics, participant transactions. Grants/programs/contracts histories, individual participant employment/training history (names and ssn's are confidential), job placement statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 40259,
+        "area_px": 154734,
+        "density": 0.26018,
+        "chars": 234,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        219,
+        930,
+        842,
+        1017
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: JTPA Payroll\nYEAR ACTIVATED: 1968",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0066,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 9270,
+        "area_px": 54648,
+        "density": 0.16963,
+        "chars": 51,
+        "chars_per_1k_ink": 5.5
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1054,
+        683,
+        1077
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4529,
+        "area_px": 11136,
+        "density": 0.4067,
+        "chars": 23,
+        "chars_per_1k_ink": 5.08
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1084,
+        1446,
+        1145
+      ],
+      "category": "Text",
+      "text": "Payroll of JTPA Participants for supplementary stipends and work experience programs. Wage, Stipend, withholding.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19391,
+        "area_px": 73470,
+        "density": 0.26393,
+        "chars": 113,
+        "chars_per_1k_ink": 5.83
+      }
+    },
+    {
+      "bbox": [
+        218,
+        1178,
+        561,
+        1201
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3598,
+        "area_px": 8208,
+        "density": 0.43835,
+        "chars": 17,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        258,
+        1208,
+        1462,
+        1301
+      ],
+      "category": "Text",
+      "text": "Wage, Stipend, withholding of JTPA participants. Individual participant support payments history (names and ssn's are confidential), grants/programs/contract payment histories.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 29878,
+        "area_px": 112894,
+        "density": 0.26466,
+        "chars": 176,
+        "chars_per_1k_ink": 5.89
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 609,
+    "content": {
+      "n_tokens": 180,
+      "mean": -0.0035,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 169,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 88,
+          "token_id": 8,
+          "logprob": -0.125,
+          "text": ")"
+        },
+        {
+          "index": 384,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 247,
+      "mean": -0.0628,
+      "min": -0.875,
+      "p05": -0.4625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 541,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 418,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 62,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 112,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 275,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 363,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 407,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 446,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 286,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 440,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 609,
+      "mean": -0.0273,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.62,
+    "std": 64.33,
+    "dark_fraction": 0.07096
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 175577,
+    "rule_px": 0,
+    "covered_px": 162421,
+    "covered_fraction": 0.92507,
+    "uncovered_px": 13156,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          234,
+          186,
+          1520,
+          275
+        ],
+        "ink_px": 12356
+      },
+      {
+        "bbox": [
+          840,
+          1964,
+          875,
+          1984
+        ],
+        "ink_px": 412
+      }
+    ],
+    "cell_px": 24
+  }
+}

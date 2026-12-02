@@ -1,0 +1,552 @@
+{
+  "page": 137,
+  "source_image": "page_0137.png",
+  "elements": [
+    {
+      "bbox": [
+        257,
+        214,
+        901,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Personnel",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5904,
+        "area_px": 19230,
+        "density": 0.30702,
+        "chars": 31,
+        "chars_per_1k_ink": 5.25
+      }
+    },
+    {
+      "bbox": [
+        216,
+        340,
+        1041,
+        427
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Unemployment Insurance\nYEAR ACTIVATED: 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0147,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 12057,
+        "area_px": 72248,
+        "density": 0.16688,
+        "chars": 61,
+        "chars_per_1k_ink": 5.06
+      }
+    },
+    {
+      "bbox": [
+        216,
+        466,
+        682,
+        489
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 5171,
+        "area_px": 11136,
+        "density": 0.46435,
+        "chars": 23,
+        "chars_per_1k_ink": 4.45
+      }
+    },
+    {
+      "bbox": [
+        255,
+        496,
+        1502,
+        619
+      ],
+      "category": "Text",
+      "text": "This application allows the Department of Personnel to track Unemployment Insurance claims against New York City and appeal decisions when termination is for cause. This system also provides a means to check for possible overpayment on claims.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 41,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 44506,
+        "area_px": 153760,
+        "density": 0.28945,
+        "chars": 243,
+        "chars_per_1k_ink": 5.46
+      }
+    },
+    {
+      "bbox": [
+        214,
+        653,
+        557,
+        676
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3978,
+        "area_px": 8208,
+        "density": 0.48465,
+        "chars": 17,
+        "chars_per_1k_ink": 4.27
+      }
+    },
+    {
+      "bbox": [
+        255,
+        683,
+        1303,
+        740
+      ],
+      "category": "Text",
+      "text": "City employee/personnel, personnel records, employee certifications.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13127,
+        "area_px": 60436,
+        "density": 0.2172,
+        "chars": 68,
+        "chars_per_1k_ink": 5.18
+      }
+    },
+    {
+      "bbox": [
+        212,
+        871,
+        1422,
+        957
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Citywide Equal Employment Database System\nYEAR ACTIVATED: 1991",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15867,
+        "area_px": 104661,
+        "density": 0.1516,
+        "chars": 80,
+        "chars_per_1k_ink": 5.04
+      }
+    },
+    {
+      "bbox": [
+        210,
+        994,
+        677,
+        1018
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4987,
+        "area_px": 11625,
+        "density": 0.42899,
+        "chars": 23,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1024,
+        1485,
+        1175
+      ],
+      "category": "Text",
+      "text": "An Equal Employment Opportunity database utilized to produce Federally mandated reports and statistical analysis of the City's workforce and labor pools. The system also allows the Department of Personnel to identify and remedy manifest cases of under utilization.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 48477,
+        "area_px": 185428,
+        "density": 0.26143,
+        "chars": 264,
+        "chars_per_1k_ink": 5.45
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1214,
+        553,
+        1238
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4148,
+        "area_px": 8550,
+        "density": 0.48515,
+        "chars": 17,
+        "chars_per_1k_ink": 4.1
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1244,
+        1457,
+        1368
+      ],
+      "category": "Text",
+      "text": "Administrative reports, audits, city employee/personnel, employee transactions, management reports, manpower reports/statistics, statistics/demographic, applicant tracking, complaint tracking, training tracking.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": -0.0069,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 39432,
+        "area_px": 150250,
+        "density": 0.26244,
+        "chars": 211,
+        "chars_per_1k_ink": 5.35
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 577,
+    "content": {
+      "n_tokens": 183,
+      "mean": -0.0048,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 128,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 83,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 558,
+          "token_id": 42525,
+          "logprob": -0.25,
+          "text": "/stat"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 227,
+      "mean": -0.0567,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 213,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 110,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 402,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 48,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 297,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 308,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 509,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 52,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 577,
+      "mean": -0.0251,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 232.07,
+    "std": 69.69,
+    "dark_fraction": 0.08728
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 211707,
+    "rule_px": 0,
+    "covered_px": 197654,
+    "covered_fraction": 0.93362,
+    "uncovered_px": 14053,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          227,
+          186,
+          1512,
+          277
+        ],
+        "ink_px": 13178
+      },
+      {
+        "bbox": [
+          831,
+          1968,
+          885,
+          1987
+        ],
+        "ink_px": 539
+      }
+    ],
+    "cell_px": 24
+  }
+}

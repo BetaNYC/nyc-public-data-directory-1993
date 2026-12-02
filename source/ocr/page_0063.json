@@ -1,0 +1,719 @@
+{
+  "page": 63,
+  "source_image": "page_0063.png",
+  "elements": [
+    {
+      "bbox": [
+        242,
+        203,
+        902,
+        232
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Correction",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5688,
+        "area_px": 19890,
+        "density": 0.28597,
+        "chars": 32,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        201,
+        329,
+        1199,
+        417
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inmate Intake Monitoring System\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 13038,
+        "area_px": 87736,
+        "density": 0.1486,
+        "chars": 70,
+        "chars_per_1k_ink": 5.37
+      }
+    },
+    {
+      "bbox": [
+        201,
+        454,
+        660,
+        479
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 5087,
+        "area_px": 11882,
+        "density": 0.42813,
+        "chars": 23,
+        "chars_per_1k_ink": 4.52
+      }
+    },
+    {
+      "bbox": [
+        240,
+        485,
+        1459,
+        578
+      ],
+      "category": "Text",
+      "text": "To ensure that all newly admitted inmates are given a medical examination and are assigned a bed within 24 hours, according to legal requirements.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25624,
+        "area_px": 113739,
+        "density": 0.22529,
+        "chars": 146,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        201,
+        612,
+        538,
+        636
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3999,
+        "area_px": 8375,
+        "density": 0.47749,
+        "chars": 17,
+        "chars_per_1k_ink": 4.25
+      }
+    },
+    {
+      "bbox": [
+        240,
+        642,
+        1419,
+        704
+      ],
+      "category": "Text",
+      "text": "Inmate reports/statistics, new admission inmates, admission date/time, housing date/time.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15770,
+        "area_px": 74529,
+        "density": 0.2116,
+        "chars": 89,
+        "chars_per_1k_ink": 5.64
+      }
+    },
+    {
+      "bbox": [
+        197,
+        830,
+        1195,
+        918
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inmate Overload Tracking System\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12533,
+        "area_px": 88377,
+        "density": 0.14181,
+        "chars": 70,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        195,
+        956,
+        656,
+        980
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4606,
+        "area_px": 11325,
+        "density": 0.40671,
+        "chars": 23,
+        "chars_per_1k_ink": 4.99
+      }
+    },
+    {
+      "bbox": [
+        235,
+        986,
+        1496,
+        1078
+      ],
+      "category": "Text",
+      "text": "To ensure that inmates who are transferred from one facility to another facility are housed within 12 hours, according to legal requirements.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23487,
+        "area_px": 117645,
+        "density": 0.19964,
+        "chars": 141,
+        "chars_per_1k_ink": 6.0
+      }
+    },
+    {
+      "bbox": [
+        195,
+        1112,
+        534,
+        1136
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3676,
+        "area_px": 8275,
+        "density": 0.44423,
+        "chars": 17,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        235,
+        1142,
+        1295,
+        1204
+      ],
+      "category": "Text",
+      "text": "Inmate reports/statistics, transfer inmates, transfer date/time, housing date/time.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14392,
+        "area_px": 67032,
+        "density": 0.2147,
+        "chars": 83,
+        "chars_per_1k_ink": 5.77
+      }
+    },
+    {
+      "bbox": [
+        191,
+        1332,
+        1114,
+        1420
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: State Ready tracking System\nYEAR ACTIVATED: 1991",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0069,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 12085,
+        "area_px": 81168,
+        "density": 0.14889,
+        "chars": 66,
+        "chars_per_1k_ink": 5.46
+      }
+    },
+    {
+      "bbox": [
+        191,
+        1458,
+        652,
+        1482
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4573,
+        "area_px": 10776,
+        "density": 0.42437,
+        "chars": 23,
+        "chars_per_1k_ink": 5.03
+      }
+    },
+    {
+      "bbox": [
+        231,
+        1489,
+        1432,
+        1581
+      ],
+      "category": "Text",
+      "text": "To notify New York State Department of Correction of inmates due to be transferred to State Correctional facilities. Inmates are identified by NYSID number.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 30,
+          "mean": -0.0042,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 25788,
+        "area_px": 112065,
+        "density": 0.23012,
+        "chars": 156,
+        "chars_per_1k_ink": 6.05
+      }
+    },
+    {
+      "bbox": [
+        191,
+        1617,
+        532,
+        1641
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3578,
+        "area_px": 8225,
+        "density": 0.43502,
+        "chars": 17,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        231,
+        1647,
+        627,
+        1677
+      ],
+      "category": "Text",
+      "text": "State ready inmates.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3596,
+        "area_px": 11940,
+        "density": 0.30117,
+        "chars": 20,
+        "chars_per_1k_ink": 5.56
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 778,
+    "content": {
+      "n_tokens": 202,
+      "mean": -0.0037,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 577,
+          "token_id": 14849,
+          "logprob": -0.125,
+          "text": " tracking"
+        },
+        {
+          "index": 685,
+          "token_id": 13,
+          "logprob": -0.125,
+          "text": "."
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 334,
+      "mean": -0.0453,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 22,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 252,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 636,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 59,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 108,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 257,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 714,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 57,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 778,
+      "mean": -0.0215,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 233.76,
+    "std": 67.14,
+    "dark_fraction": 0.07909
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 190672,
+    "rule_px": 0,
+    "covered_px": 177520,
+    "covered_fraction": 0.93102,
+    "uncovered_px": 13152,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          214,
+          174,
+          1499,
+          264
+        ],
+        "ink_px": 12564
+      }
+    ],
+    "cell_px": 24
+  }
+}

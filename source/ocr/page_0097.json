@@ -1,0 +1,984 @@
+{
+  "page": 97,
+  "source_image": "page_0097.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        211,
+        839,
+        240
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1528,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5235,
+        "area_px": 17490,
+        "density": 0.29931,
+        "chars": 28,
+        "chars_per_1k_ink": 5.35
+      }
+    },
+    {
+      "bbox": [
+        215,
+        273,
+        1021,
+        302
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: AIDS Reporting System",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7550,
+        "area_px": 24090,
+        "density": 0.31341,
+        "chars": 39,
+        "chars_per_1k_ink": 5.17
+      }
+    },
+    {
+      "bbox": [
+        215,
+        336,
+        513,
+        360
+      ],
+      "category": "Text",
+      "text": "YEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3100,
+        "area_px": 7425,
+        "density": 0.41751,
+        "chars": 15,
+        "chars_per_1k_ink": 4.84
+      }
+    },
+    {
+      "bbox": [
+        215,
+        400,
+        692,
+        423
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5212,
+        "area_px": 11424,
+        "density": 0.45623,
+        "chars": 24,
+        "chars_per_1k_ink": 4.6
+      }
+    },
+    {
+      "bbox": [
+        255,
+        430,
+        1396,
+        460
+      ],
+      "category": "Text",
+      "text": "Medical and case tracking system related to HIV patients.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10192,
+        "area_px": 35278,
+        "density": 0.28891,
+        "chars": 57,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        215,
+        494,
+        556,
+        517
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3854,
+        "area_px": 8160,
+        "density": 0.4723,
+        "chars": 17,
+        "chars_per_1k_ink": 4.41
+      }
+    },
+    {
+      "bbox": [
+        255,
+        523,
+        1520,
+        615
+      ],
+      "category": "Text",
+      "text": "Senior citizens care, inmates, geographics/maps, goals/mandates /objectives, research/planning, death certificates, demographic statistics, health records/reports/statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": -0.025,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 30901,
+        "area_px": 117273,
+        "density": 0.2635,
+        "chars": 174,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        213,
+        649,
+        773,
+        676
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6311,
+        "area_px": 15624,
+        "density": 0.40393,
+        "chars": 28,
+        "chars_per_1k_ink": 4.44
+      }
+    },
+    {
+      "bbox": [
+        255,
+        679,
+        1358,
+        831
+      ],
+      "category": "Text",
+      "text": "Public Health Law Sec. 206(i) (j).\nNew York City Health Code Sec. 11.07(a) (2).\n10 New York Codes Rules and Regulations Sec. 24-1.2 and 63.1 et seq.\nPublic Health Law Article 27-F(a).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 71,
+          "mean": -0.0053,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 28603,
+        "area_px": 168300,
+        "density": 0.16995,
+        "chars": 183,
+        "chars_per_1k_ink": 6.4
+      }
+    },
+    {
+      "bbox": [
+        210,
+        928,
+        1212,
+        1015
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Births On-Line Record Retrieval\nYEAR ACTIVATED: 1981",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 12510,
+        "area_px": 87912,
+        "density": 0.1423,
+        "chars": 70,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1053,
+        673,
+        1076
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4848,
+        "area_px": 11136,
+        "density": 0.43534,
+        "chars": 23,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1083,
+        1514,
+        1171
+      ],
+      "category": "Text",
+      "text": "An on-line system for accessing confidential Birth Records data required for the issuance of Birth Records certification to the individual.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23656,
+        "area_px": 112229,
+        "density": 0.21078,
+        "chars": 139,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1209,
+        550,
+        1232
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3669,
+        "area_px": 8184,
+        "density": 0.44831,
+        "chars": 17,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1239,
+        525,
+        1264
+      ],
+      "category": "Text",
+      "text": "Birth records.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2380,
+        "area_px": 7176,
+        "density": 0.33166,
+        "chars": 14,
+        "chars_per_1k_ink": 5.88
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1303,
+        769,
+        1329
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6059,
+        "area_px": 15093,
+        "density": 0.40144,
+        "chars": 28,
+        "chars_per_1k_ink": 4.62
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1333,
+        785,
+        1389
+      ],
+      "category": "Text",
+      "text": "Administrative Code 17-169.\nHealth Code Sec. 201.07.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8418,
+        "area_px": 30609,
+        "density": 0.27502,
+        "chars": 52,
+        "chars_per_1k_ink": 6.18
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1490,
+        968,
+        1576
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Induced Termination\nYEAR ACTIVATED: 1971",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10766,
+        "area_px": 65946,
+        "density": 0.16325,
+        "chars": 58,
+        "chars_per_1k_ink": 5.39
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1615,
+        669,
+        1638
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4665,
+        "area_px": 11040,
+        "density": 0.42255,
+        "chars": 23,
+        "chars_per_1k_ink": 4.93
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1644,
+        1435,
+        1705
+      ],
+      "category": "Text",
+      "text": "Confidential Information regarding the circumstances for an induced termination of pregnancy.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15902,
+        "area_px": 73470,
+        "density": 0.21644,
+        "chars": 93,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1740,
+        547,
+        1763
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3653,
+        "area_px": 8112,
+        "density": 0.45032,
+        "chars": 17,
+        "chars_per_1k_ink": 4.65
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1769,
+        702,
+        1797
+      ],
+      "category": "Text",
+      "text": "Immigration statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4052,
+        "area_px": 13195,
+        "density": 0.30709,
+        "chars": 23,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1834,
+        767,
+        1860
+      ],
+      "category": "Section-header",
+      "text": "CONFIDENTIALITY REQUIREMENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6086,
+        "area_px": 15039,
+        "density": 0.40468,
+        "chars": 28,
+        "chars_per_1k_ink": 4.6
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1865,
+        782,
+        1892
+      ],
+      "category": "Text",
+      "text": "Health Code Sec. 203.07(c).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0192,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4263,
+        "area_px": 15008,
+        "density": 0.28405,
+        "chars": 27,
+        "chars_per_1k_ink": 6.33
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 1114,
+    "content": {
+      "n_tokens": 285,
+      "mean": -0.0066,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 284,
+          "token_id": 44145,
+          "logprob": -0.375,
+          "text": "ographics"
+        },
+        {
+          "index": 291,
+          "token_id": 608,
+          "logprob": -0.375,
+          "text": " /"
+        },
+        {
+          "index": 506,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        },
+        {
+          "index": 398,
+          "token_id": 8,
+          "logprob": -0.25,
+          "text": ")"
+        },
+        {
+          "index": 1109,
+          "token_id": 1337,
+          "logprob": -0.25,
+          "text": "(c"
+        },
+        {
+          "index": 285,
+          "token_id": 36793,
+          "logprob": -0.125,
+          "text": "/maps"
+        },
+        {
+          "index": 416,
+          "token_id": 2877,
+          "logprob": -0.125,
+          "text": "(a"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 481,
+      "mean": -0.0515,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 21,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 99,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 540,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 902,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 1003,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 1086,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 110,
+          "token_id": 1178,
+          "logprob": -0.5,
+          "text": "Text"
+        },
+        {
+          "index": 265,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 319,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 1114,
+      "mean": -0.0241,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 229.44,
+    "std": 72.87,
+    "dark_fraction": 0.09377
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 225670,
+    "rule_px": 0,
+    "covered_px": 211885,
+    "covered_fraction": 0.93892,
+    "uncovered_px": 13785,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          183,
+          1511,
+          274
+        ],
+        "ink_px": 12770
+      },
+      {
+        "bbox": [
+          829,
+          1963,
+          864,
+          1983
+        ],
+        "ink_px": 418
+      }
+    ],
+    "cell_px": 24
+  }
+}

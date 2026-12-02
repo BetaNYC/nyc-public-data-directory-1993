@@ -1,0 +1,459 @@
+{
+  "page": 64,
+  "source_image": "page_0064.png",
+  "elements": [
+    {
+      "bbox": [
+        221,
+        185,
+        384,
+        217
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2169,
+        "area_px": 5412,
+        "density": 0.40078,
+        "chars": 6,
+        "chars_per_1k_ink": 2.77
+      }
+    },
+    {
+      "bbox": [
+        208,
+        228,
+        1003,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF EMPLOYMENT</td></tr><tr><td>220 Church Street, 5th Floor</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": -0.0019,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 20713,
+        "area_px": 322400,
+        "density": 0.06425,
+        "chars": 158,
+        "chars_per_1k_ink": 7.63
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        228,
+        1598,
+        357
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-433-3001</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4003,
+        "area_px": 57276,
+        "density": 0.06989,
+        "chars": 69,
+        "chars_per_1k_ink": 17.24
+      }
+    },
+    {
+      "bbox": [
+        1062,
+        391,
+        1598,
+        520
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>212-964-8983</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3541,
+        "area_px": 57276,
+        "density": 0.06182,
+        "chars": 67,
+        "chars_per_1k_ink": 18.92
+      }
+    },
+    {
+      "bbox": [
+        218,
+        674,
+        528,
+        707
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4054,
+        "area_px": 10608,
+        "density": 0.38216,
+        "chars": 14,
+        "chars_per_1k_ink": 3.45
+      }
+    },
+    {
+      "bbox": [
+        204,
+        754,
+        997,
+        981
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Beverly Cheuvront</td></tr><tr><td>220 Church Street, Room 513</td></tr><tr><td>New York, N.Y. 10013</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0021,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 13695,
+        "area_px": 181716,
+        "density": 0.07536,
+        "chars": 133,
+        "chars_per_1k_ink": 9.71
+      }
+    },
+    {
+      "bbox": [
+        1058,
+        754,
+        1596,
+        882
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-433-6735</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3957,
+        "area_px": 57792,
+        "density": 0.06847,
+        "chars": 69,
+        "chars_per_1k_ink": 17.44
+      }
+    },
+    {
+      "bbox": [
+        215,
+        1091,
+        626,
+        1123
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5530,
+        "area_px": 13629,
+        "density": 0.40575,
+        "chars": 17,
+        "chars_per_1k_ink": 3.07
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1153,
+        1491,
+        1885
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Using Federal, State, and City funds, the Department of Employment seeks to bridge the gap between the City's labor force capacity and work force needs. In partnership with business, educational institutions, labor, and community-based groups, the Department provides vocational development, employment training, job placement, and educational programs to the unemployed and underemployed, including dislocated workers, and economically disadvantaged adults and young people such as substance abusers, ex-offenders, inmates, older workers, refugees, homeless individuals and families, high school dropouts, veterans, and people with disabilities. In addition, the Department provides services to public assistance recipients as a key part of the City's welfare reform efforts.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 149,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 78418,
+        "area_px": 943890,
+        "density": 0.08308,
+        "chars": 809,
+        "chars_per_1k_ink": 10.32
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 706,
+    "content": {
+      "n_tokens": 391,
+      "mean": -0.0006,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 83,
+          "token_id": 522,
+          "logprob": -0.125,
+          "text": "</"
+        },
+        {
+          "index": 381,
+          "token_id": 522,
+          "logprob": -0.125,
+          "text": "</"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 183,
+      "mean": -0.0683,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 144,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 160,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 323,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 486,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 497,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 22,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        },
+        {
+          "index": 43,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 54,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 220,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 328,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 503,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 706,
+      "mean": -0.0181,
+      "min": -0.75,
+      "p05": -0.0938,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.37,
+    "std": 60.34,
+    "dark_fraction": 0.06368
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 144814,
+    "rule_px": 8077,
+    "covered_px": 136080,
+    "covered_fraction": 0.9952,
+    "uncovered_px": 657,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

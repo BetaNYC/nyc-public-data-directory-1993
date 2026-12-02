@@ -1,0 +1,713 @@
+{
+  "page": 94,
+  "source_image": "page_0094.png",
+  "elements": [
+    {
+      "bbox": [
+        256,
+        215,
+        838,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5118,
+        "area_px": 16791,
+        "density": 0.30481,
+        "chars": 28,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        215,
+        338,
+        1279,
+        426
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Daily Time Sheet - Data Entry Wang\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": -0.006,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 13319,
+        "area_px": 94162,
+        "density": 0.14145,
+        "chars": 73,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        215,
+        465,
+        677,
+        489
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 5057,
+        "area_px": 11500,
+        "density": 0.43974,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        256,
+        495,
+        1071,
+        525
+      ],
+      "category": "Text",
+      "text": "Inspector's Daily Time Sheet Information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7328,
+        "area_px": 25141,
+        "density": 0.29148,
+        "chars": 41,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        215,
+        558,
+        555,
+        582
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3966,
+        "area_px": 8475,
+        "density": 0.46796,
+        "chars": 17,
+        "chars_per_1k_ink": 4.29
+      }
+    },
+    {
+      "bbox": [
+        254,
+        588,
+        1376,
+        650
+      ],
+      "category": "Text",
+      "text": "Research/planning, projects/programs, building/structure inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0192,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 12942,
+        "area_px": 70308,
+        "density": 0.18408,
+        "chars": 69,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        211,
+        775,
+        1496,
+        862
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Day Camp Inspection Reports Data Center VS-65\nYEAR ACTIVATED:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14383,
+        "area_px": 112464,
+        "density": 0.12789,
+        "chars": 79,
+        "chars_per_1k_ink": 5.49
+      }
+    },
+    {
+      "bbox": [
+        211,
+        900,
+        675,
+        924
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4817,
+        "area_px": 11550,
+        "density": 0.41706,
+        "chars": 23,
+        "chars_per_1k_ink": 4.77
+      }
+    },
+    {
+      "bbox": [
+        251,
+        930,
+        1479,
+        990
+      ],
+      "category": "Text",
+      "text": "Day camp Inspection Report forms, which record the outcome of inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13004,
+        "area_px": 74481,
+        "density": 0.17459,
+        "chars": 74,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1024,
+        552,
+        1048
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3897,
+        "area_px": 8500,
+        "density": 0.45847,
+        "chars": 17,
+        "chars_per_1k_ink": 4.36
+      }
+    },
+    {
+      "bbox": [
+        249,
+        1054,
+        1491,
+        1147
+      ],
+      "category": "Text",
+      "text": "Other complaints, health licenses/permits, environmental inspections/violations, inspection reports, public complaints, health inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25508,
+        "area_px": 114855,
+        "density": 0.22209,
+        "chars": 139,
+        "chars_per_1k_ink": 5.45
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1272,
+        1311,
+        1360
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inspection Report Forms - Data Entry\nYEAR ACTIVATED: 1985",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13725,
+        "area_px": 97544,
+        "density": 0.14071,
+        "chars": 75,
+        "chars_per_1k_ink": 5.46
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1399,
+        671,
+        1423
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5060,
+        "area_px": 11500,
+        "density": 0.44,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1429,
+        1506,
+        1491
+      ],
+      "category": "Text",
+      "text": "Inspection outcomes for restaurants, public health engineering, radiation inspection and other permitted establishments.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21345,
+        "area_px": 78813,
+        "density": 0.27083,
+        "chars": 120,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1524,
+        549,
+        1548
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3718,
+        "area_px": 8475,
+        "density": 0.4387,
+        "chars": 17,
+        "chars_per_1k_ink": 4.57
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1554,
+        1447,
+        1647
+      ],
+      "category": "Text",
+      "text": "Health inspections, public complaints, inspection reports, health licenses/permits, health code inspections/violations, other complaints.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23657,
+        "area_px": 112236,
+        "density": 0.21078,
+        "chars": 137,
+        "chars_per_1k_ink": 5.79
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 756,
+    "content": {
+      "n_tokens": 180,
+      "mean": -0.0028,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 260,
+          "token_id": 56974,
+          "logprob": -0.25,
+          "text": " inspections"
+        },
+        {
+          "index": 87,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 132,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 334,
+      "mean": -0.0442,
+      "min": -0.75,
+      "p05": -0.25,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 114,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 360,
+          "token_id": 16,
+          "logprob": -0.75,
+          "text": "1"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 280,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 284,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 407,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 515,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 572,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 617,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 756,
+      "mean": -0.0213,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.43,
+    "std": 66.19,
+    "dark_fraction": 0.07811
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 190219,
+    "rule_px": 0,
+    "covered_px": 176844,
+    "covered_fraction": 0.92969,
+    "uncovered_px": 13375,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          192,
+          1505,
+          276
+        ],
+        "ink_px": 12927
+      }
+    ],
+    "cell_px": 24
+  }
+}

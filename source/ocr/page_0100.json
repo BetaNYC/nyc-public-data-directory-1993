@@ -1,0 +1,456 @@
+{
+  "page": 100,
+  "source_image": "page_0100.png",
+  "elements": [
+    {
+      "bbox": [
+        261,
+        214,
+        844,
+        243
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5227,
+        "area_px": 17400,
+        "density": 0.3004,
+        "chars": 28,
+        "chars_per_1k_ink": 5.36
+      }
+    },
+    {
+      "bbox": [
+        220,
+        338,
+        1498,
+        524
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Permit On-Line System\n\n**YEAR ACTIVATED:** 1976\n\n**APPLICATION DESCRIPTION**\nAn on-line record of permitted establishments and individuals.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 39,
+          "mean": -0.0128,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 27686,
+        "area_px": 237677,
+        "density": 0.11649,
+        "chars": 161,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        220,
+        558,
+        1422,
+        649
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nDaycare centers, vendor licenses/permits, health licenses/permits.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15862,
+        "area_px": 109940,
+        "density": 0.14428,
+        "chars": 88,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        220,
+        683,
+        1154,
+        802
+      ],
+      "category": "Text",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**\nPublic Health Law Section 2805-g(3).\n10 New York Codes Rules & Reg. Sec. 751.9(m).\nCivil Practice Law and Rules Sec. 4504 (A).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0021,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 26622,
+        "area_px": 111480,
+        "density": 0.23881,
+        "chars": 159,
+        "chars_per_1k_ink": 5.97
+      }
+    },
+    {
+      "bbox": [
+        216,
+        931,
+        1118,
+        1017
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Vital Records & Statistics\n\n**YEAR ACTIVATED:**",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11097,
+        "area_px": 78039,
+        "density": 0.1422,
+        "chars": 69,
+        "chars_per_1k_ink": 6.22
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1054,
+        1514,
+        1179
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nUpdates birth certification file and death on-line lookup file; prints birth and death registers and statistical reports; produces monthly tapes for Federal and State agencies.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 35,
+          "mean": -0.0107,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 36129,
+        "area_px": 161375,
+        "density": 0.22388,
+        "chars": 204,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1213,
+        1395,
+        1304
+      ],
+      "category": "Text",
+      "text": "**DATABASE CONTENTS**\nChild care, miscellaneous statistics, death certificates, birth records, administrative reports.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20745,
+        "area_px": 107916,
+        "density": 0.19223,
+        "chars": 118,
+        "chars_per_1k_ink": 5.69
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1337,
+        1191,
+        1489
+      ],
+      "category": "Text",
+      "text": "**CONFIDENTIALITY REQUIREMENTS**\nPublic Health Law Sec. 2805-g(3)\n10 New York Codes Rules and Reg. Sec. 751.9(m).\nHealth Code Secs. 201.07, 205.07, and 207.11.\nNew York City Administrative Code Sec. 17-169.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 91,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33521,
+        "area_px": 148410,
+        "density": 0.22587,
+        "chars": 206,
+        "chars_per_1k_ink": 6.15
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 573,
+    "content": {
+      "n_tokens": 291,
+      "mean": -0.0034,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.375,
+          "text": " \"**"
+        },
+        {
+          "index": 367,
+          "token_id": 26,
+          "logprob": -0.375,
+          "text": ";"
+        },
+        {
+          "index": 104,
+          "token_id": 2082,
+          "logprob": -0.125,
+          "text": "An"
+        },
+        {
+          "index": 215,
+          "token_id": 12676,
+          "logprob": -0.125,
+          "text": "Public"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 167,
+      "mean": -0.0689,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 59,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 132,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 334,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 57,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 276,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 282,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 340,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 405,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 468,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 573,
+      "mean": -0.022,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.46,
+    "std": 66.2,
+    "dark_fraction": 0.07807
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 190054,
+    "rule_px": 0,
+    "covered_px": 176889,
+    "covered_fraction": 0.93073,
+    "uncovered_px": 13165,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          187,
+          1509,
+          276
+        ],
+        "ink_px": 12645
+      },
+      {
+        "bbox": [
+          834,
+          1963,
+          869,
+          1984
+        ],
+        "ink_px": 405
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,707 @@
+{
+  "page": 26,
+  "source_image": "page_0026.png",
+  "elements": [
+    {
+      "bbox": [
+        275,
+        217,
+        916,
+        246
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Buildings",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1458,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5502,
+        "area_px": 19230,
+        "density": 0.28612,
+        "chars": 31,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        235,
+        341,
+        1336,
+        432
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Electrical Control Inspection System\nYEAR ACTIVATED: 4/85",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": -0.0069,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 13409,
+        "area_px": 101200,
+        "density": 0.1325,
+        "chars": 75,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        233,
+        467,
+        694,
+        491
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 4815,
+        "area_px": 11525,
+        "density": 0.41779,
+        "chars": 23,
+        "chars_per_1k_ink": 4.78
+      }
+    },
+    {
+      "bbox": [
+        273,
+        496,
+        1509,
+        739
+      ],
+      "category": "Text",
+      "text": "This system tracks the flow of Bureau of Electrical Control (BEC) Applications for electrical work from initiation through inspection and certificate issuance, including generation of work permits and violation notices. System calculates and tracks fees and generates monthly accounting/billing statements. Modules handle tracking of electricians and corporations, licensing, geo-graphical inspector routing and information center activities.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0461,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 69,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 75361,
+        "area_px": 301340,
+        "density": 0.25009,
+        "chars": 442,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        233,
+        777,
+        571,
+        800
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0347,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3620,
+        "area_px": 8136,
+        "density": 0.44494,
+        "chars": 17,
+        "chars_per_1k_ink": 4.7
+      }
+    },
+    {
+      "bbox": [
+        271,
+        805,
+        1444,
+        867
+      ],
+      "category": "Text",
+      "text": "Building code inspections/violations, electrical licenses/permits, miscellaneous billings, public safety inspections.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0263,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19572,
+        "area_px": 73836,
+        "density": 0.26507,
+        "chars": 117,
+        "chars_per_1k_ink": 5.98
+      }
+    },
+    {
+      "bbox": [
+        229,
+        991,
+        1289,
+        1082
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Elevator Inspection Billing System\nYEAR ACTIVATED: 12/82",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13027,
+        "area_px": 97428,
+        "density": 0.13371,
+        "chars": 74,
+        "chars_per_1k_ink": 5.68
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1117,
+        690,
+        1141
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4694,
+        "area_px": 11525,
+        "density": 0.40729,
+        "chars": 23,
+        "chars_per_1k_ink": 4.9
+      }
+    },
+    {
+      "bbox": [
+        269,
+        1147,
+        1489,
+        1208
+      ],
+      "category": "Text",
+      "text": "This batch system generates bills for the periodic inspection of elevators, which are inspected and billed twice a year.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19606,
+        "area_px": 75578,
+        "density": 0.25941,
+        "chars": 120,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        229,
+        1242,
+        568,
+        1265
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3477,
+        "area_px": 8160,
+        "density": 0.4261,
+        "chars": 17,
+        "chars_per_1k_ink": 4.89
+      }
+    },
+    {
+      "bbox": [
+        267,
+        1270,
+        1446,
+        1331
+      ],
+      "category": "Text",
+      "text": "Miscellaneous billings, public safety inspections, building code inspections/violations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14448,
+        "area_px": 74214,
+        "density": 0.19468,
+        "chars": 88,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        227,
+        1459,
+        827,
+        1547
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Loft System\nYEAR ACTIVATED: 12/83",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8856,
+        "area_px": 53400,
+        "density": 0.16584,
+        "chars": 51,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        227,
+        1583,
+        688,
+        1608
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4508,
+        "area_px": 11986,
+        "density": 0.37611,
+        "chars": 23,
+        "chars_per_1k_ink": 5.1
+      }
+    },
+    {
+      "bbox": [
+        265,
+        1614,
+        1465,
+        1701
+      ],
+      "category": "Text",
+      "text": "Tracking of all lofts in the City of New York. Used to determine if loft complied with regulations or if violations were issued.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18777,
+        "area_px": 105512,
+        "density": 0.17796,
+        "chars": 128,
+        "chars_per_1k_ink": 6.82
+      }
+    },
+    {
+      "bbox": [
+        227,
+        1741,
+        566,
+        1764
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0125,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3418,
+        "area_px": 8160,
+        "density": 0.41887,
+        "chars": 17,
+        "chars_per_1k_ink": 4.97
+      }
+    },
+    {
+      "bbox": [
+        267,
+        1769,
+        820,
+        1798
+      ],
+      "category": "Text",
+      "text": "Loft board licenses/permits.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4532,
+        "area_px": 17143,
+        "density": 0.26436,
+        "chars": 28,
+        "chars_per_1k_ink": 6.18
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 817,
+    "content": {
+      "n_tokens": 238,
+      "mean": -0.0037,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 129,
+          "token_id": 72092,
+          "logprob": -0.75,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 84,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 337,
+      "mean": -0.043,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 64,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 111,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 636,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 642,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 59,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 101,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 138,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 247,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 817,
+      "mean": -0.0194,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 229.15,
+    "std": 73.09,
+    "dark_fraction": 0.09567
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 230459,
+    "rule_px": 0,
+    "covered_px": 217622,
+    "covered_fraction": 0.9443,
+    "uncovered_px": 12837,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          246,
+          192,
+          1525,
+          279
+        ],
+        "ink_px": 12473
+      }
+    ],
+    "cell_px": 24
+  }
+}

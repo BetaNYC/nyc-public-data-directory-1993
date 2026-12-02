@@ -1,0 +1,345 @@
+{
+  "page": 17,
+  "source_image": "page_0017.png",
+  "elements": [
+    {
+      "bbox": [
+        528,
+        171,
+        1187,
+        195
+      ],
+      "category": "Title",
+      "text": "TABLE OF CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1447,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3385,
+        "area_px": 16575,
+        "density": 0.20422,
+        "chars": 17,
+        "chars_per_1k_ink": 5.02
+      }
+    },
+    {
+      "bbox": [
+        207,
+        295,
+        428,
+        318
+      ],
+      "category": "Section-header",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1181,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1379,
+        "area_px": 5376,
+        "density": 0.25651,
+        "chars": 6,
+        "chars_per_1k_ink": 4.35
+      }
+    },
+    {
+      "bbox": [
+        1366,
+        295,
+        1502,
+        318
+      ],
+      "category": "Section-header",
+      "text": "PAGE",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 867,
+        "area_px": 3312,
+        "density": 0.26178,
+        "chars": 4,
+        "chars_per_1k_ink": 4.61
+      }
+    },
+    {
+      "bbox": [
+        198,
+        387,
+        1485,
+        1767
+      ],
+      "category": "Text",
+      "text": "AGING, Department for the 1\nBUILDINGS, Department of 4\nBUSINESS SERVICES, Department of 15\nCAMPAIGN FINANCE Board New York City 20\nCITY PLANNING, Department of 22\nCOMPTROLLER, Office of the NYC 32\nCONSUMER AFFAIRS, Department of 40\nCONTRACTS, Mayor's Office of 42\nCORRECTION, Department of 44\nEMPLOYMENT, Department of 47\nENVIRONMENTAL PROTECTION, Department of 49\nFINANCE, Department of 54\nFINANCIAL INFORMATION SERVICES Agency 65\nFIRE Department 67\nGENERAL SERVICES, Department of 71\nHEALTH, Department of 75\nHOUSING PRESERVATION AND DEVELOPMENT, Department of 87\nHUMAN RESOURCES Administration 89\nJUVENILE JUSTICE, Department of 91\nLABOR RELATIONS, Office of 96\nLANDMARKS PRESERVATION Commission 98\nLAW Department 100\nLOFT BOARD New York City 102\nMANAGEMENT AND BUDGET Office of 104\nMENTAL HEALTH, M. RETARD. & ALCO. SERV., Department of 109\nPARKS AND RECREATION, Department of 112\nPERSONNEL, Department of 117\nPOLICE Department 121\nPROBATION, Department of 123\nPUBLIC SAFETY, Office of the Deputy Mayor for 125\nRECORDS AND INFORMATION SERVICES, Department of 128\nSANITATION, Department of 130\nSHERIFF, Office of the City 132\nTAXI AND LIMOUSINE Commission 134\nTELECOMMUNICATIONS AND ENERGY Department of 137\nTRANSPORTATION, Department of 139\nYOUTH SERVICES, Department of 151",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1313,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 424,
+          "mean": -0.0024,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 280549,
+        "area_px": 1769625,
+        "density": 0.15854,
+        "chars": 1278,
+        "chars_per_1k_ink": 4.56
+      }
+    },
+    {
+      "bbox": [
+        817,
+        1860,
+        876,
+        1886
+      ],
+      "category": "Page-footer",
+      "text": "xvi",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 608,
+        "area_px": 1647,
+        "density": 0.36916,
+        "chars": 3,
+        "chars_per_1k_ink": 4.93
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 616,
+    "content": {
+      "n_tokens": 433,
+      "mean": -0.0026,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 201,
+          "token_id": 8696,
+          "logprob": -0.625,
+          "text": "COM"
+        },
+        {
+          "index": 546,
+          "token_id": 5887,
+          "logprob": -0.25,
+          "text": " Department"
+        },
+        {
+          "index": 113,
+          "token_id": 37374,
+          "logprob": -0.125,
+          "text": "PAGE"
+        },
+        {
+          "index": 384,
+          "token_id": 1532,
+          "logprob": -0.125,
+          "text": " New"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 105,
+      "mean": -0.0905,
+      "min": -0.875,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 46,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 132,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 56,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 121,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 84,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 126,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 138,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 54,
+          "token_id": 19,
+          "logprob": -0.25,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 616,
+      "mean": -0.0175,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 219.58,
+    "std": 83.24,
+    "dark_fraction": 0.13165
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 296517,
+    "rule_px": 8837,
+    "covered_px": 286788,
+    "covered_fraction": 0.9969,
+    "uncovered_px": 892,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          1374,
+          354,
+          1510,
+          357
+        ],
+        "ink_px": 404
+      }
+    ],
+    "cell_px": 24
+  }
+}

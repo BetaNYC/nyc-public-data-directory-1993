@@ -1,0 +1,333 @@
+{
+  "page": 80,
+  "source_image": "page_0080.png",
+  "elements": [
+    {
+      "bbox": [
+        258,
+        218,
+        859,
+        247
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1389,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5121,
+        "area_px": 18000,
+        "density": 0.2845,
+        "chars": 29,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        217,
+        374,
+        1516,
+        742
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Lease Registration\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nTracks properties for which the City has a lease and reports on taxes owed.\n\n**DATABASE CONTENTS**\nContract number, Agency number, names and addresses.\n\n**STATUS:** P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0987,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 63,
+          "mean": -0.006,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 42854,
+        "area_px": 477486,
+        "density": 0.08975,
+        "chars": 265,
+        "chars_per_1k_ink": 6.18
+      }
+    },
+    {
+      "bbox": [
+        214,
+        873,
+        736,
+        959
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** In-Rem\n\n**YEAR ACTIVATED:** Unknown",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 8990,
+        "area_px": 45327,
+        "density": 0.19834,
+        "chars": 57,
+        "chars_per_1k_ink": 6.34
+      }
+    },
+    {
+      "bbox": [
+        212,
+        996,
+        1495,
+        1238
+      ],
+      "category": "Text",
+      "text": "**APPLICATION DESCRIPTION**\nProcesses the In-Rem actions whereby the City takes possession of properties where taxes are in default.\n\n**DATABASE CONTENTS**\nNames, addresses, property identification data.\n\n**STATUS:** P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 48,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 35472,
+        "area_px": 310554,
+        "density": 0.11422,
+        "chars": 218,
+        "chars_per_1k_ink": 6.15
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1369,
+        1493,
+        1770
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Installment Agreement\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nProcesses agreements whereby a taxpayer pays tax obligation in installments.\n\n**DATABASE CONTENTS**\nTerms of agreement, names, addresses, property or related tax data.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45216,
+        "area_px": 513756,
+        "density": 0.08801,
+        "chars": 284,
+        "chars_per_1k_ink": 6.28
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 374,
+    "content": {
+      "n_tokens": 198,
+      "mean": -0.0019,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 82,
+          "token_id": 1699,
+          "logprob": -0.25,
+          "text": "\\n"
+        },
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.125,
+          "text": " \"**"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 102,
+      "mean": -0.0907,
+      "min": -0.75,
+      "p05": -0.6187,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 59,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 205,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 287,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 53,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 282,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 145,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 153,
+          "token_id": 22,
+          "logprob": -0.375,
+          "text": "7"
+        },
+        {
+          "index": 194,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 211,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 374,
+      "mean": -0.0261,
+      "min": -0.75,
+      "p05": -0.1687,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.43,
+    "std": 59.83,
+    "dark_fraction": 0.06059
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 150556,
+    "rule_px": 0,
+    "covered_px": 137653,
+    "covered_fraction": 0.9143,
+    "uncovered_px": 12903,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          192,
+          1507,
+          281
+        ],
+        "ink_px": 12501
+      }
+    ],
+    "cell_px": 24
+  }
+}

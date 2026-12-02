@@ -1,0 +1,611 @@
+{
+  "page": 40,
+  "source_image": "page_0040.png",
+  "elements": [
+    {
+      "bbox": [
+        267,
+        219,
+        981,
+        249
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of City Planning",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6030,
+        "area_px": 22196,
+        "density": 0.27167,
+        "chars": 35,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        227,
+        345,
+        1519,
+        461
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: GEOSUPPORT INFORMATION SYSTEM (GIS) & RELATED CARTOGRAPHIC FILES\n\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": -0.0043,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 19629,
+        "area_px": 151398,
+        "density": 0.12965,
+        "chars": 104,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        225,
+        500,
+        685,
+        524
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0833,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.375,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 4829,
+        "area_px": 11525,
+        "density": 0.419,
+        "chars": 23,
+        "chars_per_1k_ink": 4.76
+      }
+    },
+    {
+      "bbox": [
+        265,
+        529,
+        1420,
+        684
+      ],
+      "category": "Text",
+      "text": "The Geosupport Information System (GIS) is an integrated computer system of software and files that supports many of the geographic processing needs common to New York City agencies' applications. It is accessed directly by other City computer applications on an IBM mainframe.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 50,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 46929,
+        "area_px": 181649,
+        "density": 0.25835,
+        "chars": 277,
+        "chars_per_1k_ink": 5.9
+      }
+    },
+    {
+      "bbox": [
+        265,
+        716,
+        1516,
+        869
+      ],
+      "category": "Text",
+      "text": "The data files in GIS are specially structured to be accessed directly only through the GIS software. However, the data are accessible in the form of printed address directories, computer generated printed maps and a microcomputer-usable format on floppy disks that are for sale to the public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 54,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 48995,
+        "area_px": 194215,
+        "density": 0.25227,
+        "chars": 293,
+        "chars_per_1k_ink": 5.98
+      }
+    },
+    {
+      "bbox": [
+        225,
+        902,
+        562,
+        925
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3671,
+        "area_px": 8112,
+        "density": 0.45254,
+        "chars": 17,
+        "chars_per_1k_ink": 4.63
+      }
+    },
+    {
+      "bbox": [
+        263,
+        932,
+        1514,
+        1024
+      ],
+      "category": "Text",
+      "text": "The following are available for purchase through the Department of City Planning Bookstore, 22 Reade St., New York, NY 10007.\nTele: [212] 720-3667.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 51,
+          "mean": -0.0049,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 23377,
+        "area_px": 116529,
+        "density": 0.20061,
+        "chars": 147,
+        "chars_per_1k_ink": 6.29
+      }
+    },
+    {
+      "bbox": [
+        263,
+        1056,
+        969,
+        1085
+      ],
+      "category": "Section-header",
+      "text": "1. Address Directories by Borough:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5539,
+        "area_px": 21240,
+        "density": 0.26078,
+        "chars": 34,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        360,
+        1118,
+        1495,
+        1302
+      ],
+      "category": "Text",
+      "text": "A Borough Address Directory shows, for each street, the address range on each block face, and the corresponding 1980 census tract, 1990 census tract, Zip Code, Community District, School District, Police Precinct, and Health Areas. There are also entries for alternative street names and some street name spelling variants.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 69,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 52388,
+        "area_px": 210345,
+        "density": 0.24906,
+        "chars": 323,
+        "chars_per_1k_ink": 6.17
+      }
+    },
+    {
+      "bbox": [
+        261,
+        1335,
+        988,
+        1364
+      ],
+      "category": "Section-header",
+      "text": "2. Printed Computer Generated Maps:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5984,
+        "area_px": 21870,
+        "density": 0.27362,
+        "chars": 35,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        360,
+        1397,
+        1495,
+        1521
+      ],
+      "category": "Text",
+      "text": "1990 Census Tract maps are available as a citywide map at a scale of 1 inch = 4,000 feet and for each borough at 1 inch = 2,000 feet. (Note: These maps depict the census geography only, not demographic data).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 32327,
+        "area_px": 142125,
+        "density": 0.22745,
+        "chars": 208,
+        "chars_per_1k_ink": 6.43
+      }
+    },
+    {
+      "bbox": [
+        360,
+        1553,
+        1495,
+        1706
+      ],
+      "category": "Text",
+      "text": "1990 Census Tract and Census Block maps are available at a scale of 1 inch = 600 feet. A set of 44 sectional maps shows census tract boundaries and numbers, census block numbers, and street names. (Note: These maps depict the census geography only, not demographic data).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 42742,
+        "area_px": 176235,
+        "density": 0.24253,
+        "chars": 271,
+        "chars_per_1k_ink": 6.34
+      }
+    },
+    {
+      "bbox": [
+        358,
+        1739,
+        1511,
+        1830
+      ],
+      "category": "Text",
+      "text": "City-owned and leased property from the 1991 Atlas of City Property: These 22 maps show all property that is owned and leased by the City of New York at a scale of 1 inch =",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 44,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 25855,
+        "area_px": 106260,
+        "density": 0.24332,
+        "chars": 172,
+        "chars_per_1k_ink": 6.65
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 922,
+    "content": {
+      "n_tokens": 451,
+      "mean": -0.0025,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 141,
+          "token_id": 72092,
+          "logprob": -0.75,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 423,
+          "token_id": 7110,
+          "logprob": -0.25,
+          "text": ".\\"
+        },
+        {
+          "index": 95,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 273,
+      "mean": -0.0568,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 339,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 54,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 118,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 324,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 49,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 59,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 459,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 606,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 662,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 65,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 922,
+      "mean": -0.0184,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 217.69,
+    "std": 85.42,
+    "dark_fraction": 0.14158
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 331406,
+    "rule_px": 0,
+    "covered_px": 318295,
+    "covered_fraction": 0.96044,
+    "uncovered_px": 13111,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          239,
+          193,
+          1516,
+          283
+        ],
+        "ink_px": 12175
+      }
+    ],
+    "cell_px": 24
+  }
+}

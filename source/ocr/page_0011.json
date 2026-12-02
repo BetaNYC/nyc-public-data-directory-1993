@@ -1,0 +1,483 @@
+{
+  "page": 11,
+  "source_image": "page_0011.png",
+  "elements": [
+    {
+      "bbox": [
+        660,
+        178,
+        1042,
+        204
+      ],
+      "category": "Title",
+      "text": "SAMPLE FOIL REQUEST",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3693,
+        "area_px": 10287,
+        "density": 0.359,
+        "chars": 19,
+        "chars_per_1k_ink": 5.14
+      }
+    },
+    {
+      "bbox": [
+        193,
+        310,
+        940,
+        474
+      ],
+      "category": "Text",
+      "text": "Name of Agency Records Access Officer\nName of Agency\nAgency Address",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": -0.0385,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 9682,
+        "area_px": 120120,
+        "density": 0.0806,
+        "chars": 67,
+        "chars_per_1k_ink": 6.92
+      }
+    },
+    {
+      "bbox": [
+        393,
+        577,
+        1182,
+        607
+      ],
+      "category": "Text",
+      "text": "Re: Freedom of Information Law Request",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5771,
+        "area_px": 24335,
+        "density": 0.23715,
+        "chars": 38,
+        "chars_per_1k_ink": 6.58
+      }
+    },
+    {
+      "bbox": [
+        191,
+        711,
+        488,
+        742
+      ],
+      "category": "Text",
+      "text": "Dear ________:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": -0.2812,
+          "min": -1.0
+        }
+      },
+      "ink": {
+        "ink_px": 1142,
+        "area_px": 8896,
+        "density": 0.12837,
+        "chars": 14,
+        "chars_per_1k_ink": 12.26
+      }
+    },
+    {
+      "bbox": [
+        188,
+        775,
+        1502,
+        1073
+      ],
+      "category": "Text",
+      "text": "Pursuant to the Freedom of Information Law, I hereby request a computer printout of records maintained by your agency in computerized form [provide name of database, if known].\" Specifically, I request the following: [attempt to identify the records in which you are interested as clearly as possible]",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": -0.0021,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 42061,
+        "area_px": 384514,
+        "density": 0.10939,
+        "chars": 301,
+        "chars_per_1k_ink": 7.16
+      }
+    },
+    {
+      "bbox": [
+        186,
+        1108,
+        1500,
+        1341
+      ],
+      "category": "Text",
+      "text": "If there are any fees for copying the records requested, please inform me before filling the request [or ... please supply the records without informing me if the fees are not in excess of $ ________]",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 40,
+          "mean": -0.0187,
+          "min": -0.75
+        }
+      },
+      "ink": {
+        "ink_px": 26529,
+        "area_px": 300456,
+        "density": 0.0883,
+        "chars": 200,
+        "chars_per_1k_ink": 7.54
+      }
+    },
+    {
+      "bbox": [
+        184,
+        1375,
+        1500,
+        1742
+      ],
+      "category": "Text",
+      "text": "As you know, the Freedom of Information Law requires that an agency respond to a request within five business days of receipt by granting or denying access or by furnishing a written acknowledgement of receipt and a statement of the approximate date when the request will be granted or denied. Therefore, I would appreciate a response as soon as possible and look forward to",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 68,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 51614,
+        "area_px": 472512,
+        "density": 0.10923,
+        "chars": 374,
+        "chars_per_1k_ink": 7.25
+      }
+    },
+    {
+      "bbox": [
+        184,
+        1808,
+        1500,
+        1876
+      ],
+      "category": "Text",
+      "text": "\" If you are seeking electronic reproduction of a record in a tape or disk format, this should be specified.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13571,
+        "area_px": 88596,
+        "density": 0.15318,
+        "chars": 108,
+        "chars_per_1k_ink": 7.96
+      }
+    },
+    {
+      "bbox": [
+        832,
+        1951,
+        854,
+        1969
+      ],
+      "category": "Page-footer",
+      "text": "x",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 1,
+          "mean": -0.125,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 175,
+        "area_px": 437,
+        "density": 0.40046,
+        "chars": 1,
+        "chars_per_1k_ink": 5.71
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 543,
+    "content": {
+      "n_tokens": 219,
+      "mean": -0.012,
+      "min": -1.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 164,
+          "token_id": 563,
+          "logprob": -1.0,
+          "text": "__"
+        },
+        {
+          "index": 336,
+          "token_id": 32671,
+          "logprob": -0.75,
+          "text": " ______"
+        },
+        {
+          "index": 80,
+          "token_id": 675,
+          "logprob": -0.5,
+          "text": "Name"
+        },
+        {
+          "index": 163,
+          "token_id": 32671,
+          "logprob": -0.125,
+          "text": " ______"
+        },
+        {
+          "index": 238,
+          "token_id": 2105,
+          "logprob": -0.125,
+          "text": "\\\""
+        },
+        {
+          "index": 539,
+          "token_id": 87,
+          "logprob": -0.125,
+          "text": "x"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 187,
+      "mean": -0.0668,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 46,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 6,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 61,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 93,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 287,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 184,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 457,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 461,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 543,
+      "mean": -0.0281,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.58,
+    "std": 62.11,
+    "dark_fraction": 0.06906
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 156920,
+    "rule_px": 2247,
+    "covered_px": 154238,
+    "covered_fraction": 0.99719,
+    "uncovered_px": 435,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

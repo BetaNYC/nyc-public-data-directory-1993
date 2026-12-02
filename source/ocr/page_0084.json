@@ -1,0 +1,453 @@
+{
+  "page": 84,
+  "source_image": "page_0084.png",
+  "elements": [
+    {
+      "bbox": [
+        238,
+        191,
+        403,
+        223
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.25,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2107,
+        "area_px": 5478,
+        "density": 0.38463,
+        "chars": 6,
+        "chars_per_1k_ink": 2.85
+      }
+    },
+    {
+      "bbox": [
+        225,
+        233,
+        1025,
+        633
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FIRE DEPARTMENT</td></tr><tr><td>250 Livingston Street</td></tr><tr><td>Brooklyn, N.Y.</td></tr><tr><td>11201</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19456,
+        "area_px": 323206,
+        "density": 0.0602,
+        "chars": 142,
+        "chars_per_1k_ink": 7.3
+      }
+    },
+    {
+      "bbox": [
+        1083,
+        233,
+        1623,
+        359
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-403-1403</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1125,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3835,
+        "area_px": 56960,
+        "density": 0.06733,
+        "chars": 69,
+        "chars_per_1k_ink": 17.99
+      }
+    },
+    {
+      "bbox": [
+        1083,
+        394,
+        1623,
+        521
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0083,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 2259,
+        "area_px": 56960,
+        "density": 0.03966,
+        "chars": 37,
+        "chars_per_1k_ink": 16.38
+      }
+    },
+    {
+      "bbox": [
+        236,
+        675,
+        546,
+        708
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4075,
+        "area_px": 10574,
+        "density": 0.38538,
+        "chars": 14,
+        "chars_per_1k_ink": 3.44
+      }
+    },
+    {
+      "bbox": [
+        222,
+        754,
+        1020,
+        980
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Michael Ciferri, Acting Director</td></tr><tr><td>Bureau of Information and Computer Services</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14288,
+        "area_px": 182400,
+        "density": 0.07833,
+        "chars": 126,
+        "chars_per_1k_ink": 8.82
+      }
+    },
+    {
+      "bbox": [
+        1081,
+        754,
+        1618,
+        881
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-566-3195</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0938,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4436,
+        "area_px": 57663,
+        "density": 0.07693,
+        "chars": 69,
+        "chars_per_1k_ink": 15.55
+      }
+    },
+    {
+      "bbox": [
+        233,
+        1088,
+        645,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5873,
+        "area_px": 14455,
+        "density": 0.4063,
+        "chars": 17,
+        "chars_per_1k_ink": 2.89
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1150,
+        1513,
+        1875
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Fire Department protects life and property from fire. It fulfills this responsibility through three separate but related missions: extinguishment, prevention through education, and investigation. The City's 304 square miles are protected from fire by 412 firefighting and supervisory units in 229 locations in the metropolitan area. Fire marshals, fire prevention inspectors, and support personnel working from the Department's Brooklyn headquarters and numerous field offices throughout the City carry out fire investigation, fire safety education, and fire prevention activities. Additionally, the Department responds to calls for utility emergencies, building collapses, hazardous material incidents, and water main breaks.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 141,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 75189,
+        "area_px": 944944,
+        "density": 0.07957,
+        "chars": 763,
+        "chars_per_1k_ink": 10.15
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 648,
+    "content": {
+      "n_tokens": 332,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 247,
+          "token_id": 1472,
+          "logprob": -0.125,
+          "text": "></"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0707,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 377,
+          "token_id": 23,
+          "logprob": -0.875,
+          "text": "8"
+        },
+        {
+          "index": 152,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 148,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 257,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 54,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 137,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 213,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 306,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 366,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 493,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 648,
+      "mean": -0.0203,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 238.57,
+    "std": 58.43,
+    "dark_fraction": 0.06113
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      625.5,
+      799.02
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      208,
+      0,
+      1529,
+      2220
+    ],
+    "ink_px": 141573,
+    "rule_px": 9147,
+    "covered_px": 131518,
+    "covered_fraction": 0.99314,
+    "uncovered_px": 908,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

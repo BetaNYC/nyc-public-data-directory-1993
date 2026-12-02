@@ -1,0 +1,299 @@
+{
+  "page": 70,
+  "source_image": "page_0070.png",
+  "elements": [
+    {
+      "bbox": [
+        264,
+        213,
+        1202,
+        242
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Environmental Protection",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1447,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7940,
+        "area_px": 28080,
+        "density": 0.28276,
+        "chars": 46,
+        "chars_per_1k_ink": 5.79
+      }
+    },
+    {
+      "bbox": [
+        223,
+        338,
+        1403,
+        647
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** BWEC Frontage (FRONTAGE)\n\n**YEAR ACTIVATED:** 1982\n\n**APPLICATION DESCRIPTION**\nMultiple billing cycles of financial information for non-metered frontage accounts (both water and sewer).\n\n**DATABASE CONTENTS**\nManagement reporting, miscellaneous billings.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 69,
+          "mean": -0.0054,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 46031,
+        "area_px": 364560,
+        "density": 0.12626,
+        "chars": 277,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        219,
+        772,
+        1495,
+        1107
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** BWEC Universal Metering System (UMS)\n\n**YEAR ACTIVATED:** 1989\n\n**APPLICATION DESCRIPTION**\nVendor information on potential meter accounts, tracking installation of meters through inspection and vendor payments.\n\n**DATABASE CONTENTS**\nMiscellaneous billings, water meters, management reporting, vendor file.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 53021,
+        "area_px": 427056,
+        "density": 0.12415,
+        "chars": 329,
+        "chars_per_1k_ink": 6.21
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1239,
+        1458,
+        1548
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** BWEC Jamaica Water System (JWS)\n\n**YEAR ACTIVATED:** 1980\n\n**APPLICATION DESCRIPTION**\nDetailed information on water usage transactions for Jamaica Water metered accounts, enabling us to produce sewer bills.\n\n**DATABASE CONTENTS**\nsewer billings, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0893,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 71,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 46849,
+        "area_px": 383470,
+        "density": 0.12217,
+        "chars": 290,
+        "chars_per_1k_ink": 6.19
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 365,
+    "content": {
+      "n_tokens": 222,
+      "mean": -0.0017,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 77,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 91,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 84,
+      "mean": -0.0938,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 17,
+          "logprob": -0.875,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 50,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 61,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 66,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 269,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 275,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 281,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 16,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 23,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 59,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 365,
+      "mean": -0.024,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.97,
+    "std": 62.21,
+    "dark_fraction": 0.06605
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 166442,
+    "rule_px": 0,
+    "covered_px": 153841,
+    "covered_fraction": 0.92429,
+    "uncovered_px": 12601,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          235,
+          186,
+          1512,
+          275
+        ],
+        "ink_px": 12212
+      }
+    ],
+    "cell_px": 24
+  }
+}

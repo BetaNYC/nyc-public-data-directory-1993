@@ -1,0 +1,453 @@
+{
+  "page": 168,
+  "source_image": "page_0168.png",
+  "elements": [
+    {
+      "bbox": [
+        222,
+        181,
+        386,
+        213
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.625,
+          "min": -0.625
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2125,
+        "area_px": 5280,
+        "density": 0.40246,
+        "chars": 6,
+        "chars_per_1k_ink": 2.82
+      }
+    },
+    {
+      "bbox": [
+        208,
+        224,
+        1009,
+        627
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF YOUTH SERVICES</td></tr><tr><td>44 Court Street</td></tr><tr><td>Brooklyn, N.Y.</td></tr><tr><td>11201</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 61,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20055,
+        "area_px": 323208,
+        "density": 0.06205,
+        "chars": 149,
+        "chars_per_1k_ink": 7.43
+      }
+    },
+    {
+      "bbox": [
+        1068,
+        224,
+        1602,
+        352
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-403-5200</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4101,
+        "area_px": 56244,
+        "density": 0.07291,
+        "chars": 69,
+        "chars_per_1k_ink": 16.83
+      }
+    },
+    {
+      "bbox": [
+        1068,
+        386,
+        1602,
+        516
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr><tr><td>718-330-0442</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3902,
+        "area_px": 57116,
+        "density": 0.06832,
+        "chars": 67,
+        "chars_per_1k_ink": 17.17
+      }
+    },
+    {
+      "bbox": [
+        219,
+        670,
+        531,
+        703
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0694,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4090,
+        "area_px": 10676,
+        "density": 0.3831,
+        "chars": 14,
+        "chars_per_1k_ink": 3.42
+      }
+    },
+    {
+      "bbox": [
+        205,
+        749,
+        1005,
+        977
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>E.S. Blecher</td></tr><tr><td>Director - Management Information Systems</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 32,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 12648,
+        "area_px": 183084,
+        "density": 0.06908,
+        "chars": 104,
+        "chars_per_1k_ink": 8.22
+      }
+    },
+    {
+      "bbox": [
+        1064,
+        749,
+        1600,
+        878
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-403-5241</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4455,
+        "area_px": 57200,
+        "density": 0.07788,
+        "chars": 69,
+        "chars_per_1k_ink": 15.49
+      }
+    },
+    {
+      "bbox": [
+        216,
+        1088,
+        630,
+        1121
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0375,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5712,
+        "area_px": 13728,
+        "density": 0.41608,
+        "chars": 17,
+        "chars_per_1k_ink": 2.98
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1150,
+        1499,
+        1882
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Youth Services administers State and local funds to provide services to the City's 2.1 million young people under 21 years of age. Through contracts with 541 community-based organizations, the Department supports a broad array of youth development services. These include recreation, tutoring and remedial education, adolescent health, alcohol and substance abuse prevention, leadership development, residential services for runaway and homeless youngsters, and cultural enrichment programs to foster healthy growth and development of City youth. The Department also coordinates services sponsored by other government and private agencies and initiates programs and policy development to promote awareness of issues concerning youth.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0952,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 138,
+          "mean": -0.0009,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 75594,
+        "area_px": 946242,
+        "density": 0.07989,
+        "chars": 784,
+        "chars_per_1k_ink": 10.37
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 664,
+    "content": {
+      "n_tokens": 348,
+      "mean": -0.0004,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 660,
+          "token_id": 29,
+          "logprob": -0.125,
+          "text": ">"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0659,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 59,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.625,
+          "text": "Caption"
+        },
+        {
+          "index": 53,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 150,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 494,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 43,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 48,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 226,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 295,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 455,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 499,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 664,
+      "mean": -0.0184,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.59,
+    "std": 60.11,
+    "dark_fraction": 0.0633
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 143802,
+    "rule_px": 9830,
+    "covered_px": 132682,
+    "covered_fraction": 0.99037,
+    "uncovered_px": 1290,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

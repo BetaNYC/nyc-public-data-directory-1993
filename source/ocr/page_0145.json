@@ -1,0 +1,475 @@
+{
+  "page": 145,
+  "source_image": "page_0145.png",
+  "elements": [
+    {
+      "bbox": [
+        215,
+        178,
+        378,
+        210
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.375,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2141,
+        "area_px": 5445,
+        "density": 0.3932,
+        "chars": 6,
+        "chars_per_1k_ink": 2.8
+      }
+    },
+    {
+      "bbox": [
+        202,
+        220,
+        999,
+        624
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF RECORDS AND INFORMATION SERVICES</td></tr><tr><td>31 Chambers Street</td></tr><tr><td>New York, N.Y.</td></tr><tr><td>10007</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 62,
+          "mean": -0.002,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 23204,
+        "area_px": 323604,
+        "density": 0.0717,
+        "chars": 170,
+        "chars_per_1k_ink": 7.33
+      }
+    },
+    {
+      "bbox": [
+        1058,
+        220,
+        1597,
+        347
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-8600</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4521,
+        "area_px": 57344,
+        "density": 0.07884,
+        "chars": 69,
+        "chars_per_1k_ink": 15.26
+      }
+    },
+    {
+      "bbox": [
+        1058,
+        381,
+        1597,
+        511
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0417,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 2490,
+        "area_px": 58688,
+        "density": 0.04243,
+        "chars": 37,
+        "chars_per_1k_ink": 14.86
+      }
+    },
+    {
+      "bbox": [
+        212,
+        666,
+        523,
+        699
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4101,
+        "area_px": 10676,
+        "density": 0.38413,
+        "chars": 14,
+        "chars_per_1k_ink": 3.41
+      }
+    },
+    {
+      "bbox": [
+        198,
+        745,
+        993,
+        972
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>William Considine</td></tr><tr><td>Director of Administration</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10187,
+        "area_px": 181260,
+        "density": 0.0562,
+        "chars": 94,
+        "chars_per_1k_ink": 9.23
+      }
+    },
+    {
+      "bbox": [
+        1054,
+        745,
+        1594,
+        873
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>212-788-8622</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4098,
+        "area_px": 58308,
+        "density": 0.07028,
+        "chars": 69,
+        "chars_per_1k_ink": 16.84
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1083,
+        621,
+        1116
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5773,
+        "area_px": 13761,
+        "density": 0.41952,
+        "chars": 17,
+        "chars_per_1k_ink": 2.94
+      }
+    },
+    {
+      "bbox": [
+        192,
+        1145,
+        1490,
+        1875
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Records and Information Services (D.O.R.I.S.) accessions, preserves and services all historical documents and publications generated by the City. The agency also provides records management services to all New York City agencies and makes available information about the City's services to the general public.</td></tr><tr><td>To carry out its charter-mandated mission D.O.R.I.S. is subdivided into three functional divisions: the Municipal Records Management Division, the Municipal Archives and the Municipal Reference and Research Center also known as the Library.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0833,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 121,
+          "mean": -0.0021,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 60401,
+        "area_px": 944784,
+        "density": 0.06393,
+        "chars": 618,
+        "chars_per_1k_ink": 10.23
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 622,
+    "content": {
+      "n_tokens": 308,
+      "mean": -0.0032,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 249,
+          "token_id": 1472,
+          "logprob": -0.625,
+          "text": "></"
+        },
+        {
+          "index": 618,
+          "token_id": 29,
+          "logprob": -0.25,
+          "text": ">"
+        },
+        {
+          "index": 82,
+          "token_id": 44513,
+          "logprob": -0.125,
+          "text": " INFORMATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 182,
+      "mean": -0.0728,
+      "min": -0.875,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 371,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 150,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 469,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 215,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 259,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 53,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 58,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 155,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 307,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 475,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 622,
+      "mean": -0.0229,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.78,
+    "std": 56.49,
+    "dark_fraction": 0.0547
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 126553,
+    "rule_px": 8704,
+    "covered_px": 116916,
+    "covered_fraction": 0.99208,
+    "uncovered_px": 933,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          821,
+          1959,
+          875,
+          1980
+        ],
+        "ink_px": 444
+      }
+    ],
+    "cell_px": 24
+  }
+}

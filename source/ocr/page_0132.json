@@ -1,0 +1,688 @@
+{
+  "page": 132,
+  "source_image": "page_0132.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        208,
+        1108,
+        237
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Parks and Recreation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7720,
+        "area_px": 25740,
+        "density": 0.29992,
+        "chars": 42,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        215,
+        335,
+        1069,
+        422
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Inventory Control System\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0147,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 11810,
+        "area_px": 75592,
+        "density": 0.15623,
+        "chars": 63,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        215,
+        461,
+        671,
+        484
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 5051,
+        "area_px": 11016,
+        "density": 0.45851,
+        "chars": 23,
+        "chars_per_1k_ink": 4.55
+      }
+    },
+    {
+      "bbox": [
+        253,
+        490,
+        1444,
+        645
+      ],
+      "category": "Text",
+      "text": "This system tracks all stock items carried in Parks' storehouses. Features include receipt of supplies, current inventory levels, orders, issuance, and loan and return. It allows Parks to develop a comprehensive purchasing strategy based on actual supply usage.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0855,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 47,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 45311,
+        "area_px": 185535,
+        "density": 0.24422,
+        "chars": 261,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        213,
+        679,
+        549,
+        702
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4040,
+        "area_px": 8136,
+        "density": 0.49656,
+        "chars": 17,
+        "chars_per_1k_ink": 4.21
+      }
+    },
+    {
+      "bbox": [
+        251,
+        708,
+        1484,
+        864
+      ],
+      "category": "Text",
+      "text": "Vendor payments, vendor history, other purchases, commodity purchases, purchase requisitions/orders, procurement, parklands, OTPS budget/expenditures, management reporting, inventory, financial reporting, commodities usage, commodities directory, address directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 47,
+          "mean": -0.0027,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 47564,
+        "area_px": 193284,
+        "density": 0.24608,
+        "chars": 265,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        210,
+        958,
+        1041,
+        1044
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Parklands Property List\nYEAR ACTIVATED: 1986",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11434,
+        "area_px": 71896,
+        "density": 0.15904,
+        "chars": 62,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1083,
+        666,
+        1106
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4666,
+        "area_px": 11064,
+        "density": 0.42173,
+        "chars": 23,
+        "chars_per_1k_ink": 4.93
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1113,
+        1456,
+        1202
+      ],
+      "category": "Text",
+      "text": "The Parklands Property List maintains information on physical properties of all DPR owned and maintained parks and special facilities.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 21,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 23064,
+        "area_px": 109260,
+        "density": 0.21109,
+        "chars": 134,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        209,
+        1241,
+        545,
+        1264
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3704,
+        "area_px": 8136,
+        "density": 0.45526,
+        "chars": 17,
+        "chars_per_1k_ink": 4.59
+      }
+    },
+    {
+      "bbox": [
+        247,
+        1270,
+        1494,
+        1394
+      ],
+      "category": "Text",
+      "text": "Waterfronts, infra-structure (other than bridges) inventory, property owners, city owned properties, landmark sites, land use, city owned property characteristics, inventory, parklands, administrative reports, address directory.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39339,
+        "area_px": 156625,
+        "density": 0.25117,
+        "chars": 228,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1490,
+        1060,
+        1577
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Staffing Census Analysis\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0655,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11790,
+        "area_px": 75504,
+        "density": 0.15615,
+        "chars": 63,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1615,
+        1482,
+        1707
+      ],
+      "category": "Text",
+      "text": "This program tracks permanent staffing and mobile crew assignments and usage statistics in all properties. A variety of statistical reports are produced from the data.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 27750,
+        "area_px": 115599,
+        "density": 0.24005,
+        "chars": 167,
+        "chars_per_1k_ink": 6.02
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1744,
+        543,
+        1767
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3614,
+        "area_px": 8136,
+        "density": 0.4442,
+        "chars": 17,
+        "chars_per_1k_ink": 4.7
+      }
+    },
+    {
+      "bbox": [
+        245,
+        1773,
+        1395,
+        1834
+      ],
+      "category": "Text",
+      "text": "Manpower reports/statistics, parklands, personnel records, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13745,
+        "area_px": 71672,
+        "density": 0.19178,
+        "chars": 80,
+        "chars_per_1k_ink": 5.82
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 819,
+    "content": {
+      "n_tokens": 274,
+      "mean": -0.0032,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 131,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 86,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 303,
+          "token_id": 14,
+          "logprob": -0.125,
+          "text": "/"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 318,
+      "mean": -0.0542,
+      "min": -0.75,
+      "p05": -0.3937,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 18,
+          "token_id": 23,
+          "logprob": -0.75,
+          "text": "8"
+        },
+        {
+          "index": 533,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 668,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 56,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 140,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 144,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 353,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 613,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 113,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 231,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 819,
+      "mean": -0.0235,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 223.8,
+    "std": 79.48,
+    "dark_fraction": 0.11595
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 274147,
+    "rule_px": 0,
+    "covered_px": 260602,
+    "covered_fraction": 0.95059,
+    "uncovered_px": 13545,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          227,
+          179,
+          1507,
+          269
+        ],
+        "ink_px": 12530
+      },
+      {
+        "bbox": [
+          830,
+          1956,
+          885,
+          1976
+        ],
+        "ink_px": 523
+      }
+    ],
+    "cell_px": 24
+  }
+}

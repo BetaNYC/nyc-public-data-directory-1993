@@ -1,0 +1,725 @@
+{
+  "page": 51,
+  "source_image": "page_0051.png",
+  "elements": [
+    {
+      "bbox": [
+        246,
+        205,
+        1004,
+        233
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of the NYC Comptroller",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6338,
+        "area_px": 22098,
+        "density": 0.28681,
+        "chars": 37,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        206,
+        332,
+        942,
+        483
+      ],
+      "category": "Text",
+      "text": "User Bureau: FISA\n\nAPPLICATION NAME: Bond Refund System\n\nYEAR ACTIVATED: 1979",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 26,
+          "mean": -0.0144,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 15008,
+        "area_px": 112632,
+        "density": 0.13325,
+        "chars": 77,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        203,
+        521,
+        662,
+        544
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 4854,
+        "area_px": 11064,
+        "density": 0.43872,
+        "chars": 23,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        243,
+        551,
+        1301,
+        612
+      ],
+      "category": "Text",
+      "text": "Tapes of employee payroll information on savings bond purchases.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0526,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11696,
+        "area_px": 65968,
+        "density": 0.1773,
+        "chars": 64,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        203,
+        646,
+        541,
+        669
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3784,
+        "area_px": 8136,
+        "density": 0.46509,
+        "chars": 17,
+        "chars_per_1k_ink": 4.49
+      }
+    },
+    {
+      "bbox": [
+        243,
+        676,
+        1294,
+        702
+      ],
+      "category": "Text",
+      "text": "SSN's surnames and initials; and installment amounts.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9378,
+        "area_px": 28539,
+        "density": 0.3286,
+        "chars": 53,
+        "chars_per_1k_ink": 5.65
+      }
+    },
+    {
+      "bbox": [
+        203,
+        802,
+        1096,
+        953
+      ],
+      "category": "Text",
+      "text": "User Bureau: Accountancy\n\nAPPLICATION NAME: Bank Account Master Record\n\nYEAR ACTIVATED: n/a",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17251,
+        "area_px": 136344,
+        "density": 0.12653,
+        "chars": 91,
+        "chars_per_1k_ink": 5.28
+      }
+    },
+    {
+      "bbox": [
+        200,
+        989,
+        659,
+        1012
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4592,
+        "area_px": 10992,
+        "density": 0.41776,
+        "chars": 23,
+        "chars_per_1k_ink": 5.01
+      }
+    },
+    {
+      "bbox": [
+        241,
+        1019,
+        1217,
+        1080
+      ],
+      "category": "Text",
+      "text": "Listing of All City Agency Bank Accounts Coded by Investment Type.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11112,
+        "area_px": 60822,
+        "density": 0.1827,
+        "chars": 66,
+        "chars_per_1k_ink": 5.94
+      }
+    },
+    {
+      "bbox": [
+        200,
+        1115,
+        538,
+        1138
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3786,
+        "area_px": 8064,
+        "density": 0.46949,
+        "chars": 17,
+        "chars_per_1k_ink": 4.49
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1145,
+        1471,
+        1206
+      ],
+      "category": "Text",
+      "text": "Names and addresses of agencies and banks; acct. no, status, purpose (investment, expense, trust); custodian name, address.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 28,
+          "mean": -0.0179,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 20821,
+        "area_px": 76818,
+        "density": 0.27104,
+        "chars": 123,
+        "chars_per_1k_ink": 5.91
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1302,
+        1337,
+        1454
+      ],
+      "category": "Text",
+      "text": "User Bureau: Asset Management\n\nAPPLICATION NAME: Automated Investment Management System\n\nYEAR ACTIVATED: n/a",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21870,
+        "area_px": 174267,
+        "density": 0.1255,
+        "chars": 108,
+        "chars_per_1k_ink": 4.94
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1492,
+        656,
+        1515
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0437,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4649,
+        "area_px": 10920,
+        "density": 0.42573,
+        "chars": 23,
+        "chars_per_1k_ink": 4.95
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1521,
+        1371,
+        1550
+      ],
+      "category": "Text",
+      "text": "Pension Fund Investment Management reporting and control.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 9,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10145,
+        "area_px": 34170,
+        "density": 0.2969,
+        "chars": 57,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1585,
+        536,
+        1610
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3628,
+        "area_px": 8684,
+        "density": 0.41778,
+        "chars": 17,
+        "chars_per_1k_ink": 4.69
+      }
+    },
+    {
+      "bbox": [
+        238,
+        1615,
+        1128,
+        1676
+      ],
+      "category": "Text",
+      "text": "Investment/Transaction Executive Information.\nStatistical reports and actual investments.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0083,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 15497,
+        "area_px": 55490,
+        "density": 0.27928,
+        "chars": 89,
+        "chars_per_1k_ink": 5.74
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 765,
+    "content": {
+      "n_tokens": 186,
+      "mean": -0.006,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 506,
+          "token_id": 88567,
+          "logprob": -0.5,
+          "text": " acct"
+        },
+        {
+          "index": 90,
+          "token_id": 23618,
+          "logprob": -0.25,
+          "text": " Bond"
+        },
+        {
+          "index": 86,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 141,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 754,
+          "token_id": 7110,
+          "logprob": -0.125,
+          "text": ".\\"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 337,
+      "mean": -0.0553,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.875,
+          "text": "6"
+        },
+        {
+          "index": 551,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 61,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 118,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 210,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 390,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 604,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 694,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 53,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 123,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 239,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 340,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 765,
+      "mean": -0.0263,
+      "min": -0.875,
+      "p05": -0.225,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.42,
+    "std": 64.69,
+    "dark_fraction": 0.07266
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      617.76,
+      792.9
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1510,
+      2203
+    ],
+    "ink_px": 177916,
+    "rule_px": 0,
+    "covered_px": 164409,
+    "covered_fraction": 0.92408,
+    "uncovered_px": 13507,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          218,
+          178,
+          1503,
+          264
+        ],
+        "ink_px": 12449
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "page": 75,
+  "source_image": "page_0075.png",
+  "elements": [
+    {
+      "bbox": [
+        262,
+        213,
+        864,
+        242
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5243,
+        "area_px": 18030,
+        "density": 0.29079,
+        "chars": 29,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        221,
+        371,
+        1528,
+        769
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** FAIRTAX - Charge Processing\n\n**YEAR ACTIVATED:** 1991\n\n**APPLICATION DESCRIPTION**\nCentral system to process all Charge Based Taxes. Depending on tax, system records and calculates tax due.\n\n**DATABASE CONTENTS**\nNon-Financial and Non-Taxpayer Identification data relating to Charge based taxpayers.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 83,
+          "mean": -0.0045,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 56683,
+        "area_px": 519099,
+        "density": 0.10919,
+        "chars": 336,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        215,
+        900,
+        1396,
+        1267
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Commercial Motor Vehicle\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nRecords tax imposed on the use of Commercial Motor Vehicle and motor vehicle for the transportation of passengers in NYC.\n\n**DATABASE CONTENTS**\nLicense plate information, names, addresses, receivables.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1437,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 72,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 51709,
+        "area_px": 433136,
+        "density": 0.11938,
+        "chars": 322,
+        "chars_per_1k_ink": 6.23
+      }
+    },
+    {
+      "bbox": [
+        211,
+        1399,
+        1520,
+        1798
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Annual Vault Charge\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nRecords and bills annual vault charge imposed for the privilege of accompanying, using or maintaining a vault in the streets of NYC.\n\n**DATABASE CONTENTS**\nAnnual charges, vault size, receivables name, addresses.\n\n**STATUS:** P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 76,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 52002,
+        "area_px": 521600,
+        "density": 0.0997,
+        "chars": 327,
+        "chars_per_1k_ink": 6.29
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 380,
+    "content": {
+      "n_tokens": 237,
+      "mean": -0.0016,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 86,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.1054,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 174,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 7,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 165,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 176,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 57,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 182,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 278,
+          "token_id": 24,
+          "logprob": -0.5,
+          "text": "9"
+        },
+        {
+          "index": 290,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 380,
+      "mean": -0.0243,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 235.09,
+    "std": 65.18,
+    "dark_fraction": 0.07308
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 180221,
+    "rule_px": 0,
+    "covered_px": 165637,
+    "covered_fraction": 0.91908,
+    "uncovered_px": 14584,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          233,
+          186,
+          1518,
+          276
+        ],
+        "ink_px": 13096
+      },
+      {
+        "bbox": [
+          1391,
+          1058,
+          1499,
+          1112
+        ],
+        "ink_px": 1046
+      }
+    ],
+    "cell_px": 24
+  }
+}

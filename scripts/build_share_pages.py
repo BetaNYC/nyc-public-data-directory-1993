@@ -6,8 +6,8 @@ everything after "#", so the search site's #rec=N links all preview as the
 home page. Each page here carries its own title and description for the
 preview, then sends the visitor on to the record in the search site.
 
-Numbering matches site/app.js: records in file order across agencies, agencies
-in file order. The GitHub Pages workflow runs this before every publish; the
+Numbering matches site/app.js: each record's pinned record_id
+(data/record-ids.csv), agencies in file order. The GitHub Pages workflow runs this before every publish; the
 output is git-ignored.
 
 Usage: python3 scripts/build_share_pages.py [--base URL]
@@ -76,11 +76,10 @@ def main():
               + clip(a.get("mission_statement"), 150), base)
         for ap_ in apps:
             year = ap_.get("year_activated") or "year unknown"
-            write("rec", n, f"{ap_['application_name'] or '(no name)'} (1993)",
+            write("rec", ap_["record_id"], f"{ap_['application_name'] or '(no name)'} (1993)",
                   f"{a['agency_name']}, activated {year}. "
                   + clip(ap_.get("application_description")), base)
             n += 1
-    # The site numbers the same way; a mismatch means the data changed shape.
     assert n == doc["application_count"], (n, doc["application_count"])
     assert len(doc["agencies"]) == doc["agency_count"]
     print(f"wrote {n} record pages and {len(doc['agencies'])} agency pages")

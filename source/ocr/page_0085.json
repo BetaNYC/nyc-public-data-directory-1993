@@ -1,0 +1,366 @@
+{
+  "page": 85,
+  "source_image": "page_0085.png",
+  "elements": [
+    {
+      "bbox": [
+        247,
+        204,
+        724,
+        234
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Fire Department",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1389,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 5,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4343,
+        "area_px": 14942,
+        "density": 0.29066,
+        "chars": 23,
+        "chars_per_1k_ink": 5.3
+      }
+    },
+    {
+      "bbox": [
+        206,
+        329,
+        1484,
+        609
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** BICS 80/Daily-MTD-YTD Fire Statistical System (BIS 80)\n\n**YEAR ACTIVATED:** 1982\n\n**APPLICATION DESCRIPTION**\n\n**DATABASE CONTENTS**\nFire alarms/dispatches.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 59,
+          "mean": -0.0148,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 29845,
+        "area_px": 360920,
+        "density": 0.08269,
+        "chars": 178,
+        "chars_per_1k_ink": 5.96
+      }
+    },
+    {
+      "bbox": [
+        203,
+        736,
+        1432,
+        985
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Computerized Alarm Assignment System (CAAS)\n\n**YEAR ACTIVATED:** 1980\n\n**APPLICATION DESCRIPTION**\n\n**DATABASE CONTENTS**\nFire alarms/dispatches.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 47,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28262,
+        "area_px": 308013,
+        "density": 0.09176,
+        "chars": 167,
+        "chars_per_1k_ink": 5.91
+      }
+    },
+    {
+      "bbox": [
+        201,
+        1079,
+        1430,
+        1328
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Critical Information Dispatch System (CIDS)\n\n**YEAR ACTIVATED:** 1985\n\n**APPLICATION DESCRIPTION**\n\n**DATABASE CONTENTS**\nFire alarms/dispatches, fire hazards.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 49,
+          "mean": -0.0026,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 30505,
+        "area_px": 307515,
+        "density": 0.0992,
+        "chars": 181,
+        "chars_per_1k_ink": 5.93
+      }
+    },
+    {
+      "bbox": [
+        198,
+        1456,
+        1430,
+        1737
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Mapper Systems (Mapper)\n\n**YEAR ACTIVATED:** 1982\n\n**APPLICATION DESCRIPTION**\n\n**DATABASE CONTENTS**\nBuilding modifications/repairs, computer hardware inventory, manpower schedules.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 51,
+          "mean": -0.0061,
+          "min": -0.1875
+        }
+      },
+      "ink": {
+        "ink_px": 34553,
+        "area_px": 347035,
+        "density": 0.09957,
+        "chars": 204,
+        "chars_per_1k_ink": 5.9
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 388,
+    "content": {
+      "n_tokens": 211,
+      "mean": -0.0062,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 74,
+          "token_id": 67961,
+          "logprob": -0.625,
+          "text": " \"**"
+        },
+        {
+          "index": 339,
+          "token_id": 45734,
+          "logprob": -0.1875,
+          "text": " Mapper"
+        },
+        {
+          "index": 92,
+          "token_id": 320,
+          "logprob": -0.125,
+          "text": " ("
+        },
+        {
+          "index": 128,
+          "token_id": 16697,
+          "logprob": -0.125,
+          "text": "Fire"
+        },
+        {
+          "index": 294,
+          "token_id": 96878,
+          "logprob": -0.125,
+          "text": "patches"
+        },
+        {
+          "index": 342,
+          "token_id": 10989,
+          "logprob": -0.125,
+          "text": "Mapper"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 104,
+      "mean": -0.0913,
+      "min": -0.75,
+      "p05": -0.6062,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 12,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 22,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 58,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 61,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 156,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 306,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 17,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 47,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 140,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 145,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 221,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 388,
+      "mean": -0.0282,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 239.82,
+    "std": 57.54,
+    "dark_fraction": 0.05618
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 140703,
+    "rule_px": 0,
+    "covered_px": 127508,
+    "covered_fraction": 0.90622,
+    "uncovered_px": 13195,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          220,
+          177,
+          1506,
+          264
+        ],
+        "ink_px": 12678
+      },
+      {
+        "bbox": [
+          827,
+          1956,
+          862,
+          1976
+        ],
+        "ink_px": 419
+      }
+    ],
+    "cell_px": 24
+  }
+}

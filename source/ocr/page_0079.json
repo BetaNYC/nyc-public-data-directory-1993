@@ -1,0 +1,299 @@
+{
+  "page": 79,
+  "source_image": "page_0079.png",
+  "elements": [
+    {
+      "bbox": [
+        248,
+        205,
+        852,
+        233
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Finance",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5162,
+        "area_px": 17574,
+        "density": 0.29373,
+        "chars": 29,
+        "chars_per_1k_ink": 5.62
+      }
+    },
+    {
+      "bbox": [
+        207,
+        363,
+        1370,
+        764
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** FAIRTAX - Case Tracking\n\n**YEAR ACTIVATED:** 1992\n\n**APPLICATION DESCRIPTION**\nMaintains status of all work/taxpayer actions internally tracked within Department of Finance.\n\n**DATABASE CONTENTS**\nStatus, responsible Department of Finance employee, case description.\n\n**STATUS:** R",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 74,
+          "mean": -0.0051,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 52066,
+        "area_px": 465633,
+        "density": 0.11182,
+        "chars": 303,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        203,
+        896,
+        1443,
+        1297
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Audit System\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nSystem tracks taxpayers who have been audited by Department of Finance.\n\n**DATABASE CONTENTS**\nTracking data relating to taxpayer who have not paid amounts due after notification of liability.\n\n**STATUS:** S",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 67,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 49910,
+        "area_px": 495558,
+        "density": 0.10071,
+        "chars": 300,
+        "chars_per_1k_ink": 6.01
+      }
+    },
+    {
+      "bbox": [
+        199,
+        1427,
+        1500,
+        1799
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Tax Commission Tracking\n\n**YEAR ACTIVATED:** Unknown\n\n**APPLICATION DESCRIPTION**\nTracks the filing of tax assessment protests and the results of hearings on the protests.\n\n**DATABASE CONTENTS**\nNames, addresses, protest data, court decision data.\n\n**STATUS:** P",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 46310,
+        "area_px": 481929,
+        "density": 0.09609,
+        "chars": 284,
+        "chars_per_1k_ink": 6.13
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 356,
+    "content": {
+      "n_tokens": 213,
+      "mean": -0.0018,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 86,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 83,
+      "mean": -0.1039,
+      "min": -0.75,
+      "p05": -0.6125,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 48,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 167,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 7,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 22,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 173,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 59,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 256,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 264,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 270,
+          "token_id": 15,
+          "logprob": -0.5,
+          "text": "0"
+        },
+        {
+          "index": 53,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 356,
+      "mean": -0.0253,
+      "min": -0.75,
+      "p05": -0.1562,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.66,
+    "std": 62.86,
+    "dark_fraction": 0.06819
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 166848,
+    "rule_px": 0,
+    "covered_px": 153448,
+    "covered_fraction": 0.91969,
+    "uncovered_px": 13400,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          221,
+          177,
+          1506,
+          264
+        ],
+        "ink_px": 12955
+      }
+    ],
+    "cell_px": 24
+  }
+}

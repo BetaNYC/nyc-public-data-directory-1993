@@ -1,0 +1,707 @@
+{
+  "page": 33,
+  "source_image": "page_0033.png",
+  "elements": [
+    {
+      "bbox": [
+        260,
+        215,
+        1065,
+        244
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Business Services",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1382,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6665,
+        "area_px": 24090,
+        "density": 0.27667,
+        "chars": 39,
+        "chars_per_1k_ink": 5.85
+      }
+    },
+    {
+      "bbox": [
+        219,
+        340,
+        1065,
+        428
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Company Tracking System\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 17,
+          "mean": -0.0147,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 11320,
+        "area_px": 75027,
+        "density": 0.15088,
+        "chars": 62,
+        "chars_per_1k_ink": 5.48
+      }
+    },
+    {
+      "bbox": [
+        218,
+        467,
+        683,
+        490
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.125,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 4490,
+        "area_px": 11136,
+        "density": 0.4032,
+        "chars": 23,
+        "chars_per_1k_ink": 5.12
+      }
+    },
+    {
+      "bbox": [
+        259,
+        496,
+        1466,
+        556
+      ],
+      "category": "Text",
+      "text": "This is an agency wide database that tracks contacts that we have had with businesses requesting our services.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17925,
+        "area_px": 73444,
+        "density": 0.24406,
+        "chars": 110,
+        "chars_per_1k_ink": 6.14
+      }
+    },
+    {
+      "bbox": [
+        218,
+        591,
+        559,
+        614
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0069,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3581,
+        "area_px": 8160,
+        "density": 0.43885,
+        "chars": 17,
+        "chars_per_1k_ink": 4.75
+      }
+    },
+    {
+      "bbox": [
+        258,
+        620,
+        1324,
+        681
+      ],
+      "category": "Text",
+      "text": "Company tracking system, business listing, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10994,
+        "area_px": 65906,
+        "density": 0.16681,
+        "chars": 64,
+        "chars_per_1k_ink": 5.82
+      }
+    },
+    {
+      "bbox": [
+        215,
+        809,
+        1160,
+        895
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Procurement Outreach Program\nYEAR ACTIVATED: 1987",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11561,
+        "area_px": 81954,
+        "density": 0.14107,
+        "chars": 67,
+        "chars_per_1k_ink": 5.8
+      }
+    },
+    {
+      "bbox": [
+        215,
+        933,
+        679,
+        956
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4432,
+        "area_px": 11112,
+        "density": 0.39885,
+        "chars": 23,
+        "chars_per_1k_ink": 5.19
+      }
+    },
+    {
+      "bbox": [
+        254,
+        963,
+        1360,
+        1022
+      ],
+      "category": "Text",
+      "text": "This database contains information on companies and the commodities they offer for sale.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0813,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13952,
+        "area_px": 66180,
+        "density": 0.21082,
+        "chars": 88,
+        "chars_per_1k_ink": 6.31
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1056,
+        556,
+        1079
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0187,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3458,
+        "area_px": 8208,
+        "density": 0.4213,
+        "chars": 17,
+        "chars_per_1k_ink": 4.92
+      }
+    },
+    {
+      "bbox": [
+        252,
+        1086,
+        1395,
+        1147
+      ],
+      "category": "Text",
+      "text": "Vendor directory, contract tracking, eligibility control, client tracking.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11616,
+        "area_px": 70680,
+        "density": 0.16435,
+        "chars": 74,
+        "chars_per_1k_ink": 6.37
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1274,
+        1156,
+        1361
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Bonding Technical Assistance\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11905,
+        "area_px": 82984,
+        "density": 0.14346,
+        "chars": 67,
+        "chars_per_1k_ink": 5.63
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1400,
+        675,
+        1423
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4413,
+        "area_px": 11136,
+        "density": 0.39628,
+        "chars": 23,
+        "chars_per_1k_ink": 5.21
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1430,
+        1457,
+        1491
+      ],
+      "category": "Text",
+      "text": "This is a listing of contractors who requested services from this agency and were assisted.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 16,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14389,
+        "area_px": 74648,
+        "density": 0.19276,
+        "chars": 91,
+        "chars_per_1k_ink": 6.32
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1525,
+        553,
+        1548
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0063,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3439,
+        "area_px": 8208,
+        "density": 0.41898,
+        "chars": 17,
+        "chars_per_1k_ink": 4.94
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1555,
+        1498,
+        1616
+      ],
+      "category": "Text",
+      "text": "Business listing, vendor listing, contractor directory, client tracking, financial statistics.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14433,
+        "area_px": 77128,
+        "density": 0.18713,
+        "chars": 94,
+        "chars_per_1k_ink": 6.51
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 739,
+    "content": {
+      "n_tokens": 161,
+      "mean": -0.0031,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 85,
+          "token_id": 87201,
+          "logprob": -0.25,
+          "text": "YEAR"
+        },
+        {
+          "index": 130,
+          "token_id": 72092,
+          "logprob": -0.25,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 336,
+      "mean": -0.0506,
+      "min": -0.75,
+      "p05": -0.4062,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 236,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 377,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 59,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 102,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 112,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 242,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 339,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 383,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 739,
+      "mean": -0.025,
+      "min": -0.75,
+      "p05": -0.1375,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 237.35,
+    "std": 61.48,
+    "dark_fraction": 0.06437
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 161205,
+    "rule_px": 0,
+    "covered_px": 148573,
+    "covered_fraction": 0.92164,
+    "uncovered_px": 12632,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          192,
+          1515,
+          277
+        ],
+        "ink_px": 11977
+      }
+    ],
+    "cell_px": 24
+  }
+}

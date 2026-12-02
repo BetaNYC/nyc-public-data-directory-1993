@@ -1,0 +1,543 @@
+{
+  "page": 95,
+  "source_image": "page_0095.png",
+  "elements": [
+    {
+      "bbox": [
+        261,
+        210,
+        847,
+        239
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Health",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1319,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5250,
+        "area_px": 17550,
+        "density": 0.29915,
+        "chars": 28,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        221,
+        272,
+        1446,
+        489
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Retrovirology & Immunobiology Lab System\n\nYEAR ACTIVATED: 1988\n\nAPPLICATION DESCRIPTION\nTracks specimens and test results for HIV and related virus testing.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 42,
+          "mean": -0.0089,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 31187,
+        "area_px": 266178,
+        "density": 0.11717,
+        "chars": 174,
+        "chars_per_1k_ink": 5.58
+      }
+    },
+    {
+      "bbox": [
+        219,
+        522,
+        1137,
+        582
+      ],
+      "category": "Text",
+      "text": "DATABASE CONTENTS\nClient directory, public assistance/program.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0724,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 12,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11847,
+        "area_px": 55815,
+        "density": 0.21225,
+        "chars": 62,
+        "chars_per_1k_ink": 5.23
+      }
+    },
+    {
+      "bbox": [
+        219,
+        616,
+        1499,
+        831
+      ],
+      "category": "Text",
+      "text": "CONFIDENTIALITY REQUIREMENTS\nPublic Health Law Sec. 2805-g.\n10 New York Codes Rules & Reg. Sec. 751.9(m), Part 63, 24-1.2.\nCivil Practice Law and Rules Sec. 4504(a).\nPublic Health Law Article 27-F(a).\nNYCHC Sec. 11.07.\nPublic Health Law Sec. 206(1)(j).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 106,
+          "mean": -0.0012,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 40976,
+        "area_px": 275400,
+        "density": 0.14879,
+        "chars": 252,
+        "chars_per_1k_ink": 6.15
+      }
+    },
+    {
+      "bbox": [
+        215,
+        925,
+        1381,
+        1013
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Lead Poisoning Control System - On-Line\n\nYEAR ACTIVATED: 1982",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0875,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 14099,
+        "area_px": 103418,
+        "density": 0.13633,
+        "chars": 79,
+        "chars_per_1k_ink": 5.6
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1051,
+        1501,
+        1169
+      ],
+      "category": "Text",
+      "text": "APPLICATION DESCRIPTION\nOn-line case management system for environmental and medical follow-ups on confirmed cases of Lead Poisoning and results of Lead Tests.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28332,
+        "area_px": 152677,
+        "density": 0.18557,
+        "chars": 159,
+        "chars_per_1k_ink": 5.61
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1208,
+        1416,
+        1268
+      ],
+      "category": "Text",
+      "text": "DATABASE CONTENTS\nCity employee skills inventory, child care, registrations.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 14,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13344,
+        "area_px": 73139,
+        "density": 0.18245,
+        "chars": 76,
+        "chars_per_1k_ink": 5.7
+      }
+    },
+    {
+      "bbox": [
+        213,
+        1301,
+        1152,
+        1450
+      ],
+      "category": "Text",
+      "text": "CONFIDENTIALITY REQUIREMENTS\nPublic Health Law Sec. 2805-g(3).\n10 New York Codes Rules & Reg. Sec. 751.9(m).\nCivil Practice Law and Rule Sec. 4504(a).\nNYCHC Sec. 11.07.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0179,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 69,
+          "mean": -0.0018,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 28041,
+        "area_px": 140400,
+        "density": 0.19972,
+        "chars": 168,
+        "chars_per_1k_ink": 5.99
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1550,
+        1094,
+        1638
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Case Tracking System - ME\n\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0476,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 20,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 11714,
+        "area_px": 78409,
+        "density": 0.1494,
+        "chars": 65,
+        "chars_per_1k_ink": 5.55
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1676,
+        1483,
+        1764
+      ],
+      "category": "Text",
+      "text": "APPLICATION DESCRIPTION\nContains tracking information regarding autopsies and related medical information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 19155,
+        "area_px": 112941,
+        "density": 0.1696,
+        "chars": 106,
+        "chars_per_1k_ink": 5.53
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1802,
+        928,
+        1893
+      ],
+      "category": "Text",
+      "text": "DATABASE CONTENTS\nCONFIDENTIALITY REQUIREMENTS\nNew York City Charter Sec. 557(g).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.075,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 23,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 15064,
+        "area_px": 65872,
+        "density": 0.22869,
+        "chars": 81,
+        "chars_per_1k_ink": 5.38
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 757,
+    "content": {
+      "n_tokens": 357,
+      "mean": -0.0018,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 90,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        },
+        {
+          "index": 237,
+          "token_id": 1255,
+          "logprob": -0.125,
+          "text": "(m"
+        },
+        {
+          "index": 563,
+          "token_id": 18100,
+          "logprob": -0.125,
+          "text": " Rule"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 232,
+      "mean": -0.0625,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 322,
+          "token_id": 18,
+          "logprob": -1.0,
+          "text": "3"
+        },
+        {
+          "index": 17,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 22,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 141,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 181,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 668,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 59,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 188,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 389,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 662,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 757,
+      "mean": -0.021,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 228.62,
+    "std": 73.9,
+    "dark_fraction": 0.09681
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 232496,
+    "rule_px": 0,
+    "covered_px": 219009,
+    "covered_fraction": 0.94199,
+    "uncovered_px": 13487,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          182,
+          1516,
+          273
+        ],
+        "ink_px": 12905
+      }
+    ],
+    "cell_px": 24
+  }
+}

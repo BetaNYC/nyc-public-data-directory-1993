@@ -1,0 +1,750 @@
+{
+  "page": 164,
+  "source_image": "page_0164.png",
+  "elements": [
+    {
+      "bbox": [
+        254,
+        211,
+        987,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6619,
+        "area_px": 22816,
+        "density": 0.2901,
+        "chars": 36,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        213,
+        336,
+        1379,
+        425
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: City Environmental Quality Review (CEQR)\nYEAR ACTIVATED: 1977",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1184,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.0057,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 14435,
+        "area_px": 104130,
+        "density": 0.13862,
+        "chars": 79,
+        "chars_per_1k_ink": 5.47
+      }
+    },
+    {
+      "bbox": [
+        213,
+        464,
+        671,
+        487
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.3125,
+          "min": -0.625
+        }
+      },
+      "ink": {
+        "ink_px": 4857,
+        "area_px": 11040,
+        "density": 0.43995,
+        "chars": 23,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        254,
+        494,
+        1503,
+        585
+      ],
+      "category": "Text",
+      "text": "Internal tracking of Project approval process by location (Borough, Community Board), title, description, project manager for New York City initials, dates by phases to final approval.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0789,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 34,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 31322,
+        "area_px": 113932,
+        "density": 0.27492,
+        "chars": 184,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        213,
+        619,
+        564,
+        642
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0556,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3865,
+        "area_px": 8472,
+        "density": 0.45621,
+        "chars": 18,
+        "chars_per_1k_ink": 4.66
+      }
+    },
+    {
+      "bbox": [
+        251,
+        649,
+        1499,
+        711
+      ],
+      "category": "Text",
+      "text": "City planning licenses/permits, land use, environmental review, research/planning, program reports, transportation.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 20861,
+        "area_px": 78876,
+        "density": 0.26448,
+        "chars": 115,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        209,
+        838,
+        1444,
+        956
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Computer Oriented Research Project to Study the Expired (CORPSE)\nYEAR ACTIVATED: 1988",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 29,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18776,
+        "area_px": 146202,
+        "density": 0.12843,
+        "chars": 103,
+        "chars_per_1k_ink": 5.49
+      }
+    },
+    {
+      "bbox": [
+        207,
+        994,
+        666,
+        1017
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4782,
+        "area_px": 11064,
+        "density": 0.43221,
+        "chars": 23,
+        "chars_per_1k_ink": 4.81
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1024,
+        1419,
+        1084
+      ],
+      "category": "Text",
+      "text": "Records fatalities, arrest/violation codes, location, date, time, conditions, drug/alcohol related, and inspector.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0952,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 25,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 18991,
+        "area_px": 71675,
+        "density": 0.26496,
+        "chars": 114,
+        "chars_per_1k_ink": 6.0
+      }
+    },
+    {
+      "bbox": [
+        207,
+        1118,
+        562,
+        1141
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3766,
+        "area_px": 8568,
+        "density": 0.43954,
+        "chars": 18,
+        "chars_per_1k_ink": 4.78
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1149,
+        1336,
+        1179
+      ],
+      "category": "Text",
+      "text": "Fatality information, dates, location, and description.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 11,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9425,
+        "area_px": 33914,
+        "density": 0.27791,
+        "chars": 55,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        205,
+        1307,
+        544,
+        1337
+      ],
+      "category": "Section-header",
+      "text": "Bureau of Bridges",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3125,
+        "area_px": 10571,
+        "density": 0.29562,
+        "chars": 17,
+        "chars_per_1k_ink": 5.44
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1401,
+        940,
+        1488
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Bid Letting System\nYEAR ACTIVATED: 1983",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 18,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 10691,
+        "area_px": 64206,
+        "density": 0.16651,
+        "chars": 57,
+        "chars_per_1k_ink": 5.33
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1526,
+        662,
+        1550
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0563,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4872,
+        "area_px": 11475,
+        "density": 0.42458,
+        "chars": 23,
+        "chars_per_1k_ink": 4.72
+      }
+    },
+    {
+      "bbox": [
+        244,
+        1557,
+        1439,
+        1649
+      ],
+      "category": "Text",
+      "text": "System maintains up-to-date listing of state and city item codes for all construction contracts. Also kept are records of cost of each item for every bid with every contract.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0119,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 33,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 28421,
+        "area_px": 111507,
+        "density": 0.25488,
+        "chars": 174,
+        "chars_per_1k_ink": 6.12
+      }
+    },
+    {
+      "bbox": [
+        203,
+        1685,
+        541,
+        1708
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3800,
+        "area_px": 8112,
+        "density": 0.46844,
+        "chars": 17,
+        "chars_per_1k_ink": 4.47
+      }
+    },
+    {
+      "bbox": [
+        242,
+        1715,
+        1312,
+        1776
+      ],
+      "category": "Text",
+      "text": "Bridges, Contractors, Capital Construction, Contracts, Management Reporting",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 13,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 13331,
+        "area_px": 66588,
+        "density": 0.2002,
+        "chars": 75,
+        "chars_per_1k_ink": 5.63
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 850,
+    "content": {
+      "n_tokens": 234,
+      "mean": -0.0032,
+      "min": -0.625,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 133,
+          "token_id": 72092,
+          "logprob": -0.625,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 88,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 358,
+      "mean": -0.0538,
+      "min": -0.75,
+      "p05": -0.3937,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 48,
+          "token_id": 18,
+          "logprob": -0.75,
+          "text": "3"
+        },
+        {
+          "index": 512,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 57,
+          "token_id": 18,
+          "logprob": -0.625,
+          "text": "3"
+        },
+        {
+          "index": 158,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 250,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 409,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 421,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 612,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 666,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 17,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 850,
+      "mean": -0.025,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 230.66,
+    "std": 71.38,
+    "dark_fraction": 0.09048
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 216616,
+    "rule_px": 400,
+    "covered_px": 201939,
+    "covered_fraction": 0.93397,
+    "uncovered_px": 14277,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          226,
+          182,
+          1505,
+          273
+        ],
+        "ink_px": 12711
+      },
+      {
+        "bbox": [
+          829,
+          1959,
+          880,
+          1979
+        ],
+        "ink_px": 479
+      }
+    ],
+    "cell_px": 24
+  }
+}

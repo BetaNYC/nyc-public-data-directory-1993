@@ -1,0 +1,478 @@
+{
+  "page": 124,
+  "source_image": "page_0124.png",
+  "elements": [
+    {
+      "bbox": [
+        267,
+        217,
+        1067,
+        247
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of Management and Budget",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1513,
+          "min": -1.0
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7203,
+        "area_px": 24800,
+        "density": 0.29044,
+        "chars": 39,
+        "chars_per_1k_ink": 5.41
+      }
+    },
+    {
+      "bbox": [
+        227,
+        373,
+        1444,
+        496
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: COMMUNITY BOARD REPORTS\n\nYEAR ACTIVATED: 1981 Register of Community Board Requests\n1986 Various Geographic Capital Reports",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 34,
+          "mean": -0.0037,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 26239,
+        "area_px": 152000,
+        "density": 0.17263,
+        "chars": 140,
+        "chars_per_1k_ink": 5.34
+      }
+    },
+    {
+      "bbox": [
+        225,
+        529,
+        687,
+        553
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 5097,
+        "area_px": 11550,
+        "density": 0.4413,
+        "chars": 23,
+        "chars_per_1k_ink": 4.51
+      }
+    },
+    {
+      "bbox": [
+        265,
+        559,
+        1461,
+        683
+      ],
+      "category": "Text",
+      "text": "OMB's Office of Community Board Relations publishes various budget documents for release as part of the Preliminary, Executive and Adopted Budgets. The capital budget documents fulfill the requirements of Charter Section 214a3.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 44,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 40754,
+        "area_px": 149375,
+        "density": 0.27283,
+        "chars": 227,
+        "chars_per_1k_ink": 5.57
+      }
+    },
+    {
+      "bbox": [
+        225,
+        716,
+        563,
+        740
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0764,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3875,
+        "area_px": 8475,
+        "density": 0.45723,
+        "chars": 17,
+        "chars_per_1k_ink": 4.39
+      }
+    },
+    {
+      "bbox": [
+        265,
+        746,
+        1485,
+        931
+      ],
+      "category": "List-item",
+      "text": "1. The Geographic Report for the Capital Budget contains cost estimates of site specific capital projects for the next fiscal year and the three succeeding years sorted by community district. Appropriations-to-date and expenditures-to-date are included for each project. Also listed are borough and citywide projects.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0329,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 55,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 54820,
+        "area_px": 227953,
+        "density": 0.24049,
+        "chars": 317,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        261,
+        962,
+        1499,
+        1173
+      ],
+      "category": "List-item",
+      "text": "2. The Geographic Capital Commitment Plan is organized by community district and shows the capital appropriations and commitments for the current fiscal year and the next three years for all active capital budget projects, and project implementation schedules which give the best estimate of the completion time for activities such as scope, design and construction.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 60,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 63003,
+        "area_px": 262244,
+        "density": 0.24025,
+        "chars": 366,
+        "chars_per_1k_ink": 5.81
+      }
+    },
+    {
+      "bbox": [
+        261,
+        1210,
+        1493,
+        1427
+      ],
+      "category": "List-item",
+      "text": "3. The Geographic Capital Detail Data Report shows each CAPIS project (capital project) within a budget line. Sorted by community district, available information includes budget costs, an implementation schedule, project location and a scope summary. For projects supported by community boards, this report crosswalks the budget lines and CAPIS detail with the community board tracking code.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0238,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 66393,
+        "area_px": 269589,
+        "density": 0.24627,
+        "chars": 391,
+        "chars_per_1k_ink": 5.89
+      }
+    },
+    {
+      "bbox": [
+        259,
+        1460,
+        1496,
+        1642
+      ],
+      "category": "List-item",
+      "text": "4. The Register of Community Board Budget Requests publishes the responses to the capital and expense budget requests submitted by the community boards. Agency, OMB and Adopted Budget funding recommendations are presented for the successive stages of the budget process (Charter section B and 212).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0357,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 56,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 50880,
+        "area_px": 226188,
+        "density": 0.22495,
+        "chars": 298,
+        "chars_per_1k_ink": 5.86
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 660,
+    "content": {
+      "n_tokens": 332,
+      "mean": -0.0008,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 104,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 148,
+          "token_id": 72092,
+          "logprob": -0.125,
+          "text": "APPLICATION"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 190,
+      "mean": -0.0618,
+      "min": -1.0,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 18,
+          "token_id": 22,
+          "logprob": -1.0,
+          "text": "7"
+        },
+        {
+          "index": 7,
+          "token_id": 22,
+          "logprob": -0.875,
+          "text": "7"
+        },
+        {
+          "index": 51,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 130,
+          "token_id": 22,
+          "logprob": -0.625,
+          "text": "7"
+        },
+        {
+          "index": 168,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 250,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 365,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 23,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 62,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 67,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        },
+        {
+          "index": 241,
+          "token_id": 21,
+          "logprob": -0.5,
+          "text": "6"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 660,
+      "mean": -0.0193,
+      "min": -1.0,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 217.23,
+    "std": 86.05,
+    "dark_fraction": 0.14066
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 331749,
+    "rule_px": 0,
+    "covered_px": 318264,
+    "covered_fraction": 0.95935,
+    "uncovered_px": 13485,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          239,
+          192,
+          1517,
+          281
+        ],
+        "ink_px": 12899
+      },
+      {
+        "bbox": [
+          839,
+          1968,
+          892,
+          1987
+        ],
+        "ink_px": 458
+      }
+    ],
+    "cell_px": 24
+  }
+}

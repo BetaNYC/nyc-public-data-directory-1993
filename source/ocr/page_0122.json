@@ -1,0 +1,478 @@
+{
+  "page": 122,
+  "source_image": "page_0122.png",
+  "elements": [
+    {
+      "bbox": [
+        276,
+        216,
+        1075,
+        245
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Office of Management and Budget",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 8,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6974,
+        "area_px": 23970,
+        "density": 0.29095,
+        "chars": 39,
+        "chars_per_1k_ink": 5.59
+      }
+    },
+    {
+      "bbox": [
+        235,
+        372,
+        1293,
+        459
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: ASSET INVENTORY MANAGEMENT SYSTEMS\n\nYEAR ACTIVATED: 1990",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": -0.017,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 14428,
+        "area_px": 94073,
+        "density": 0.15337,
+        "chars": 74,
+        "chars_per_1k_ink": 5.13
+      }
+    },
+    {
+      "bbox": [
+        235,
+        497,
+        1132,
+        521
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION and DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": -0.0833,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 9290,
+        "area_px": 22425,
+        "density": 0.41427,
+        "chars": 45,
+        "chars_per_1k_ink": 4.84
+      }
+    },
+    {
+      "bbox": [
+        274,
+        528,
+        488,
+        556
+      ],
+      "category": "Section-header",
+      "text": "Background:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0486,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2261,
+        "area_px": 6235,
+        "density": 0.36263,
+        "chars": 11,
+        "chars_per_1k_ink": 4.87
+      }
+    },
+    {
+      "bbox": [
+        274,
+        558,
+        1493,
+        680
+      ],
+      "category": "Text",
+      "text": "The Charter requires that the head of each city agency submit to the mayor each year an up-to-date inventory, assessment, and schedule of maintenance activities and necessary repairs for that agency's portion of the City's capital plant.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 44,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 39814,
+        "area_px": 149814,
+        "density": 0.26576,
+        "chars": 237,
+        "chars_per_1k_ink": 5.95
+      }
+    },
+    {
+      "bbox": [
+        274,
+        714,
+        425,
+        737
+      ],
+      "category": "Section-header",
+      "text": "Process:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0208,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1456,
+        "area_px": 3648,
+        "density": 0.39912,
+        "chars": 8,
+        "chars_per_1k_ink": 5.49
+      }
+    },
+    {
+      "bbox": [
+        272,
+        743,
+        1531,
+        1021
+      ],
+      "category": "Text",
+      "text": "The mayor must then transmit to the city council an estimate of the amounts needed, by agency, for the required maintenance and repair activities. The condition assessments, maintenance schedules and estimates must be prepared and certified by registered engineers and architects. Finally, the mayor shall include in the budget message an itemized statement detailing any differences between the amounts indicated as required and the amounts appropriated for capital plant maintenance as well as the amounts actually expended.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.05,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 85,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 89674,
+        "area_px": 351120,
+        "density": 0.25539,
+        "chars": 526,
+        "chars_per_1k_ink": 5.87
+      }
+    },
+    {
+      "bbox": [
+        270,
+        1054,
+        423,
+        1081
+      ],
+      "category": "Section-header",
+      "text": "Summary:",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.025,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 1611,
+        "area_px": 4312,
+        "density": 0.37361,
+        "chars": 8,
+        "chars_per_1k_ink": 4.97
+      }
+    },
+    {
+      "bbox": [
+        267,
+        1083,
+        1527,
+        1549
+      ],
+      "category": "Text",
+      "text": "The City's physical plant is defined by the Charter to include all assets or systems with a replacement value of at least $10 million and useful life of at least ten years. Even with these restrictions, the individual assets identified and appraised in the first phase of the project number approximately 2500 and include asset types such as parks, schools, office buildings, police precincts, prominent bridges, bulkheads, and ferryboats. The City's approximately 5700 miles of streets are also included in this project. Assets leased to the Transit Authority, the NYC Water Finance Authority and to other public benefit corporations are excluded from the Charter reporting requirements. The City has chosen to include assets of the Health and Hospital Corporation. This application also includes the inventory assessments, maintenance and repair activities required by the Charter.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 165,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 146748,
+        "area_px": 589212,
+        "density": 0.24906,
+        "chars": 883,
+        "chars_per_1k_ink": 6.02
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 660,
+    "content": {
+      "n_tokens": 336,
+      "mean": -0.0026,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 137,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 90,
+          "token_id": 1699,
+          "logprob": -0.375,
+          "text": "\\n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 187,
+      "mean": -0.0495,
+      "min": -0.75,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 18,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 203,
+          "token_id": 15,
+          "logprob": -0.625,
+          "text": "0"
+        },
+        {
+          "index": 62,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 192,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 303,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 475,
+          "token_id": 22,
+          "logprob": -0.5,
+          "text": "7"
+        },
+        {
+          "index": 12,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 23,
+          "token_id": 20,
+          "logprob": -0.375,
+          "text": "5"
+        },
+        {
+          "index": 124,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 165,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 51,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 660,
+      "mean": -0.0155,
+      "min": -0.75,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 218.07,
+    "std": 85.19,
+    "dark_fraction": 0.13763
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      623.88,
+      797.94
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1525,
+      2217
+    ],
+    "ink_px": 325201,
+    "rule_px": 0,
+    "covered_px": 312256,
+    "covered_fraction": 0.96019,
+    "uncovered_px": 12945,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          247,
+          192,
+          1525,
+          279
+        ],
+        "ink_px": 12199
+      },
+      {
+        "bbox": [
+          849,
+          1965,
+          903,
+          1986
+        ],
+        "ink_px": 530
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "page": 160,
+  "source_image": "page_0160.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        211,
+        985,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: Department of Transportation",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6642,
+        "area_px": 22847,
+        "density": 0.29072,
+        "chars": 36,
+        "chars_per_1k_ink": 5.42
+      }
+    },
+    {
+      "bbox": [
+        216,
+        304,
+        1345,
+        617
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Parking Information Management (PIMS)\n\n**YEAR ACTIVATED:** 1987\n\n**APPLICATION DESCRIPTION**\nInventory of parking meters, when they are installed or removed and rates and hours by meter.\n\n**DATABASE CONTENTS:**\nParking meters, management reporting.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1316,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 65,
+          "mean": -0.0096,
+          "min": -0.25
+        }
+      },
+      "ink": {
+        "ink_px": 46271,
+        "area_px": 356507,
+        "density": 0.12979,
+        "chars": 270,
+        "chars_per_1k_ink": 5.84
+      }
+    },
+    {
+      "bbox": [
+        213,
+        712,
+        1315,
+        1048
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Vehicle Traffic Control System (VTCS)\n\n**YEAR ACTIVATED:** 1969\n\n**APPLICATION DESCRIPTION**\nRecords traffic patterns in effect by time and place. Measurements at selected locations, including volume, speed of vehicles and lane occupancy.\n\n**DATABASE CONTENTS:**\nTraffic information.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0625,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 70,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 50074,
+        "area_px": 373632,
+        "density": 0.13402,
+        "chars": 305,
+        "chars_per_1k_ink": 6.09
+      }
+    },
+    {
+      "bbox": [
+        210,
+        1148,
+        1311,
+        1490
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Preventative Signal Maintenance (PSM)\n\n**YEAR ACTIVATED:** 1969\n\n**APPLICATION DESCRIPTION**\nTracks preventative maintenance and performance of signals, all activity by private contractors. Painting, cleaning and lubrication of control switch mechanisms by location.\n\n**DATABASE CONTENTS:**\nService contractors, vendor payments.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0595,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 75,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 56509,
+        "area_px": 379620,
+        "density": 0.14886,
+        "chars": 350,
+        "chars_per_1k_ink": 6.19
+      }
+    },
+    {
+      "bbox": [
+        208,
+        1584,
+        1292,
+        1898
+      ],
+      "category": "Text",
+      "text": "**APPLICATION NAME:** Special Vehicle Identification (SVI)\n\n**YEAR ACTIVATED:** 1984\n\n**APPLICATION DESCRIPTION**\nTracks individual parking permit issuance.\n\n**DATABASE CONTENTS**\nTransportation licenses/permits (parking), city planning licenses/permits (parking).",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 67,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 43031,
+        "area_px": 343202,
+        "density": 0.12538,
+        "chars": 264,
+        "chars_per_1k_ink": 6.14
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 462,
+    "content": {
+      "n_tokens": 283,
+      "mean": -0.0022,
+      "min": -0.25,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 75,
+          "token_id": 67961,
+          "logprob": -0.25,
+          "text": " \"**"
+        },
+        {
+          "index": 87,
+          "token_id": 1699,
+          "logprob": -0.125,
+          "text": "\\n"
+        },
+        {
+          "index": 107,
+          "token_id": 22319,
+          "logprob": -0.125,
+          "text": "Inventory"
+        },
+        {
+          "index": 133,
+          "token_id": 77,
+          "logprob": -0.125,
+          "text": "n"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 105,
+      "mean": -0.0798,
+      "min": -0.875,
+      "p05": -0.475,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.875,
+          "text": "5"
+        },
+        {
+          "index": 48,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 53,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 59,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 17,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 22,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 12,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 147,
+          "token_id": 18,
+          "logprob": -0.375,
+          "text": "3"
+        },
+        {
+          "index": 152,
+          "token_id": 17,
+          "logprob": -0.375,
+          "text": "2"
+        },
+        {
+          "index": 164,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 64,
+          "token_id": 22,
+          "logprob": -0.25,
+          "text": "7"
+        },
+        {
+          "index": 251,
+          "token_id": 16,
+          "logprob": -0.25,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 462,
+      "mean": -0.0203,
+      "min": -0.875,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 230.51,
+    "std": 71.54,
+    "dark_fraction": 0.09065
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 218361,
+    "rule_px": 0,
+    "covered_px": 202527,
+    "covered_fraction": 0.92749,
+    "uncovered_px": 15834,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          183,
+          1508,
+          273
+        ],
+        "ink_px": 12363
+      },
+      {
+        "bbox": [
+          1321,
+          1303,
+          1451,
+          1362
+        ],
+        "ink_px": 2135
+      },
+      {
+        "bbox": [
+          1302,
+          1831,
+          1370,
+          1860
+        ],
+        "ink_px": 666
+      },
+      {
+        "bbox": [
+          834,
+          1960,
+          888,
+          1980
+        ],
+        "ink_px": 517
+      }
+    ],
+    "cell_px": 24
+  }
+}

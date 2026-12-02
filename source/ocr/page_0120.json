@@ -1,0 +1,388 @@
+{
+  "page": 120,
+  "source_image": "page_0120.png",
+  "elements": [
+    {
+      "bbox": [
+        261,
+        212,
+        723,
+        238
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: NYC Loft Board",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.125,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 6,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3803,
+        "area_px": 12420,
+        "density": 0.3062,
+        "chars": 22,
+        "chars_per_1k_ink": 5.78
+      }
+    },
+    {
+      "bbox": [
+        221,
+        306,
+        781,
+        395
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Loft Data\nYEAR ACTIVATED: 1983/84",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1042,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 19,
+          "mean": -0.0066,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 9262,
+        "area_px": 50220,
+        "density": 0.18443,
+        "chars": 51,
+        "chars_per_1k_ink": 5.51
+      }
+    },
+    {
+      "bbox": [
+        219,
+        431,
+        683,
+        455
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.1875,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 4856,
+        "area_px": 11550,
+        "density": 0.42043,
+        "chars": 23,
+        "chars_per_1k_ink": 4.74
+      }
+    },
+    {
+      "bbox": [
+        261,
+        461,
+        1524,
+        579
+      ],
+      "category": "Text",
+      "text": "This module tracks the status of over 850 loft buildings moving through the stages of code compliance; the data base also includes violations, summonses and applications brought before the Board.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 37,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 33864,
+        "area_px": 149464,
+        "density": 0.22657,
+        "chars": 195,
+        "chars_per_1k_ink": 5.76
+      }
+    },
+    {
+      "bbox": [
+        219,
+        618,
+        559,
+        642
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0139,
+          "min": -0.125
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3788,
+        "area_px": 8475,
+        "density": 0.44696,
+        "chars": 17,
+        "chars_per_1k_ink": 4.49
+      }
+    },
+    {
+      "bbox": [
+        257,
+        648,
+        1518,
+        863
+      ],
+      "category": "Text",
+      "text": "Building applications/certificates/permits; litigation cases; building code inspections/violations; fee collections/ accounting; inspection reports; building/structure inspections; local law, fire code, housing maintenance standards compliance inspections; loft board licenses/permits; other purchases; real property ownership; registrations; rent/lease payments; public non-compliance summons.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0658,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 71,
+          "mean": -0.0035,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 68935,
+        "area_px": 270864,
+        "density": 0.2545,
+        "chars": 394,
+        "chars_per_1k_ink": 5.72
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 349,
+    "content": {
+      "n_tokens": 138,
+      "mean": -0.0054,
+      "min": -0.375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 129,
+          "token_id": 72092,
+          "logprob": -0.375,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 81,
+          "token_id": 87201,
+          "logprob": -0.125,
+          "text": "YEAR"
+        },
+        {
+          "index": 298,
+          "token_id": 23168,
+          "logprob": -0.125,
+          "text": " accounting"
+        },
+        {
+          "index": 345,
+          "token_id": 74300,
+          "logprob": -0.125,
+          "text": " summons"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 119,
+      "mean": -0.0746,
+      "min": -0.625,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 16,
+          "logprob": -0.625,
+          "text": "1"
+        },
+        {
+          "index": 137,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 149,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 259,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 22,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 28,
+          "token_id": 2665,
+          "logprob": -0.5,
+          "text": "Page"
+        },
+        {
+          "index": 48,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 58,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        },
+        {
+          "index": 63,
+          "token_id": 20,
+          "logprob": -0.5,
+          "text": "5"
+        },
+        {
+          "index": 138,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 349,
+      "mean": -0.0283,
+      "min": -0.625,
+      "p05": -0.2,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 240.52,
+    "std": 56.28,
+    "dark_fraction": 0.05488
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      620.82,
+      795.42
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1518,
+      2210
+    ],
+    "ink_px": 137170,
+    "rule_px": 0,
+    "covered_px": 124508,
+    "covered_fraction": 0.90769,
+    "uncovered_px": 12662,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          231,
+          185,
+          1510,
+          274
+        ],
+        "ink_px": 12083
+      },
+      {
+        "bbox": [
+          831,
+          1959,
+          885,
+          1979
+        ],
+        "ink_px": 521
+      }
+    ],
+    "cell_px": 24
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "page": 8,
+  "source_image": "page_0008.png",
+  "elements": [
+    {
+      "bbox": [
+        194,
+        168,
+        1489,
+        334
+      ],
+      "category": "Text",
+      "text": "provisions relating to private medical records). In most instances, the Directory identifies the relevant laws which require confidentiality.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.875
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 22,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 17766,
+        "area_px": 213808,
+        "density": 0.08309,
+        "chars": 141,
+        "chars_per_1k_ink": 7.94
+      }
+    },
+    {
+      "bbox": [
+        185,
+        436,
+        1487,
+        1135
+      ],
+      "category": "Text",
+      "text": "In general, you may request that electronic data be provided to you in either a computer tape/disk form or in the form of a printout. Under FOIL, agencies are entitled to charge for the \"actual cost of reproducing\" electronic data, i.e., the cost of computer time etc. However, since it is often difficult to determine the actual cost of computer use, agencies will usually charge 25 cents per sheet for printouts or the cost of the tape or disks for electronic reproduction. Whether or not you wish to obtain data in hard copy or computer-usable form will depend upon your needs and the compatibility of your hardware and software with that of the agency.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 137,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 85125,
+        "area_px": 895056,
+        "density": 0.09511,
+        "chars": 656,
+        "chars_per_1k_ink": 7.71
+      }
+    },
+    {
+      "bbox": [
+        185,
+        1238,
+        563,
+        1265
+      ],
+      "category": "Section-header",
+      "text": "## 2. Customized Data",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": -0.0179,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 2617,
+        "area_px": 10080,
+        "density": 0.25962,
+        "chars": 21,
+        "chars_per_1k_ink": 8.02
+      }
+    },
+    {
+      "bbox": [
+        181,
+        1305,
+        1482,
+        1872
+      ],
+      "category": "Text",
+      "text": "FOIL allows members of the public access to records which are maintained by City agencies in the regular course of business and they are under no legal obligation to create new records or reformulate existing records in order to respond to requests for information from the public. See FOIL Section 89(5)(g) In general, electronic information that can be retrieved through use of existing computer programs must be disclosed by the agency. However, if the agency can only retrieve the information you request by engaging in reprogramming, it is not obliged to do so.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 110,
+          "mean": -0.0011,
+          "min": -0.125
+        }
+      },
+      "ink": {
+        "ink_px": 74279,
+        "area_px": 723765,
+        "density": 0.10263,
+        "chars": 566,
+        "chars_per_1k_ink": 7.62
+      }
+    },
+    {
+      "bbox": [
+        798,
+        1942,
+        856,
+        1967
+      ],
+      "category": "Page-footer",
+      "text": "vii",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 365,
+        "area_px": 1560,
+        "density": 0.23397,
+        "chars": 3,
+        "chars_per_1k_ink": 8.22
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 463,
+    "content": {
+      "n_tokens": 278,
+      "mean": -0.0009,
+      "min": -0.125,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 267,
+          "token_id": 565,
+          "logprob": -0.125,
+          "text": "##"
+        },
+        {
+          "index": 372,
+          "token_id": 8,
+          "logprob": -0.125,
+          "text": ")"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 107,
+      "mean": -0.0584,
+      "min": -0.875,
+      "p05": -0.375,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.875,
+          "text": "4"
+        },
+        {
+          "index": 64,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 434,
+          "token_id": 17,
+          "logprob": -0.5,
+          "text": "2"
+        },
+        {
+          "index": 18,
+          "token_id": 24,
+          "logprob": -0.375,
+          "text": "9"
+        },
+        {
+          "index": 23,
+          "token_id": 19,
+          "logprob": -0.375,
+          "text": "4"
+        },
+        {
+          "index": 69,
+          "token_id": 21,
+          "logprob": -0.375,
+          "text": "6"
+        },
+        {
+          "index": 281,
+          "token_id": 16,
+          "logprob": -0.375,
+          "text": "1"
+        },
+        {
+          "index": 428,
+          "token_id": 23,
+          "logprob": -0.375,
+          "text": "8"
+        },
+        {
+          "index": 12,
+          "token_id": 23,
+          "logprob": -0.25,
+          "text": "8"
+        },
+        {
+          "index": 75,
+          "token_id": 22,
+          "logprob": -0.25,
+          "text": "7"
+        },
+        {
+          "index": 248,
+          "token_id": 18,
+          "logprob": -0.25,
+          "text": "3"
+        },
+        {
+          "index": 254,
+          "token_id": 20,
+          "logprob": -0.25,
+          "text": "5"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 463,
+      "mean": -0.014,
+      "min": -0.875,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 234.27,
+    "std": 65.38,
+    "dark_fraction": 0.07581
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      616.32,
+      791.82
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      205,
+      0,
+      1506,
+      2200
+    ],
+    "ink_px": 180757,
+    "rule_px": 549,
+    "covered_px": 180152,
+    "covered_fraction": 0.99969,
+    "uncovered_px": 56,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

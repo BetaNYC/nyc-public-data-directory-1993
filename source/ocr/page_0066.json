@@ -1,0 +1,453 @@
+{
+  "page": 66,
+  "source_image": "page_0066.png",
+  "elements": [
+    {
+      "bbox": [
+        224,
+        188,
+        389,
+        221
+      ],
+      "category": "Caption",
+      "text": "AGENCY",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": -0.5,
+          "min": -0.5
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 2150,
+        "area_px": 5610,
+        "density": 0.38324,
+        "chars": 6,
+        "chars_per_1k_ink": 2.79
+      }
+    },
+    {
+      "bbox": [
+        211,
+        232,
+        1015,
+        632
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>DEPARTMENT OF ENVIRONMENTAL PROTECTION</td></tr><tr><td>59-17 Junction Boulevard</td></tr><tr><td>Corona, N.Y.</td></tr><tr><td>11368</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1118,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 66,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 21113,
+        "area_px": 321201,
+        "density": 0.06573,
+        "chars": 166,
+        "chars_per_1k_ink": 7.86
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        232,
+        1615,
+        359
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-595-6600</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.1187,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 4019,
+        "area_px": 57856,
+        "density": 0.06947,
+        "chars": 69,
+        "chars_per_1k_ink": 17.17
+      }
+    },
+    {
+      "bbox": [
+        1074,
+        393,
+        1615,
+        521
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>FAX:</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0312,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 15,
+          "mean": -0.0333,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 2229,
+        "area_px": 58308,
+        "density": 0.03823,
+        "chars": 37,
+        "chars_per_1k_ink": 16.6
+      }
+    },
+    {
+      "bbox": [
+        222,
+        674,
+        534,
+        707
+      ],
+      "category": "Caption",
+      "text": "PUBLIC LIAISON",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.1111,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 4,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3882,
+        "area_px": 10574,
+        "density": 0.36713,
+        "chars": 14,
+        "chars_per_1k_ink": 3.61
+      }
+    },
+    {
+      "bbox": [
+        207,
+        754,
+        1011,
+        979
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>Mr. Sanford Evans</td></tr><tr><td>Director, Public Affairs</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0395,
+          "min": -0.375
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 31,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 9615,
+        "area_px": 180800,
+        "density": 0.05318,
+        "chars": 92,
+        "chars_per_1k_ink": 9.57
+      }
+    },
+    {
+      "bbox": [
+        1070,
+        754,
+        1611,
+        881
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>PHONE:</td></tr><tr><td>718-595-6600</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 36,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3844,
+        "area_px": 58368,
+        "density": 0.06586,
+        "chars": 69,
+        "chars_per_1k_ink": 17.95
+      }
+    },
+    {
+      "bbox": [
+        217,
+        1089,
+        632,
+        1122
+      ],
+      "category": "Caption",
+      "text": "MISSION STATEMENT",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 20,
+          "mean": -0.0688,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 5497,
+        "area_px": 14076,
+        "density": 0.39052,
+        "chars": 17,
+        "chars_per_1k_ink": 3.09
+      }
+    },
+    {
+      "bbox": [
+        202,
+        1151,
+        1505,
+        1877
+      ],
+      "category": "Table",
+      "text": "<table><tr><td>The Department of Environmental Protection protects the environmental health, welfare, and natural resources of the City and its residents. The Department manages the City's water supply and distribution system by collecting drinking water in three upstate watersheds and transmitting it to eight million users in the City and four upstate counties through three aqueducts, two water tunnels, and 6,250 miles of water mains in the five boroughs. After use, the Department collects and transmits the City's waste water through approximately 6,400 miles of sewers to 14 treatment plants, where it processes the waste and disposes of sludge (the by-product of sewage treatment). In addition, the Department carries out Federal Clean Water Act and Clean Air Act regulations, handles hazardous material emergencies and toxic site remediation, oversees asbestos monitoring and removal, enforces the City's noise code, and manages citywide water and energy conservation programs.</td></tr></table>",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0774,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 201,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 88582,
+        "area_px": 939284,
+        "density": 0.09431,
+        "chars": 1005,
+        "chars_per_1k_ink": 11.35
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 710,
+    "content": {
+      "n_tokens": 394,
+      "mean": -0.0013,
+      "min": -0.5,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 254,
+          "token_id": 1472,
+          "logprob": -0.5,
+          "text": "></"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 184,
+      "mean": -0.0781,
+      "min": -0.75,
+      "p05": -0.625,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 144,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 155,
+          "token_id": 20,
+          "logprob": -0.75,
+          "text": "5"
+        },
+        {
+          "index": 274,
+          "token_id": 19,
+          "logprob": -0.75,
+          "text": "4"
+        },
+        {
+          "index": 279,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 368,
+          "token_id": 15,
+          "logprob": -0.75,
+          "text": "0"
+        },
+        {
+          "index": 449,
+          "token_id": 17,
+          "logprob": -0.75,
+          "text": "2"
+        },
+        {
+          "index": 7,
+          "token_id": 19,
+          "logprob": -0.625,
+          "text": "4"
+        },
+        {
+          "index": 16,
+          "token_id": 23,
+          "logprob": -0.625,
+          "text": "8"
+        },
+        {
+          "index": 48,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 59,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 477,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 28,
+          "token_id": 32123,
+          "logprob": -0.5,
+          "text": "Caption"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 710,
+      "mean": -0.021,
+      "min": -0.75,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 0
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 236.24,
+    "std": 61.87,
+    "dark_fraction": 0.06606
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      622.44,
+      796.68
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      207,
+      0,
+      1521,
+      2213
+    ],
+    "ink_px": 151456,
+    "rule_px": 9989,
+    "covered_px": 140931,
+    "covered_fraction": 0.99621,
+    "uncovered_px": 536,
+    "uncovered_regions": [],
+    "cell_px": 24
+  }
+}

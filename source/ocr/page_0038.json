@@ -1,0 +1,475 @@
+{
+  "page": 38,
+  "source_image": "page_0038.png",
+  "elements": [
+    {
+      "bbox": [
+        255,
+        211,
+        948,
+        241
+      ],
+      "category": "Page-header",
+      "text": "AGENCY: NYC Campaign Finance Board",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0972,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": -0.0625,
+          "min": -0.125
+        },
+        "text": {
+          "n_tokens": 7,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 6002,
+        "area_px": 21700,
+        "density": 0.27659,
+        "chars": 34,
+        "chars_per_1k_ink": 5.66
+      }
+    },
+    {
+      "bbox": [
+        214,
+        336,
+        1454,
+        425
+      ],
+      "category": "Text",
+      "text": "APPLICATION NAME: Campaign Finance Information System (\"CFIS\")\nYEAR ACTIVATED: 1989",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.1053,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 24,
+          "mean": -0.0156,
+          "min": -0.375
+        }
+      },
+      "ink": {
+        "ink_px": 15041,
+        "area_px": 111339,
+        "density": 0.13509,
+        "chars": 83,
+        "chars_per_1k_ink": 5.52
+      }
+    },
+    {
+      "bbox": [
+        214,
+        463,
+        669,
+        486
+      ],
+      "category": "Section-header",
+      "text": "APPLICATION DESCRIPTION",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 18,
+          "mean": -0.0903,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 2,
+          "mean": -0.25,
+          "min": -0.5
+        }
+      },
+      "ink": {
+        "ink_px": 4684,
+        "area_px": 11040,
+        "density": 0.42428,
+        "chars": 23,
+        "chars_per_1k_ink": 4.91
+      }
+    },
+    {
+      "bbox": [
+        252,
+        491,
+        1482,
+        959
+      ],
+      "category": "Text",
+      "text": "This system stores participating candidates' financial information as reported to the Campaign Finance Board by the campaign committees. This system is used to calculate public fund payments to qualifying candidates, monitor compliance with the Program's contribution and expenditure limits, public disclosure and other requirements, and assist the Board in conducting desk and field audits of candidates' campaigns. For public disclosure purposes, CFIS enables the Board to produce alphabetized reports of the campaign financial data candidates report to the Board. For hundreds of participating candidates for the 1989 and 1991 elections, CFIS was used to prepare the following public disclosure reports which are available at the Board's offices: 1) by Contributor Name, 2) by Contributor Employer Name, 3) by Intermediary Name, and 4) by Payee vendor name.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0921,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 165,
+          "mean": -0.0148,
+          "min": -2.4375
+        }
+      },
+      "ink": {
+        "ink_px": 139655,
+        "area_px": 580788,
+        "density": 0.24046,
+        "chars": 860,
+        "chars_per_1k_ink": 6.16
+      }
+    },
+    {
+      "bbox": [
+        210,
+        992,
+        546,
+        1015
+      ],
+      "category": "Section-header",
+      "text": "DATABASE CONTENTS",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 19,
+          "mean": -0.0592,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 3,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 3541,
+        "area_px": 8160,
+        "density": 0.43395,
+        "chars": 17,
+        "chars_per_1k_ink": 4.8
+      }
+    },
+    {
+      "bbox": [
+        250,
+        1021,
+        1417,
+        1238
+      ],
+      "category": "List-item",
+      "text": "1) CONTRIBUTIONS: a) contributor name and address, b) name and address of contributor's employer, if supplied, c) intermediary name and address, if supplied, d) date the contribution was received and the statement it was reported on, e) amount of contribution and, f) amount of contribution claimed by candidate as \"matchable\" or for purposes of meeting the threshold.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0714,
+          "min": -0.75
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 78,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 58534,
+        "area_px": 255409,
+        "density": 0.22918,
+        "chars": 368,
+        "chars_per_1k_ink": 6.29
+      }
+    },
+    {
+      "bbox": [
+        248,
+        1240,
+        1355,
+        1301
+      ],
+      "category": "List-item",
+      "text": "2) EXPENDITURES: a) payee name, b) expenditure date and c) amount and purpose of the expenditure.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0298,
+          "min": -0.25
+        },
+        "category": {
+          "n_tokens": 2,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 27,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 16082,
+        "area_px": 69254,
+        "density": 0.23222,
+        "chars": 97,
+        "chars_per_1k_ink": 6.03
+      }
+    },
+    {
+      "bbox": [
+        206,
+        1334,
+        1072,
+        1363
+      ],
+      "category": "Text",
+      "text": "AVAILABILITY NOTE: Available to the public.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0417,
+          "min": -0.625
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 10,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 7158,
+        "area_px": 26220,
+        "density": 0.273,
+        "chars": 43,
+        "chars_per_1k_ink": 6.01
+      }
+    },
+    {
+      "bbox": [
+        246,
+        1396,
+        1451,
+        1551
+      ],
+      "category": "Text",
+      "text": "Please note that from election to election the fields and organization of the database may vary, as a result of changes in the Campaign Finance Act, the Campaign Finance Program's reporting requirements, and enhancements to the computer system.",
+      "logprob_stats": {
+        "bbox": {
+          "n_tokens": 21,
+          "mean": -0.0536,
+          "min": -0.5
+        },
+        "category": {
+          "n_tokens": 1,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "text": {
+          "n_tokens": 43,
+          "mean": 0.0,
+          "min": 0.0
+        }
+      },
+      "ink": {
+        "ink_px": 38971,
+        "area_px": 188480,
+        "density": 0.20676,
+        "chars": 244,
+        "chars_per_1k_ink": 6.26
+      }
+    }
+  ],
+  "debug_decode_matches_stream": true,
+  "finish_reason": "stop",
+  "logprobs": {
+    "threshold": -2.0,
+    "n_generated_tokens": 687,
+    "content": {
+      "n_tokens": 359,
+      "mean": -0.0092,
+      "min": -2.4375,
+      "p05": 0.0,
+      "p50": 0.0,
+      "n_below_threshold": 1,
+      "worst_tokens": [
+        {
+          "index": 335,
+          "token_id": 20728,
+          "logprob": -2.4375,
+          "text": " vendor"
+        },
+        {
+          "index": 136,
+          "token_id": 72092,
+          "logprob": -0.5,
+          "text": "APPLICATION"
+        },
+        {
+          "index": 91,
+          "token_id": 87201,
+          "logprob": -0.375,
+          "text": "YEAR"
+        }
+      ]
+    },
+    "layout": {
+      "n_tokens": 191,
+      "mean": -0.0654,
+      "min": -0.75,
+      "p05": -0.5,
+      "p50": 0.0,
+      "n_below_threshold": 0,
+      "worst_tokens": [
+        {
+          "index": 54,
+          "token_id": 21,
+          "logprob": -0.75,
+          "text": "6"
+        },
+        {
+          "index": 396,
+          "token_id": 22,
+          "logprob": -0.75,
+          "text": "7"
+        },
+        {
+          "index": 7,
+          "token_id": 20,
+          "logprob": -0.625,
+          "text": "5"
+        },
+        {
+          "index": 117,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 161,
+          "token_id": 24,
+          "logprob": -0.625,
+          "text": "9"
+        },
+        {
+          "index": 355,
+          "token_id": 21,
+          "logprob": -0.625,
+          "text": "6"
+        },
+        {
+          "index": 577,
+          "token_id": 17,
+          "logprob": -0.625,
+          "text": "2"
+        },
+        {
+          "index": 17,
+          "token_id": 23,
+          "logprob": -0.5,
+          "text": "8"
+        },
+        {
+          "index": 49,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 60,
+          "token_id": 19,
+          "logprob": -0.5,
+          "text": "4"
+        },
+        {
+          "index": 113,
+          "token_id": 18,
+          "logprob": -0.5,
+          "text": "3"
+        },
+        {
+          "index": 150,
+          "token_id": 16,
+          "logprob": -0.5,
+          "text": "1"
+        }
+      ]
+    },
+    "all": {
+      "n_tokens": 687,
+      "mean": -0.023,
+      "min": -2.4375,
+      "p05": -0.125,
+      "p50": 0.0,
+      "n_below_threshold": 1
+    },
+    "attribution": "exact"
+  },
+  "page_stats": {
+    "mean": 219.94,
+    "std": 83.23,
+    "dark_fraction": 0.12938
+  },
+  "rotation": {
+    "applied_cw": 0,
+    "source": "auto-aspect",
+    "pdf_page_size": [
+      619.38,
+      794.16
+    ]
+  },
+  "ink_coverage": {
+    "roi": [
+      206,
+      0,
+      1514,
+      2206
+    ],
+    "ink_px": 301841,
+    "rule_px": 0,
+    "covered_px": 289668,
+    "covered_fraction": 0.95967,
+    "uncovered_px": 12173,
+    "uncovered_regions": [
+      {
+        "bbox": [
+          229,
+          184,
+          1506,
+          273
+        ],
+        "ink_px": 11636
+      }
+    ],
+    "cell_px": 24
+  }
+}
