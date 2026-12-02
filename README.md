@@ -135,7 +135,7 @@ BetaNYC used an AI coding assistant (Anthropic's Claude, via Claude Code) to wri
 Two points matter for anyone relying on this data:
 
 - **An AI model read the scan.** The PDF's own text layer was full of misreadings ("aqency", "APPLZCATZON"). In December 2026 we read the scan again with [dots.ocr](https://github.com/rednote-hilab/dots.ocr), a vision-language model that turns page images into text, run entirely on our own computer (see "How the scan was read"). The model only transcribed what is on each page. No model rewrote, summarized or filled in any value. Everything after that step is plain code with fixed rules, and re-running it on `source/ocr/` reproduces the same files.
-- **People check it.** We compared the model's reading with the old text layer and with a second reading by Tesseract (a standard, non-AI OCR program). Where they disagreed on a number, the scan sided with the model. Every record carries a `pdf_page` so values can be checked against the scan, and every correction in the clean edition is made by a person (`data/corrections.csv`).
+- **People check it.** A person spot-checked records against the scan. We compared the model's reading with the old text layer and with a second reading by Tesseract (a standard, non-AI OCR program). Where they disagreed on a number, the scan sided with the model. Every record carries a `pdf_page` so values can be checked against the scan, and every correction in the clean edition is made by a person (`data/corrections.csv`).
 
 ### Methodology
 
